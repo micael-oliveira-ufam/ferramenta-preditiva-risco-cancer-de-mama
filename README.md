@@ -1,7 +1,8 @@
 
 # **Projeto:** Estratificação de Risco no Câncer de Mama: Aprendizado de Máquina na Inferência de Assinaturas Gênicas de Sobrevida
 
-**Ferramenta Online:** [https://painel-metabric-cancer-de-mama.ai.studio/](https://painel-metabric-cancer-de-mama.ai.studio/)
+**Ferramenta Online (GitHub Pages):** [https://micael-oliveira-ufam.github.io/ferramenta-preditiva-risco-cancer-de-mama/](https://micael-oliveira-ufam.github.io/ferramenta-preditiva-risco-cancer-de-mama/)  
+**Versão original (Google AI Studio):** [https://painel-metabric-cancer-de-mama.ai.studio/](https://painel-metabric-cancer-de-mama.ai.studio/)
 
 **Autores:**
 Beatriz Medeiros de Souza Oliveira Andrade¹, Micael Davi Lima de Oliveira², Roberto Alexandre Alves Barbosa Filho³, Toni Ricardo Martins⁴,⁵,⁶
@@ -241,7 +242,7 @@ Para o **XGBoost**, `base` é a prevalência real (≈ 0,45), não 0,5 — ela �
 
 **Acesso online:** A ferramenta já está disponível e hospedada em: [https://painel-metabric-cancer-de-mama.ai.studio/](https://painel-metabric-cancer-de-mama.ai.studio/).
 
-**Abrir a plataforma localmente:** basta abrir `07_plataforma/index.html` no navegador; funciona offline, sem servidor. Para publicar: `wrangler pages deploy 07_plataforma`.
+**Abrir a plataforma localmente:** basta abrir `07_plataforma/index.html` no navegador; funciona offline, sem servidor. Para publicar: o workflow `.github/workflows/pages.yml` envia a plataforma ao GitHub Pages a cada push em `main` (ver `07_plataforma/README.md`).
 
 ---
 
