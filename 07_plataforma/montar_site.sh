@@ -13,6 +13,8 @@ SAIDA="${1:-_site}"
 ARQUIVOS=(
   index.html
   dados.js
+  simples.js
+  app_simples.js
   modelos.json
   exemplos.json
   exemplos_entrada.csv

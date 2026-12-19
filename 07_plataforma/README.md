@@ -16,6 +16,14 @@ Endereço esperado após o primeiro deploy: https://micael-oliveira-ufam.github.
 | `exemplos.json`, `exemplos_entrada.csv` | Casos de exemplo da coorte |
 | `ufam_logo.svg`, `marca_ufam_vetor_positivo.png` | Logotipo e favicon |
 
+## Modos de uso
+
+- **Modo simples** (padrão): 10 genes (`simples.js`), cada um com controle de **percentil** (0–100% da coorte METABRIC, convertido em z-score pelos quantis empíricos de `REFGENES`). O risco é recalculado na hora por uma regressão logística reduzida, com calibração de Platt. Genes desmarcados ou fora da lista contam como médios.
+- **Modo avançado**: 16 modelos (clínico, expressão, combinado), curvas ROC e dados clínicos.
+- **Tabela de genes**: ao carregar um caso, lista os 489 genes com z-score, percentil, nível e associação com a sobrevida (HR da tabela G01); tem busca, filtros e download em CSV.
+
+O modelo reduzido é gerado por `04_treino_e_exportacao/modelo_simples.py` (validação cruzada aninhada; AUC aninhada ≈ 0,636, modesta). Nomes oficiais dos genes: `06_tabelas/G05_nomes_genes_mygene.csv` (MyGene.info).
+
 ## Publicar no GitHub Pages
 
 1. No repositório: **Settings → Pages → Build and deployment → Source: GitHub Actions** (uma vez).

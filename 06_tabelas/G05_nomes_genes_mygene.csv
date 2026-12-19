@@ -1,0 +1,490 @@
+gene_metabric,simbolo_oficial,nome,correspondencia
+brca1,BRCA1,BRCA1 DNA repair associated,simbolo
+brca2,BRCA2,BRCA2 DNA repair associated,simbolo
+palb2,PALB2,partner and localizer of BRCA2,simbolo
+pten,PTEN,phosphatase and tensin homolog,simbolo
+tp53,TP53,tumor protein p53,simbolo
+atm,ATM,ATM serine/threonine kinase,simbolo
+cdh1,CDH1,cadherin 1,simbolo
+chek2,CHEK2,checkpoint kinase 2,simbolo
+nbn,NBN,nibrin,simbolo
+nf1,NF1,neurofibromin 1,simbolo
+stk11,STK11,serine/threonine kinase 11,simbolo
+bard1,BARD1,BRCA1 associated RING domain 1,simbolo
+mlh1,MLH1,mutL homolog 1,simbolo
+msh2,MSH2,mutS homolog 2,simbolo
+msh6,MSH6,mutS homolog 6,simbolo
+pms2,PMS2,"PMS1 homolog 2, mismatch repair system component",simbolo
+epcam,EPCAM,epithelial cell adhesion molecule,simbolo
+rad51c,RAD51C,RAD51 paralog C,simbolo
+rad51d,RAD51D,RAD51 paralog D,simbolo
+rad50,RAD50,RAD50 double strand break repair protein,simbolo
+rb1,RB1,RB transcriptional corepressor 1,simbolo
+rbl1,RBL1,RB transcriptional corepressor like 1,simbolo
+rbl2,RBL2,RB transcriptional corepressor like 2,simbolo
+ccna1,CCNA1,cyclin A1,simbolo
+ccnb1,CCNB1,cyclin B1,simbolo
+cdk1,CDK1,cyclin dependent kinase 1,simbolo
+ccne1,CCNE1,cyclin E1,simbolo
+cdk2,CDK2,cyclin dependent kinase 2,simbolo
+cdc25a,CDC25A,cell division cycle 25A,simbolo
+ccnd1,CCND1,cyclin D1,simbolo
+cdk4,CDK4,cyclin dependent kinase 4,simbolo
+cdk6,CDK6,cyclin dependent kinase 6,simbolo
+ccnd2,CCND2,cyclin D2,simbolo
+cdkn2a,CDKN2A,cyclin dependent kinase inhibitor 2A,simbolo
+cdkn2b,CDKN2B,cyclin dependent kinase inhibitor 2B,simbolo
+myc,MYC,"MYC proto-oncogene, bHLH transcription factor",simbolo
+cdkn1a,CDKN1A,cyclin dependent kinase inhibitor 1A,simbolo
+cdkn1b,CDKN1B,cyclin dependent kinase inhibitor 1B,simbolo
+e2f1,E2F1,E2F transcription factor 1,simbolo
+e2f2,E2F2,E2F transcription factor 2,simbolo
+e2f3,E2F3,E2F transcription factor 3,simbolo
+e2f4,E2F4,E2F transcription factor 4,simbolo
+e2f5,E2F5,E2F transcription factor 5,simbolo
+e2f6,E2F6,E2F transcription factor 6,simbolo
+e2f7,E2F7,E2F transcription factor 7,simbolo
+e2f8,E2F8,E2F transcription factor 8,simbolo
+src,SRC,"SRC proto-oncogene, non-receptor tyrosine kinase",simbolo
+jak1,JAK1,Janus kinase 1,simbolo
+jak2,JAK2,Janus kinase 2,simbolo
+stat1,STAT1,signal transducer and activator of transcription 1,simbolo
+stat2,STAT2,signal transducer and activator of transcription 2,simbolo
+stat3,STAT3,signal transducer and activator of transcription 3,simbolo
+stat5a,STAT5A,signal transducer and activator of transcription 5A,simbolo
+stat5b,STAT5B,signal transducer and activator of transcription 5B,simbolo
+mdm2,MDM2,MDM2 proto-oncogene,simbolo
+tp53bp1,TP53BP1,tumor protein p53 binding protein 1,simbolo
+adam10,ADAM10,ADAM metallopeptidase domain 10,simbolo
+adam17,ADAM17,ADAM metallopeptidase domain 17,simbolo
+aph1a,APH1A,aph-1A gamma-secretase subunit,simbolo
+aph1b,APH1B,aph-1B gamma-secretase subunit,simbolo
+arrdc1,ARRDC1,arrestin domain containing 1,simbolo
+cir1,,,alias
+ctbp1,CTBP1,C-terminal binding protein 1,simbolo
+ctbp2,CTBP2,C-terminal binding protein 2,simbolo
+cul1,CUL1,cullin 1,simbolo
+dll1,DLL1,delta like canonical Notch ligand 1,simbolo
+dll3,DLL3,delta like canonical Notch ligand 3,simbolo
+dll4,DLL4,delta like canonical Notch ligand 4,simbolo
+dtx1,DTX1,deltex E3 ubiquitin ligase 1,simbolo
+dtx2,DTX2,deltex E3 ubiquitin ligase 2,simbolo
+dtx3,DTX3,deltex E3 ubiquitin ligase 3,simbolo
+dtx4,DTX4,deltex E3 ubiquitin ligase 4,simbolo
+ep300,EP300,EP300 lysine acetyltransferase,simbolo
+fbxw7,FBXW7,F-box and WD repeat domain containing 7,simbolo
+hdac1,HDAC1,histone deacetylase 1,simbolo
+hdac2,HDAC2,histone deacetylase 2,simbolo
+hes1,HES1,hes family bHLH transcription factor 1,simbolo
+hes5,HES5,hes family bHLH transcription factor 5,simbolo
+heyl,HEYL,hes related family bHLH transcription factor with YRPW motif like,simbolo
+itch,ITCH,itchy E3 ubiquitin protein ligase,simbolo
+jag1,JAG1,jagged canonical Notch ligand 1,simbolo
+jag2,JAG2,jagged canonical Notch ligand 2,simbolo
+kdm5a,KDM5A,lysine demethylase 5A,simbolo
+lfng,LFNG,LFNG O-fucosylpeptide 3-beta-N-acetylglucosaminyltransferase,simbolo
+maml1,MAML1,mastermind like transcriptional coactivator 1,simbolo
+maml2,MAML2,mastermind like transcriptional coactivator 2,simbolo
+maml3,MAML3,mastermind like transcriptional coactivator 3,simbolo
+ncor2,NCOR2,nuclear receptor corepressor 2,simbolo
+ncstn,NCSTN,nicastrin,simbolo
+notch1,NOTCH1,notch receptor 1,simbolo
+notch2,NOTCH2,notch receptor 2,simbolo
+notch3,NOTCH3,notch receptor 3,simbolo
+nrarp,NRARP,NOTCH regulated ankyrin repeat protein,simbolo
+numb,NUMB,NUMB endocytic adaptor protein,simbolo
+numbl,NUMBL,NUMB like endocytic adaptor protein,simbolo
+psen1,PSEN1,presenilin 1,simbolo
+psen2,PSEN2,presenilin 2,simbolo
+psenen,PSENEN,"presenilin enhancer, gamma-secretase subunit",simbolo
+rbpj,RBPJ,recombination signal binding protein for immunoglobulin kappa J region,simbolo
+rbpjl,RBPJL,recombination signal binding protein for immunoglobulin kappa J region like,simbolo
+rfng,RFNG,RFNG O-fucosylpeptide 3-beta-N-acetylglucosaminyltransferase,simbolo
+snw1,SNW1,SNW domain containing 1,simbolo
+spen,SPEN,spen family transcriptional repressor,simbolo
+hes2,HES2,hes family bHLH transcription factor 2,simbolo
+hes4,HES4,hes family bHLH transcription factor 4,simbolo
+hes7,HES7,hes family bHLH transcription factor 7,simbolo
+hey1,HEY1,hes related family bHLH transcription factor with YRPW motif 1,simbolo
+hey2,HEY2,hes related family bHLH transcription factor with YRPW motif 2,simbolo
+acvr1,ACVR1,activin A receptor type 1,simbolo
+acvr1b,ACVR1B,activin A receptor type 1B,simbolo
+acvr1c,ACVR1C,activin A receptor type 1C,simbolo
+acvr2a,ACVR2A,activin A receptor type 2A,simbolo
+acvr2b,ACVR2B,activin A receptor type 2B,simbolo
+acvrl1,ACVRL1,activin A receptor like type 1,simbolo
+akt1,AKT1,AKT serine/threonine kinase 1,simbolo
+akt1s1,AKT1S1,AKT1 substrate 1,simbolo
+akt2,AKT2,AKT serine/threonine kinase 2,simbolo
+apaf1,APAF1,apoptotic peptidase activating factor 1,simbolo
+arl11,ARL11,ARF like GTPase 11,simbolo
+atr,ATR,ATR checkpoint kinase,simbolo
+aurka,AURKA,aurora kinase A,simbolo
+bad,BAD,BCL2 associated agonist of cell death,simbolo
+bcl2,BCL2,BCL2 apoptosis regulator,simbolo
+bcl2l1,BCL2L1,BCL2 like 1,simbolo
+bmp10,BMP10,bone morphogenetic protein 10,simbolo
+bmp15,BMP15,bone morphogenetic protein 15,simbolo
+bmp2,BMP2,bone morphogenetic protein 2,simbolo
+bmp3,BMP3,bone morphogenetic protein 3,simbolo
+bmp4,BMP4,bone morphogenetic protein 4,simbolo
+bmp5,BMP5,bone morphogenetic protein 5,simbolo
+bmp6,BMP6,bone morphogenetic protein 6,simbolo
+bmp7,BMP7,bone morphogenetic protein 7,simbolo
+bmpr1a,BMPR1A,bone morphogenetic protein receptor type 1A,simbolo
+bmpr1b,BMPR1B,bone morphogenetic protein receptor type 1B,simbolo
+bmpr2,BMPR2,bone morphogenetic protein receptor type 2,simbolo
+braf,BRAF,"B-Raf proto-oncogene, serine/threonine kinase",simbolo
+casp10,CASP10,caspase 10,simbolo
+casp3,CASP3,caspase 3,simbolo
+casp6,CASP6,caspase 6,simbolo
+casp7,CASP7,caspase 7,simbolo
+casp8,CASP8,caspase 8,simbolo
+casp9,CASP9,caspase 9,simbolo
+chek1,CHEK1,checkpoint kinase 1,simbolo
+csf1,CSF1,colony stimulating factor 1,simbolo
+csf1r,CSF1R,colony stimulating factor 1 receptor,simbolo
+cxcl8,CXCL8,C-X-C motif chemokine ligand 8,simbolo
+cxcr1,CXCR1,C-X-C motif chemokine receptor 1,simbolo
+cxcr2,CXCR2,C-X-C motif chemokine receptor 2,simbolo
+dab2,DAB2,DAB adaptor protein 2,simbolo
+diras3,DIRAS3,DIRAS family GTPase 3,simbolo
+dlec1,DLEC1,DLEC1 cilia and flagella associated protein,simbolo
+dph1,DPH1,diphthamide biosynthesis 1,simbolo
+egfr,EGFR,epidermal growth factor receptor,simbolo
+eif4e,EIF4E,eukaryotic translation initiation factor 4E,simbolo
+eif4ebp1,EIF4EBP1,eukaryotic translation initiation factor 4E binding protein 1,simbolo
+eif5a2,EIF5A2,eukaryotic translation initiation factor 5A2,simbolo
+erbb2,ERBB2,erb-b2 receptor tyrosine kinase 2,simbolo
+erbb3,ERBB3,erb-b2 receptor tyrosine kinase 3,simbolo
+erbb4,ERBB4,erb-b2 receptor tyrosine kinase 4,simbolo
+fas,FAS,Fas cell surface death receptor,simbolo
+fgf1,FGF1,fibroblast growth factor 1,simbolo
+fgfr1,FGFR1,fibroblast growth factor receptor 1,simbolo
+folr1,FOLR1,folate receptor alpha,simbolo
+folr2,FOLR2,folate receptor beta,simbolo
+folr3,FOLR3,folate receptor gamma,simbolo
+foxo1,FOXO1,forkhead box O1,simbolo
+foxo3,FOXO3,forkhead box O3,simbolo
+gdf11,GDF11,growth differentiation factor 11,simbolo
+gdf2,GDF2,growth differentiation factor 2,simbolo
+gsk3b,GSK3B,glycogen synthase kinase 3 beta,simbolo
+hif1a,HIF1A,hypoxia inducible factor 1 subunit alpha,simbolo
+hla-g,HLA-G,"major histocompatibility complex, class I, G",simbolo
+hras,HRAS,"HRas proto-oncogene, GTPase",simbolo
+igf1,IGF1,insulin like growth factor 1,simbolo
+igf1r,IGF1R,insulin like growth factor 1 receptor,simbolo
+inha,INHA,inhibin subunit alpha,simbolo
+inhba,INHBA,inhibin subunit beta A,simbolo
+inhbc,INHBC,inhibin subunit beta C,simbolo
+itgav,ITGAV,integrin subunit alpha V,simbolo
+itgb3,ITGB3,integrin subunit beta 3,simbolo
+izumo1r,IZUMO1R,"IZUMO1 receptor, JUNO",simbolo
+kdr,KDR,kinase insert domain receptor,simbolo
+kit,KIT,"KIT proto-oncogene, receptor tyrosine kinase",simbolo
+kras,KRAS,"KRas proto-oncogene, GTPase",simbolo
+map2k1,MAP2K1,mitogen-activated protein kinase kinase 1,simbolo
+map2k2,MAP2K2,mitogen-activated protein kinase kinase 2,simbolo
+map2k3,MAP2K3,mitogen-activated protein kinase kinase 3,simbolo
+map2k4,MAP2K4,mitogen-activated protein kinase kinase 4,simbolo
+map2k5,MAP2K5,mitogen-activated protein kinase kinase 5,simbolo
+map3k1,MAP3K1,mitogen-activated protein kinase kinase kinase 1,simbolo
+map3k3,MAP3K3,mitogen-activated protein kinase kinase kinase 3,simbolo
+map3k4,MAP3K4,mitogen-activated protein kinase kinase kinase 4,simbolo
+map3k5,MAP3K5,mitogen-activated protein kinase kinase kinase 5,simbolo
+mapk1,MAPK1,mitogen-activated protein kinase 1,simbolo
+mapk12,MAPK12,mitogen-activated protein kinase 12,simbolo
+mapk14,MAPK14,mitogen-activated protein kinase 14,simbolo
+mapk3,MAPK3,mitogen-activated protein kinase 3,simbolo
+mapk4,MAPK4,mitogen-activated protein kinase 4,simbolo
+mapk6,MAPK6,mitogen-activated protein kinase 6,simbolo
+mapk7,MAPK7,mitogen-activated protein kinase 7,simbolo
+mapk8,MAPK8,mitogen-activated protein kinase 8,simbolo
+mapk9,MAPK9,mitogen-activated protein kinase 9,simbolo
+mdc1,MDC1,mediator of DNA damage checkpoint 1,simbolo
+mlst8,MLST8,MTOR associated protein MLST8,simbolo
+mmp1,MMP1,matrix metallopeptidase 1,simbolo
+mmp10,MMP10,matrix metallopeptidase 10,simbolo
+mmp11,MMP11,matrix metallopeptidase 11,simbolo
+mmp12,MMP12,matrix metallopeptidase 12,simbolo
+mmp13,MMP13,matrix metallopeptidase 13,simbolo
+mmp14,MMP14,matrix metallopeptidase 14,simbolo
+mmp15,MMP15,matrix metallopeptidase 15,simbolo
+mmp16,MMP16,matrix metallopeptidase 16,simbolo
+mmp17,MMP17,matrix metallopeptidase 17,simbolo
+mmp19,MMP19,matrix metallopeptidase 19,simbolo
+mmp2,MMP2,matrix metallopeptidase 2,simbolo
+mmp21,MMP21,matrix metallopeptidase 21,simbolo
+mmp23b,MMP23B,matrix metallopeptidase 23B,simbolo
+mmp24,MMP24,matrix metallopeptidase 24,simbolo
+mmp25,MMP25,matrix metallopeptidase 25,simbolo
+mmp26,MMP26,matrix metallopeptidase 26,simbolo
+mmp27,MMP27,matrix metallopeptidase 27,simbolo
+mmp28,MMP28,matrix metallopeptidase 28,simbolo
+mmp3,MMP3,matrix metallopeptidase 3,simbolo
+mmp7,MMP7,matrix metallopeptidase 7,simbolo
+mmp9,MMP9,matrix metallopeptidase 9,simbolo
+mtor,MTOR,mechanistic target of rapamycin kinase,simbolo
+nfkb1,NFKB1,nuclear factor kappa B subunit 1,simbolo
+nfkb2,NFKB2,nuclear factor kappa B subunit 2,simbolo
+opcml,OPCML,opioid binding protein/cell adhesion molecule like,simbolo
+pdgfa,PDGFA,platelet derived growth factor subunit A,simbolo
+pdgfb,PDGFB,platelet derived growth factor subunit B,simbolo
+pdgfra,PDGFRA,platelet derived growth factor receptor alpha,simbolo
+pdgfrb,PDGFRB,platelet derived growth factor receptor beta,simbolo
+pdpk1,PDPK1,3-phosphoinositide dependent protein kinase 1,simbolo
+peg3,PEG3,paternally expressed 3,simbolo
+pik3ca,PIK3CA,"phosphatidylinositol-4,5-bisphosphate 3-kinase catalytic subunit alpha",simbolo
+pik3r1,PIK3R1,phosphoinositide-3-kinase regulatory subunit 1,simbolo
+pik3r2,PIK3R2,phosphoinositide-3-kinase regulatory subunit 2,simbolo
+plagl1,PLAGL1,PLAG1 like zinc finger 1,simbolo
+ptk2,PTK2,protein tyrosine kinase 2,simbolo
+rab25,RAB25,"RAB25, member RAS oncogene family",simbolo
+rad51,RAD51,RAD51 recombinase,simbolo
+raf1,RAF1,"Raf-1 proto-oncogene, serine/threonine kinase",simbolo
+rassf1,RASSF1,Ras association domain family member 1,simbolo
+rheb,RHEB,"Ras homolog, mTORC1 binding",simbolo
+rictor,RICTOR,RPTOR independent companion of MTOR complex 2,simbolo
+rps6,RPS6,ribosomal protein S6,simbolo
+rps6ka1,RPS6KA1,ribosomal protein S6 kinase A1,simbolo
+rps6ka2,RPS6KA2,ribosomal protein S6 kinase A2,simbolo
+rps6kb1,RPS6KB1,ribosomal protein S6 kinase B1,simbolo
+rps6kb2,RPS6KB2,ribosomal protein S6 kinase B2,simbolo
+rptor,RPTOR,regulatory associated protein of MTOR complex 1,simbolo
+slc19a1,SLC19A1,solute carrier family 19 member 1,simbolo
+smad1,SMAD1,SMAD family member 1,simbolo
+smad2,SMAD2,SMAD family member 2,simbolo
+smad3,SMAD3,SMAD family member 3,simbolo
+smad4,SMAD4,SMAD family member 4,simbolo
+smad5,SMAD5,SMAD family member 5,simbolo
+smad6,SMAD6,SMAD family member 6,simbolo
+smad7,SMAD7,SMAD family member 7,simbolo
+smad9,SMAD9,SMAD family member 9,simbolo
+sptbn1,SPTBN1,"spectrin beta, non-erythrocytic 1",simbolo
+terc,TERC,telomerase RNA component,simbolo
+tert,TERT,telomerase reverse transcriptase,simbolo
+tgfb1,TGFB1,transforming growth factor beta 1,simbolo
+tgfb2,TGFB2,transforming growth factor beta 2,simbolo
+tgfb3,TGFB3,transforming growth factor beta 3,simbolo
+tgfbr1,TGFBR1,transforming growth factor beta receptor 1,simbolo
+tgfbr2,TGFBR2,transforming growth factor beta receptor 2,simbolo
+tgfbr3,TGFBR3,transforming growth factor beta receptor 3,simbolo
+tsc1,TSC1,TSC complex subunit 1,simbolo
+tsc2,TSC2,TSC complex subunit 2,simbolo
+vegfa,VEGFA,vascular endothelial growth factor A,simbolo
+vegfb,VEGFB,vascular endothelial growth factor B,simbolo
+wfdc2,WFDC2,WAP four-disulfide core domain 2,simbolo
+wwox,WWOX,WW domain containing oxidoreductase,simbolo
+zfyve9,ZFYVE9,zinc finger FYVE-type containing 9,simbolo
+arid1a,ARID1A,AT-rich interaction domain 1A,simbolo
+arid1b,ARID1B,AT-rich interaction domain 1B,simbolo
+cbfb,CBFB,core-binding factor subunit beta,simbolo
+gata3,GATA3,GATA binding protein 3,simbolo
+kmt2c,KMT2C,lysine methyltransferase 2C,simbolo
+kmt2d,KMT2D,lysine methyltransferase 2D,simbolo
+myh9,MYH9,myosin heavy chain 9,simbolo
+ncor1,NCOR1,nuclear receptor corepressor 1,simbolo
+pde4dip,PDE4DIP,phosphodiesterase 4D interacting protein,simbolo
+ptprd,PTPRD,protein tyrosine phosphatase receptor type D,simbolo
+ros1,ROS1,"ROS proto-oncogene 1, receptor tyrosine kinase",simbolo
+runx1,RUNX1,RUNX family transcription factor 1,simbolo
+tbx3,TBX3,T-box transcription factor 3,simbolo
+abcb1,ABCB1,ATP binding cassette subfamily B member 1,simbolo
+abcb11,ABCB11,ATP binding cassette subfamily B member 11,simbolo
+abcc1,ABCC1,ATP binding cassette subfamily C member 1 (ABCC1 blood group),simbolo
+abcc10,ABCC10,ATP binding cassette subfamily C member 10,simbolo
+bbc3,BBC3,BCL2 binding component 3,simbolo
+bmf,BMF,Bcl2 modifying factor,simbolo
+cyp2c8,CYP2C8,cytochrome P450 family 2 subfamily C member 8,simbolo
+cyp3a4,CYP3A4,cytochrome P450 family 3 subfamily A member 4,simbolo
+fgf2,FGF2,fibroblast growth factor 2,simbolo
+fn1,FN1,fibronectin 1,simbolo
+map2,MAP2,microtubule associated protein 2,simbolo
+map4,MAP4,microtubule associated protein 4,simbolo
+mapt,MAPT,microtubule associated protein tau,simbolo
+nr1i2,NR1I2,nuclear receptor subfamily 1 group I member 2,simbolo
+slco1b3,SLCO1B3,solute carrier organic anion transporter family member 1B3,simbolo
+tubb1,TUBB1,tubulin beta 1 class VI,simbolo
+tubb4a,TUBB4A,tubulin beta 4A class IVa,simbolo
+tubb4b,TUBB4B,tubulin beta 4B class IVb,simbolo
+twist1,TWIST1,twist family bHLH transcription factor 1,simbolo
+adgra2,ADGRA2,adhesion G protein-coupled receptor A2,simbolo
+afdn,AFDN,"afadin, adherens junction formation factor",simbolo
+aff2,AFF2,ALF transcription elongation factor 2,simbolo
+agmo,AGMO,alkylglycerol monooxygenase,simbolo
+agtr2,AGTR2,angiotensin II receptor type 2,simbolo
+ahnak,AHNAK,AHNAK nucleoprotein,simbolo
+ahnak2,AHNAK2,AHNAK nucleoprotein 2,simbolo
+akap9,AKAP9,A-kinase anchoring protein 9,simbolo
+alk,ALK,ALK receptor tyrosine kinase,simbolo
+apc,APC,APC regulator of Wnt signaling pathway,simbolo
+arid2,ARID2,AT-rich interaction domain 2,simbolo
+arid5b,ARID5B,AT-rich interaction domain 5B,simbolo
+asxl1,ASXL1,ASXL transcriptional regulator 1,simbolo
+asxl2,ASXL2,ASXL transcriptional regulator 2,simbolo
+bap1,BAP1,BRCA1 associated deubiquitinase 1,simbolo
+bcas3,BCAS3,BCAS3 microtubule associated cell migration factor,simbolo
+birc6,BIRC6,baculoviral IAP repeat containing 6,simbolo
+cacna2d3,CACNA2D3,calcium voltage-gated channel auxiliary subunit alpha2delta 3,simbolo
+ccnd3,CCND3,cyclin D3,simbolo
+chd1,CHD1,chromodomain helicase DNA binding protein 1,simbolo
+clk3,CLK3,CDC like kinase 3,simbolo
+clrn2,CLRN2,clarin 2,simbolo
+col12a1,COL12A1,collagen type XII alpha 1 chain,simbolo
+col22a1,COL22A1,collagen type XXII alpha 1 chain,simbolo
+col6a3,COL6A3,collagen type VI alpha 3 chain,simbolo
+ctcf,CTCF,CCCTC-binding factor,simbolo
+ctnna1,CTNNA1,catenin alpha 1,simbolo
+ctnna3,CTNNA3,catenin alpha 3,simbolo
+dnah11,DNAH11,dynein axonemal heavy chain 11,simbolo
+dnah2,DNAH2,dynein axonemal heavy chain 2,simbolo
+dnah5,DNAH5,dynein axonemal heavy chain 5,simbolo
+dtwd2,DTWD2,DTW motif tRNA-uridine aminocarboxypropyltransferase 2,simbolo
+fam20c,FAM20C,FAM20C golgi associated secretory pathway kinase,simbolo
+fanca,FANCA,FA complementation group A,simbolo
+fancd2,FANCD2,FA complementation group D2,simbolo
+flt3,FLT3,fms related receptor tyrosine kinase 3,simbolo
+foxp1,FOXP1,forkhead box P1,simbolo
+frmd3,FRMD3,FERM domain containing 3,simbolo
+gh1,GH1,growth hormone 1,simbolo
+gldc,GLDC,glycine decarboxylase,simbolo
+gpr32,GPR32,G protein-coupled receptor 32,simbolo
+gps2,GPS2,G protein pathway suppressor 2,simbolo
+hdac9,HDAC9,histone deacetylase 9,simbolo
+herc2,HERC2,HECT and RLD domain containing E3 ubiquitin protein ligase 2,simbolo
+hist1h2bc,,,alias
+kdm3a,KDM3A,lysine demethylase 3A,simbolo
+kdm6a,KDM6A,lysine demethylase 6A,simbolo
+klrg1,KLRG1,killer cell lectin like receptor G1,simbolo
+l1cam,L1CAM,L1 cell adhesion molecule,simbolo
+lama2,LAMA2,laminin subunit alpha 2,simbolo
+lamb3,LAMB3,laminin subunit beta 3,simbolo
+large1,LARGE1,LARGE xylosyl- and glucuronyltransferase 1,simbolo
+ldlrap1,LDLRAP1,low density lipoprotein receptor adaptor protein 1,simbolo
+lifr,LIFR,LIF receptor subunit alpha,simbolo
+lipi,LIPI,lipase I,simbolo
+magea8,MAGEA8,MAGE family member A8,simbolo
+map3k10,MAP3K10,mitogen-activated protein kinase kinase kinase 10,simbolo
+map3k13,MAP3K13,mitogen-activated protein kinase kinase kinase 13,simbolo
+men1,MEN1,menin 1,simbolo
+mtap,MTAP,methylthioadenosine phosphorylase,simbolo
+muc16,MUC16,"mucin 16, cell surface associated",simbolo
+myo1a,MYO1A,myosin IA,simbolo
+myo3a,MYO3A,myosin IIIA,simbolo
+ncoa3,NCOA3,nuclear receptor coactivator 3,simbolo
+nek1,NEK1,NIMA related kinase 1,simbolo
+nf2,NF2,"NF2, moesin-ezrin-radixin like (MERLIN) tumor suppressor",simbolo
+npnt,NPNT,nephronectin,simbolo
+nr2f1,NR2F1,nuclear receptor subfamily 2 group F member 1,simbolo
+nr3c1,NR3C1,nuclear receptor subfamily 3 group C member 1,simbolo
+nras,NRAS,"NRAS proto-oncogene, GTPase",simbolo
+nrg3,NRG3,neuregulin 3,simbolo
+nt5e,NT5E,5'-nucleotidase ecto,simbolo
+or6a2,OR6A2,olfactory receptor family 6 subfamily A member 2,simbolo
+palld,PALLD,"palladin, cytoskeletal associated protein",simbolo
+pbrm1,PBRM1,polybromo 1,simbolo
+ppp2cb,PPP2CB,protein phosphatase 2 catalytic subunit beta,simbolo
+ppp2r2a,PPP2R2A,protein phosphatase 2 regulatory subunit Balpha,simbolo
+prkacg,PRKACG,protein kinase cAMP-activated catalytic subunit gamma,simbolo
+prkce,PRKCE,protein kinase C epsilon,simbolo
+prkcq,PRKCQ,protein kinase C theta,simbolo
+prkcz,PRKCZ,protein kinase C zeta,simbolo
+prkg1,PRKG1,protein kinase cGMP-dependent 1,simbolo
+prps2,PRPS2,phosphoribosyl pyrophosphate synthetase 2,simbolo
+prr16,PRR16,proline rich 16,simbolo
+ptpn22,PTPN22,protein tyrosine phosphatase non-receptor type 22,simbolo
+ptprm,PTPRM,protein tyrosine phosphatase receptor type M,simbolo
+rasgef1b,RASGEF1B,RasGEF domain family member 1B,simbolo
+rpgr,RPGR,retinitis pigmentosa GTPase regulator,simbolo
+ryr2,RYR2,ryanodine receptor 2,simbolo
+sbno1,SBNO1,strawberry notch homolog 1,simbolo
+setd1a,SETD1A,"SET domain containing 1A, histone lysine methyltransferase",simbolo
+setd2,SETD2,"SET domain containing 2, histone lysine methyltransferase",simbolo
+setdb1,SETDB1,SET domain bifurcated histone lysine methyltransferase 1,simbolo
+sf3b1,SF3B1,splicing factor 3b subunit 1,simbolo
+sgcd,SGCD,sarcoglycan delta,simbolo
+shank2,SHANK2,SH3 and multiple ankyrin repeat domains 2,simbolo
+siah1,SIAH1,siah E3 ubiquitin protein ligase 1,simbolo
+sik1,SIK1,salt inducible kinase 1,simbolo
+sik2,SIK2,salt inducible kinase 2,simbolo
+smarcb1,SMARCB1,SWI/SNF related BAF chromatin remodeling complex subunit B1,simbolo
+smarcc1,SMARCC1,SWI/SNF related BAF chromatin remodeling complex subunit C1,simbolo
+smarcc2,SMARCC2,SWI/SNF related BAF chromatin remodeling complex subunit C2,simbolo
+smarcd1,SMARCD1,SWI/SNF related BAF chromatin remodeling complex subunit D1,simbolo
+spaca1,SPACA1,sperm acrosome associated 1,simbolo
+stab2,STAB2,stabilin 2,simbolo
+stmn2,STMN2,stathmin 2,simbolo
+syne1,SYNE1,spectrin repeat containing nuclear envelope protein 1,simbolo
+taf1,TAF1,TATA-box binding protein associated factor 1,simbolo
+taf4b,TAF4B,TATA-box binding protein associated factor 4b,simbolo
+tbl1xr1,TBL1XR1,TBL1X/Y related 1,simbolo
+tg,TG,thyroglobulin,simbolo
+thada,THADA,THADA armadillo repeat containing,simbolo
+thsd7a,THSD7A,thrombospondin type 1 domain containing 7A,simbolo
+ttyh1,TTYH1,tweety family member 1,simbolo
+ubr5,UBR5,ubiquitin protein ligase E3 component n-recognin 5,simbolo
+ush2a,USH2A,usherin,simbolo
+usp9x,USP9X,ubiquitin specific peptidase 9 X-linked,simbolo
+utrn,UTRN,utrophin,simbolo
+zfp36l1,ZFP36L1,ZFP36 like 1 zinc finger CCCH-type,simbolo
+ackr3,ACKR3,atypical chemokine receptor 3,simbolo
+akr1c1,AKR1C1,aldo-keto reductase family 1 member C1,simbolo
+akr1c2,AKR1C2,aldo-keto reductase family 1 member C2,simbolo
+akr1c3,AKR1C3,aldo-keto reductase family 1 member C3,simbolo
+akr1c4,AKR1C4,aldo-keto reductase family 1 member C4,simbolo
+akt3,AKT3,AKT serine/threonine kinase 3,simbolo
+ar,AR,androgen receptor,simbolo
+bche,BCHE,butyrylcholinesterase,simbolo
+cdk8,CDK8,cyclin dependent kinase 8,simbolo
+cdkn2c,CDKN2C,cyclin dependent kinase inhibitor 2C,simbolo
+cyb5a,CYB5A,cytochrome b5 type A,simbolo
+cyp11a1,CYP11A1,cytochrome P450 family 11 subfamily A member 1,simbolo
+cyp11b2,CYP11B2,cytochrome P450 family 11 subfamily B member 2,simbolo
+cyp17a1,CYP17A1,cytochrome P450 family 17 subfamily A member 1,simbolo
+cyp19a1,CYP19A1,cytochrome P450 family 19 subfamily A member 1,simbolo
+cyp21a2,CYP21A2,cytochrome P450 family 21 subfamily A member 2,simbolo
+cyp3a43,CYP3A43,cytochrome P450 family 3 subfamily A member 43,simbolo
+cyp3a5,CYP3A5,cytochrome P450 family 3 subfamily A member 5,simbolo
+cyp3a7,CYP3A7,cytochrome P450 family 3 subfamily A member 7,simbolo
+ddc,DDC,dopa decarboxylase,simbolo
+hes6,HES6,hes family bHLH transcription factor 6,simbolo
+hsd17b1,HSD17B1,hydroxysteroid 17-beta dehydrogenase 1,simbolo
+hsd17b10,HSD17B10,hydroxysteroid 17-beta dehydrogenase 10,simbolo
+hsd17b11,HSD17B11,hydroxysteroid 17-beta dehydrogenase 11,simbolo
+hsd17b12,HSD17B12,hydroxysteroid 17-beta dehydrogenase 12,simbolo
+hsd17b13,HSD17B13,hydroxysteroid 17-beta dehydrogenase 13,simbolo
+hsd17b14,HSD17B14,hydroxysteroid 17-beta dehydrogenase 14,simbolo
+hsd17b2,HSD17B2,hydroxysteroid 17-beta dehydrogenase 2,simbolo
+hsd17b3,HSD17B3,hydroxysteroid 17-beta dehydrogenase 3,simbolo
+hsd17b4,HSD17B4,hydroxysteroid 17-beta dehydrogenase 4,simbolo
+hsd17b6,HSD17B6,hydroxysteroid 17-beta dehydrogenase 6,simbolo
+hsd17b7,HSD17B7,hydroxysteroid 17-beta dehydrogenase 7,simbolo
+hsd17b8,HSD17B8,hydroxysteroid 17-beta dehydrogenase 8,simbolo
+hsd3b1,HSD3B1,"hydroxy-delta-5-steroid dehydrogenase, 3 beta- and steroid delta-isomerase 1",simbolo
+hsd3b2,HSD3B2,"hydroxy-delta-5-steroid dehydrogenase, 3 beta- and steroid delta-isomerase 2",simbolo
+hsd3b7,HSD3B7,"hydroxy-delta-5-steroid dehydrogenase, 3 beta- and steroid delta-isomerase 7",simbolo
+mecom,MECOM,MDS1 and EVI1 complex locus,simbolo
+met,MET,"MET proto-oncogene, receptor tyrosine kinase",simbolo
+ncoa2,NCOA2,nuclear receptor coactivator 2,simbolo
+nrip1,NRIP1,nuclear receptor interacting protein 1,simbolo
+pik3r3,PIK3R3,phosphoinositide-3-kinase regulatory subunit 3,simbolo
+prkci,PRKCI,protein kinase C iota,simbolo
+prkd1,PRKD1,protein kinase D1,simbolo
+ran,RAN,"RAN, member RAS oncogene family",simbolo
+rdh5,RDH5,retinol dehydrogenase 5,simbolo
+sdc4,SDC4,syndecan 4,simbolo
+serpini1,SERPINI1,serpin family I member 1,simbolo
+shbg,SHBG,sex hormone binding globulin,simbolo
+slc29a1,SLC29A1,solute carrier family 29 member 1 (Augustine blood group),simbolo
+sox9,SOX9,SRY-box transcription factor 9,simbolo
+spry2,SPRY2,sprouty RTK signaling antagonist 2,simbolo
+srd5a1,SRD5A1,steroid 5 alpha-reductase 1,simbolo
+srd5a2,SRD5A2,steroid 5 alpha-reductase 2,simbolo
+srd5a3,SRD5A3,steroid 5 alpha-reductase 3,simbolo
+st7,ST7,suppression of tumorigenicity 7,simbolo
+star,STAR,steroidogenic acute regulatory protein,simbolo
+tnk2,TNK2,tyrosine kinase non receptor 2,simbolo
+tulp4,TULP4,TUB like protein 4,simbolo
+ugt2b15,UGT2B15,UDP glucuronosyltransferase family 2 member B15,simbolo
+ugt2b17,UGT2B17,UDP glucuronosyltransferase family 2 member B17,simbolo
+ugt2b7,UGT2B7,UDP glucuronosyltransferase family 2 member B7,simbolo

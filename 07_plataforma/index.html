@@ -193,6 +193,61 @@ footer a{color:var(--ufam-azul);text-decoration:none;font-weight:600}
 footer a:hover{text-decoration:underline}
 .chip{display:inline-block;font-family:'IBM Plex Mono',monospace;font-size:11.5px;background:#FFF;border:1px solid var(--tinta-3);border-radius:4px;padding:2px 8px;color:var(--papel-2);margin-right:6px;font-weight:500}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+
+/* ===== Modo simples e tabela de genes ===== */
+.modos{background:#FFF;border-bottom:1px solid var(--tinta-3);position:sticky;top:0;z-index:20}
+.modos .wrap{display:flex;gap:6px;align-items:flex-end;padding-top:10px;flex-wrap:wrap}
+.aba{font:inherit;font-weight:700;font-size:14px;padding:10px 18px;border:1px solid var(--tinta-3);border-bottom:0;border-radius:var(--r) var(--r) 0 0;background:var(--tinta-4);color:var(--papel-2);cursor:pointer}
+.aba small{display:block;font-weight:500;font-size:11.5px;color:var(--papel-3)}
+.aba[aria-selected="true"]{background:var(--ufam-azul-bg);color:var(--ufam-azul-escuro);border-color:var(--ufam-azul-borda);box-shadow:inset 0 3px 0 var(--ufam-azul)}
+.aba:focus-visible{outline:2px solid var(--ufam-azul);outline-offset:2px}
+.simples-grade{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:28px;padding:28px 0 36px;align-items:start}
+@media(max-width:940px){.simples-grade{grid-template-columns:1fr}}
+.passo{display:flex;gap:10px;align-items:center}
+.passo i{font-style:normal;flex:none;width:26px;height:26px;border-radius:50%;background:var(--ufam-azul);color:#FFF;font-weight:700;font-size:13px;display:flex;align-items:center;justify-content:center}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.chipbt{font:inherit;font-size:13px;font-weight:600;padding:7px 12px;border-radius:20px;border:1px solid var(--tinta-3);background:#FFF;color:var(--papel);cursor:pointer}
+.chipbt:hover{border-color:var(--ufam-azul);background:var(--ufam-azul-bg)}
+.chipbt.on{border-color:var(--ufam-azul);background:var(--ufam-azul-bg);color:var(--ufam-azul-escuro);box-shadow:0 0 0 1px var(--ufam-azul)}
+.chipbt.expl{border-style:dashed}
+.gcards{display:grid;gap:12px;margin-top:14px}
+.gcard{border:1px solid var(--tinta-3);border-radius:var(--r);padding:12px 14px;background:#FFF}
+.gcard.off{opacity:.55;background:var(--tinta-4)}
+.gtop{display:flex;gap:10px;align-items:flex-start}
+.gtop input[type=checkbox]{width:auto;margin-top:5px;accent-color:var(--ufam-azul)}
+.gnome{font-weight:700;font-size:15px;font-family:'IBM Plex Mono',monospace;text-transform:uppercase}
+.gdesc{font-size:12.5px;color:var(--papel-2);line-height:1.35}
+.tag{display:inline-block;font-size:11px;font-weight:700;padding:1px 7px;border-radius:10px;margin-left:6px;vertical-align:middle;letter-spacing:.02em}
+.tag.r{background:var(--falha-bg);color:#991B1B;border:1px solid var(--falha-borda)}
+.tag.p{background:var(--sinal-bg);color:#115E59;border:1px solid var(--sinal-borda)}
+.grow{display:grid;grid-template-columns:1fr 78px;gap:12px;align-items:center;margin-top:8px}
+.grow input[type=range]{padding:0;border:0;box-shadow:none;accent-color:var(--ufam-azul);height:24px;background:transparent}
+.grow input[type=number]{padding:6px 8px;font-size:14px;text-align:right}
+.gleg{display:flex;justify-content:space-between;font-size:11px;color:var(--papel-3);margin-top:-2px}
+.gler{font-size:12.5px;color:var(--papel-2);margin-top:4px;line-height:1.4}
+.gaviso{font-size:12px;color:#92400E;background:var(--alerta-bg);border:1px solid var(--alerta-borda);border-radius:4px;padding:5px 8px;margin-top:6px}
+.res{position:sticky;top:78px}
+@media(max-width:940px){.res{position:static}}
+.res .numero{font-size:72px}
+.frase{font-size:14.5px;line-height:1.5;margin:14px 0 0;color:var(--papel)}
+.contrib{margin-top:16px;display:grid;gap:5px}
+.contrib h3{font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--papel-2);margin:0 0 4px;font-weight:700}
+.crow{display:grid;grid-template-columns:70px 1fr 54px;gap:8px;align-items:center;font-size:12.5px}
+.cbar{position:relative;height:14px;background:var(--tinta-4);border:1px solid var(--tinta-3);border-radius:3px}
+.cbar::after{content:"";position:absolute;left:50%;top:-2px;bottom:-2px;width:1px;background:#94A3B8}
+.cbar i{position:absolute;top:1px;bottom:1px;border-radius:2px}
+.cbar i.r{background:var(--falha);opacity:.75}.cbar i.p{background:var(--sinal);opacity:.85}
+.confiab{margin-top:16px;font-size:12.5px;color:var(--papel-2);background:var(--alerta-bg);border:1px solid var(--alerta-borda);border-radius:var(--r);padding:10px 12px;line-height:1.5}
+.btlink{background:none;border:0;color:var(--ufam-azul);font:inherit;font-weight:600;cursor:pointer;padding:0;text-decoration:underline}
+.tg-barra{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:12px 0}
+.tg-barra input[type=search]{max-width:260px}
+.tg-barra label{display:flex;gap:6px;align-items:center;margin:0;font-weight:500}
+.tg-barra input[type=checkbox]{width:auto;accent-color:var(--ufam-azul)}
+.tg-scroll{max-height:460px;overflow:auto;border:1px solid var(--tinta-3);border-radius:var(--r)}
+.tg-scroll table{margin:0}.tg-scroll th{position:sticky;top:0;z-index:1}
+.nv-alto{color:#991B1B;font-weight:600}.nv-baixo{color:#0369A1;font-weight:600}
+.aviso-parcial{background:var(--alerta-bg);border:1px solid var(--alerta-borda);color:#92400E;border-radius:var(--r);padding:10px 14px;font-size:13px;margin-bottom:16px}
+[hidden]{display:none!important}
 </style>
 </head>
 <body>
@@ -250,7 +305,66 @@ footer a:hover{text-decoration:underline}
   </div>
 </div>
 
-<main class="wrap grade">
+
+<nav class="modos" aria-label="Modo de uso">
+  <div class="wrap" role="tablist">
+    <button class="aba" role="tab" id="abaSimples" aria-selected="true" aria-controls="modoSimples" type="button">Modo simples<small>poucos genes · percentis · sem planilhas</small></button>
+    <button class="aba" role="tab" id="abaAvancado" aria-selected="false" aria-controls="modoAvancado" type="button">Modo avançado<small>16 modelos · 489 genes · dados clínicos</small></button>
+  </div>
+</nav>
+
+<main class="wrap simples-grade" id="modoSimples" role="tabpanel" aria-labelledby="abaSimples">
+  <div>
+    <section class="painel">
+      <h2>Como usar</h2>
+      <div class="corpo">
+        <p style="margin:0;font-size:14px;line-height:1.55">Escolha um ponto de partida, ajuste o <b>nível de expressão (em percentil)</b> dos genes e veja o risco estimado mudar na hora.
+        Percentil 50% = expressão típica da coorte; 90% = mais alta que a de 90% das pacientes; 10% = mais baixa que a de 90%.</p>
+      </div>
+    </section>
+    <section class="painel" style="margin-top:16px">
+      <h2><span class="passo"><i>1</i>Ponto de partida</span></h2>
+      <div class="corpo">
+        <div class="rot" style="margin-bottom:2px">Pacientes reais da coorte (preenche os genes e a tabela completa)</div>
+        <div class="chips" id="chipsExemplos"></div>
+        <div class="rot" style="margin:16px 0 2px">Ou um perfil hipotético <span style="text-transform:none;letter-spacing:0;font-weight:500">(exploratório, não é paciente real)</span></div>
+        <div class="chips" id="chipsPerfis"></div>
+        <p class="nota" id="notaPartida"></p>
+      </div>
+    </section>
+    <section class="painel" style="margin-top:16px">
+      <h2><span class="passo"><i>2</i>Ajuste os genes</span></h2>
+      <div class="corpo">
+        <p class="nota" style="margin:0 0 4px">Os 10 genes abaixo foram escolhidos por associação com a sobrevida na coorte, dentro da validação cruzada. Desmarque um gene para tratá-lo como médio (percentil 50%).
+        Genes fora desta lista são considerados médios.</p>
+        <div class="gcards" id="gcards"></div>
+      </div>
+    </section>
+  </div>
+  <div class="res">
+    <section class="painel">
+      <h2><span class="passo"><i>3</i>Resultado</span></h2>
+      <div class="risco">
+        <div class="rot">Risco estimado de óbito em 10 anos</div>
+        <div class="numero" id="sPct">—<small>%</small></div>
+        <div class="faixa">
+          <div class="trilho" id="sTrilho">
+            <div class="seg b" data-g="baixo">Baixo</div><div class="seg m" data-g="medio">Médio</div><div class="seg a" data-g="alto">Alto</div>
+            <div class="marca" id="sMarca" style="left:-10px"></div>
+          </div>
+          <div class="legenda"><span>0%</span><span id="sLegMeio"></span><span>100%</span></div>
+        </div>
+        <p class="frase" id="sFrase"></p>
+        <div class="contrib" id="sContrib"></div>
+        <div class="confiab" id="sConfiab"></div>
+        <div class="acoes"><button type="button" class="bt sec" id="btParaAvancado">Ver nos 16 modelos (modo avançado)</button></div>
+      </div>
+    </section>
+  </div>
+</main>
+
+<main class="wrap grade" id="modoAvancado" role="tabpanel" aria-labelledby="abaAvancado" hidden>
+  <div id="avisoParcial" class="aviso-parcial" hidden style="grid-column:1/-1"></div>
 
   <div>
     <section class="painel">
@@ -397,6 +511,26 @@ footer a:hover{text-decoration:underline}
   </div>
 </main>
 
+
+<section class="wrap" id="secGenes" style="padding-bottom:40px" hidden>
+  <details class="painel-recolhivel" id="detGenes" style="margin-top:0">
+    <summary><span id="tgTitulo">🧬 Genes e valores de expressão do caso carregado</span><span class="badge-opc" id="tgBadge"></span></summary>
+    <div class="corpo">
+      <p class="nota" style="margin-top:0">Valores em <b>z-score</b> (desvios-padrão em relação à média da coorte METABRIC). O percentil indica a posição do caso entre as 1.560 pacientes.
+      A coluna de associação mostra o hazard ratio univariado por +1 DP de expressão (Cox, correção de Benjamini-Hochberg), apenas para os 125 genes com FDR &lt; 0,05.</p>
+      <div class="tg-barra">
+        <input type="search" id="tgBusca" placeholder="Buscar gene ou nome…" aria-label="Buscar gene">
+        <label><input type="checkbox" id="tgSig"> só genes associados à sobrevida</label>
+        <label><input type="checkbox" id="tgExt"> só expressão extrema (|z| ≥ 1)</label>
+        <label><input type="checkbox" id="tgSim"> só os 10 do modo simples</label>
+        <button type="button" class="bt sec" id="tgCsv" style="font-size:12.5px;padding:6px 12px">📥 Baixar tabela (CSV)</button>
+        <span class="nota" id="tgContagem" style="margin:0"></span>
+      </div>
+      <div class="tg-scroll"><table id="tgTabela"></table></div>
+    </div>
+  </details>
+</section>
+
 <footer>
   <div class="wrap footer-content">
     <div class="footer-authorship">
@@ -425,6 +559,7 @@ footer a:hover{text-decoration:underline}
 </footer>
 
 <script src="dados.js"></script>
+<script src="simples.js"></script>
 <script>
 (function(){
 "use strict";
@@ -848,7 +983,8 @@ function escalas(sub){
     .map(function(k){return barraAUC("Estágio "+k,SB.confiabilidade_por_estagio[k],false);}).join("");
 }
 
-function calcula(){
+function calcula(){ calculaCore(); document.dispatchEvent(new Event("painel:mudou")); }
+function calculaCore(){
   var sub=subSel(); escalas(sub);
   var r=prediz(), pe=$("pct"), ve=$("veredito"), vt=$("vTexto"), ic=ve.querySelector(".ic");
   $("legMeio").textContent="cortes em "+pct(SB.tercis.corte_baixo)+"% e "+pct(SB.tercis.corte_alto)+"%";
@@ -947,8 +1083,14 @@ $("calibracao").innerHTML='<table><tr><th>Risco previsto</th><th>n</th><th>Previ
     calcula(); };
   e.addEventListener("change",f); e.addEventListener("input",f);});
 
+window.PAINEL={
+  estado:function(){return {expressao:expressao,tem:temExpressao,exemplo:exemploAtual};},
+  carregaExemplo:function(i){var b=document.querySelectorAll("#exemplos .ex")[i]; if(b) b.click();},
+  limpa:function(){$("btZerar").click();}
+};
 montaConjunto(); montaAlg(); desenhaRoc(); explicacoes(); tabela(); mostraDesfecho(); calcula();
 })();
 </script>
+<script src="app_simples.js"></script>
 </body>
 </html>
