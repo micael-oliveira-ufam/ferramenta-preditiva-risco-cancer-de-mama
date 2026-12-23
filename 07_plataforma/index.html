@@ -36,8 +36,8 @@ header{border-bottom:1px solid var(--linha);background:linear-gradient(180deg,#F
 h1{font-family:'IBM Plex Sans Condensed',sans-serif;font-weight:700;font-size:clamp(24px,3.8vw,36px);line-height:1.1;letter-spacing:-.015em;margin:6px 0 0;color:var(--papel)}
 h1 .sub{display:inline-block;color:var(--ufam-azul);font-size:.42em;letter-spacing:.18em;text-transform:uppercase;font-weight:700;background:var(--ufam-azul-bg);padding:2px 8px;border-radius:4px;border:1px solid var(--ufam-azul-borda);margin-right:8px;vertical-align:middle}
 .origem{color:var(--papel-2);font-size:13.5px;max-width:58ch;margin:6px 0 0}
-.header-actions-group{display:flex;flex-direction:column;align-items:flex-end;gap:10px}
-@media(max-width:780px){.header-actions-group{align-items:flex-start;width:100%}}
+.header-actions-group{display:flex;flex-flow:row wrap;align-items:center;gap:10px;width:100%}.header-actions-group .selo{margin-left:auto}
+@media(max-width:780px){.header-actions-group .selo{margin-left:0}}
 .btn-github-topo{display:inline-flex;align-items:center;gap:8px;padding:7px 14px;background:#FFF;border:1px solid var(--tinta-3);border-radius:var(--r);color:var(--papel);font-size:13px;font-weight:600;text-decoration:none;box-shadow:var(--sombra);transition:all .15s ease}
 .btn-github-topo:hover{border-color:var(--ufam-azul);background:var(--ufam-azul-bg);color:var(--ufam-azul-escuro);box-shadow:0 2px 4px rgba(2,132,199,.12);text-decoration:none}
 .btn-github-topo svg{width:16px;height:16px;flex-shrink:0;fill:currentColor}
@@ -269,6 +269,8 @@ footer a:hover{text-decoration:underline}
         <svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"></path></svg>
         <span>Repositório GitHub</span>
       </a>
+      <a href="resultados.html" class="btn-github-topo">Resultados</a>
+      <a href="metodologia.html" class="btn-github-topo">Metodologia estatística</a>
       <a href="tcga-cesc/" class="btn-github-topo">Painel TCGA-CESC (câncer do colo do útero) →</a>
       <div class="selo"><b>Finalidade</b><span>Pesquisa &amp; Ensino</span></div>
     </div>
@@ -336,7 +338,7 @@ footer a:hover{text-decoration:underline}
     <section class="painel" style="margin-top:16px">
       <h2><span class="passo"><i>2</i>Ajuste os genes</span></h2>
       <div class="corpo">
-        <p class="nota" style="margin:0 0 4px">Os 10 genes abaixo foram escolhidos por associação com a sobrevida na coorte, dentro da validação cruzada. Desmarque um gene para tratá-lo como médio (percentil 50%).
+        <p class="nota" style="margin:0 0 4px">Os 10 genes abaixo foram escolhidos por associação com a sobrevida na coorte inteira. A AUC mostrada refaz essa escolha em cada dobra, só com o treino. Desmarque um gene para tratá-lo como médio (percentil 50%).
         Genes fora desta lista são considerados médios.</p>
         <div class="gcards" id="gcards"></div>
       </div>
@@ -436,7 +438,7 @@ footer a:hover{text-decoration:underline}
       <div style="background:#FFFBEB;border:1px solid #FDE68A;border-radius:var(--r);padding:12px 14px;margin:16px 20px 0;display:flex;gap:10px;align-items:flex-start">
         <span style="font-size:18px;line-height:1;color:#D97706;flex-shrink:0">⚠</span>
         <div style="font-size:13px;line-height:1.45;color:#92400E">
-          <strong>Discriminação moderada:</strong> o melhor dos 16 modelos alcança AUC 0,749 (IC 95% 0,725–0,773)
+          <strong>Discriminação moderada:</strong> o melhor dos 16 modelos alcança AUC 0,744 (IC 95% 0,719–0,768)
           e nenhum foi validado prospectivamente. O painel serve para ordenar risco e demonstrar limites
           metodológicos, não para decisão clínica.
         </div>
@@ -479,7 +481,7 @@ footer a:hover{text-decoration:underline}
           <div><svg id="roc" viewBox="0 0 300 300" style="width:100%;height:auto" role="img" aria-label="Curvas ROC dos algoritmos"></svg></div>
           <div>
             <div class="leg" id="legRoc"></div>
-            <p class="nota">Validação cruzada 5-fold com busca de hiperparâmetros dentro de cada partição.
+            <p class="nota">Validação cruzada aninhada em 5 dobras: a busca de hiperparâmetros usa só o treino de cada dobra (<a href="metodologia.html#validacao">como funciona</a>).
             Clique em um algoritmo para mostrar ou ocultar sua curva. A diagonal tracejada é o acaso.</p>
           </div>
         </div>
@@ -920,7 +922,7 @@ function montaAlg(){
     el.appendChild(l);});
   var m=ALG[conjunto+"|"+algoritmo];
   var melhorG=Object.keys(ALG).reduce(function(a,b){return ALG[a].auc>ALG[b].auc?a:b;});
-  var t="Hiperparâmetros por busca aleatória dentro da validação cruzada: "+
+  var t="Hiperparâmetros do modelo final: "+
     JSON.stringify(m.hiper).replace(/[{}"]/g,"").replace(/m__/g,"")+". Calibração isotônica: Brier "+
     fmt(m.brier)+" → "+fmt(m.brier_calibrado)+", Hosmer-Lemeshow p = "+fmt(m.hosmer_p,2)+".";
   if(conjunto+"|"+algoritmo!==melhorG){
@@ -1069,13 +1071,13 @@ function tabela(){
         '</td><td>'+INFO[k][0]+'</td><td class="n">'+m.variaveis.length+'</td><td class="n">'+fmt(m.auc)+
         '</td><td class="n">'+fmt(m.ic_inf)+'–'+fmt(m.ic_sup)+'</td><td class="n">'+fmt(m.brier_calibrado)+
         '</td><td class="n">'+fmt(m.hosmer_p,2)+'</td></tr>';}).join("")+'</table>'+
-    '<p class="nota">Todos calibrados por regressão isotônica ajustada dentro da validação cruzada. '+
+    '<p class="nota">AUC em validação cruzada aninhada. Brier e Hosmer-Lemeshow após regressão isotônica, medidos em dobras que não entraram no ajuste da calibração. '+
     'A reimplementação em JavaScript foi conferida contra o scikit-learn: erro máximo de 3×10⁻⁶.</p>';
 }
 $("calibracao").innerHTML='<table><tr><th>Risco previsto</th><th>n</th><th>Previsto</th><th>Observado</th></tr>'+
   SB.calibracao.map(function(r){return '<tr><td class="dado">'+r.faixa+'</td><td class="n">'+r.n+
     '</td><td class="n">'+pct(r.previsto)+'%</td><td class="n">'+pct(r.observado)+'%</td></tr>';}).join("")+
-  '</table><p class="nota">Antes da correção isotônica o modelo era grosseiramente descalibrado — atribuía 7% de risco a grupos onde morriam 25%. A tabela mostra o estado após a correção.</p>';
+  '</table><p class="nota">Antes da correção isotônica o modelo era grosseiramente descalibrado — atribuía 7% de risco a grupos onde morriam 25%. A tabela mostra o estado após a correção, em uma regressão logística com seleção L1 (o mesmo modelo da confiabilidade por subtipo).</p>';
 
 ["idade","grau","tamanho","linfo","npi","subtipo"].forEach(function(id){
   var e=$(id); if(!e) return;

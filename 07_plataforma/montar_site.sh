@@ -33,6 +33,9 @@ for f in "${ARQUIVOS[@]}"; do
   cp "$origem" "$SAIDA/$f"
 done
 
+cp "$AQUI/resultados.html" "$AQUI/metodologia.html" "$SAIDA/"
+cp -r "$AQUI/figuras" "$SAIDA/figuras"
+
 # Segundo painel: TCGA-CESC, publicado em /tcga-cesc/
 CESC="$AQUI/../tcga_cesc/07_plataforma"
 mkdir -p "$SAIDA/tcga-cesc"
@@ -41,6 +44,9 @@ for f in index.html app.js app_simples.js dados.js simples.js modelos.json exemp
   [[ -f "$CESC/$f" ]] || { echo "ERRO: arquivo ausente: $CESC/$f" >&2; exit 1; }
   cp "$CESC/$f" "$SAIDA/tcga-cesc/$f"
 done
+
+cp "$CESC/resultados.html" "$CESC/metodologia.html" "$SAIDA/tcga-cesc/"
+cp -r "$CESC/figuras" "$SAIDA/tcga-cesc/figuras"
 
 # Impede o Jekyll do GitHub Pages de processar os arquivos
 touch "$SAIDA/.nojekyll"

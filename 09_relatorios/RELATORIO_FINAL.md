@@ -1,3 +1,5 @@
+> **Nota:** as métricas dos 16 modelos neste relatório são da validação anterior, em que os hiperparâmetros foram escolhidos com a base inteira. Os valores atuais, com validação aninhada, estão no README e em 06_tabelas/G04_metricas_16_modelos.csv.
+
 # Expressão gênica, prognóstico e aprendizado de máquina no câncer de mama
 
 ## Relatório final consolidado — coorte METABRIC (n = 1.897)

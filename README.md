@@ -26,7 +26,7 @@ Beatriz Medeiros de Souza Oliveira Andrade¹, Micael Davi Lima de Oliveira², Ro
 Pacote completo: todo o código de treinamento, as análises de expressão gênica, o cálculo do AUC de cada método, as figuras de validação, as tabelas de genes associados à sobrevida e a plataforma de inferência que roda no navegador.
 
 **Coorte:** METABRIC (Curtis et al., *Nature* 2012; Pereira et al., *Nat Commun* 2016)
-**Semente fixa 42 em todas as etapas aleatórias** — os números deste pacote são reproduzidos integralmente.
+**Semente fixa 42 em todas as etapas aleatórias** — reexecutado do zero em 2026: expressão diferencial, Cox, Kaplan-Meier e mutações saíram idênticos; o LASSO e os modelos de árvores variam com a versão dos pacotes (`09_relatorios/REPRODUCAO_METABRIC.md`).
 
 ---
 
@@ -54,7 +54,8 @@ Pacote completo: todo o código de treinamento, as análises de expressão gêni
 R --version                        # ≥ 4.3
 
 # Python (análises complementares, ML, exportação)
-pip install pandas numpy scipy scikit-learn statsmodels lifelines xgboost matplotlib
+# scikit-learn < 1.10: a versão 1.10 removeu o argumento penalty, usado em dois scripts
+pip install pandas numpy scipy "scikit-learn<1.10" statsmodels lifelines xgboost matplotlib
 
 ```
 
@@ -69,6 +70,7 @@ cd ../02_analises_complementares
 python3 analise_complementar.py     # Cox por estágio nos 489 genes
 python3 parte_b_farmaco.py          # interação gene × tratamento (1.467 modelos)
 python3 parte_c_rf.py               # RF de subtipo e de mortalidade em 10 anos
+python3 parte_d_ajuste_er.py dados/METABRIC_RNA_Mutation.csv saidas_complementares/C02_interacao_gene_tratamento.csv saidas_complementares/C08_interacao_hormonio_ajustada_ER_subtipo.csv
 
 # Etapa 3 — benchmark de algoritmos com testes estatísticos (~30 min)
 cd ../03_benchmark_ml
@@ -79,9 +81,12 @@ python3 ml_tarefa2_final.py         # análise de erro, calibração, log-rank
 # Etapa 4 — treino final e exportação para o navegador (~5 min)
 cd ../04_treino_e_exportacao
 python3 treina_exporta.py           # 16 modelos → JSON executável em JS
+python3 revalida.py treina_exporta.py dados/METABRIC_RNA_Mutation.csv saida 5   # validação aninhada (~15 min em 14 núcleos)
+python3 compara.py saida ../06_tabelas/G04_metricas_16_modelos.csv
 
 # Etapa 5 — figuras e tabelas finais (~1 min)
 cd ../05_figuras && python3 gera_figuras.py
+python3 gera_paginas.py ..          # páginas de resultados e metodologia do site
 
 ```
 
@@ -95,15 +100,17 @@ O arquivo de dados (`METABRIC_RNA_Mutation.csv`, MD5 `c619471beb87af0f9fd4e4a400
 
 ## 3. Como o AUC de cada método é obtido
 
-Este é o ponto onde a maioria dos trabalhos superestima o desempenho. O procedimento usado aqui, implementado em `04_treino_e_exportacao/treina_exporta.py`:
+Este é o ponto onde a maioria dos trabalhos superestima o desempenho. O procedimento usado aqui, implementado em `04_treino_e_exportacao/revalida.py` (validação aninhada) e `treina_exporta.py` (modelos finais do painel):
 
-1. **Definição da coorte.** Só entram pacientes cujo desfecho de 10 anos é determinado — quem morreu antes de 120 meses ou quem foi seguido por pelo menos 120 meses (n = 1.560, 702 óbitos). Isso evita censura informativa.
+> **Correção.** Até a versão anterior, este texto dizia que a busca de hiperparâmetros ocorria dentro de cada dobra, mas `treina_exporta.py` a fazia com a base inteira, antes da validação. A validação foi refeita. As predições do painel não mudaram; as métricas, sim. Comparação em `08_resultados_brutos/validacao_aninhada/`.
+
+1. **Definição da coorte.** Só entram pacientes cujo desfecho de 10 anos é determinado — quem morreu antes de 120 meses ou quem foi seguido por pelo menos 120 meses (n = 1.560, 702 óbitos). Quem foi censurada antes disso fica de fora, sem correção por pesos, o que tende a superestimar o risco absoluto.
 2. **Partição externa.** `StratifiedKFold(5, shuffle=True, random_state=42)`.
 3. **Busca de hiperparâmetros DENTRO de cada dobra.** `RandomizedSearchCV` com validação interna de 3 dobras (`random_state=43`). Escolher hiperparâmetros com os dados de teste à vista infla o AUC; aqui o teste externo nunca participa da escolha.
-4. **Seleção de variáveis dentro da dobra.** Quando há seleção L1, ela é um passo do `Pipeline`, não uma etapa prévia. *Este ponto custou uma correção no meio do projeto:* a primeira versão selecionava os genes com toda a base antes de validar, o que elevou artificialmente o AUC do modelo genômico de **0,639 para 0,727** — e, pior, fazia o subtipo Basal parecer confiável.
-5. **Predições fora da amostra.** `cross_val_predict` devolve, para cada paciente, a probabilidade estimada por um modelo que nunca o viu no treino.
+4. **Seleção de variáveis dentro da dobra.** No modelo com seleção L1 (`exporta_modelos2.py`, usado na confiabilidade por grupo), a seleção é um passo do `Pipeline`. Uma primeira versão selecionava os genes com toda a base e elevava a AUC do modelo genômico de **0,639 para 0,727**.
+5. **Predições fora da amostra.** Cada paciente recebe a probabilidade estimada por um modelo que nunca a viu, nem no treino nem na busca. O processo é repetido com 5 sorteios das dobras.
 6. **AUC e IC 95%.** Calculados sobre essas predições com o método de **DeLong**, que estima a variância da AUC a partir dos midranks — e não por bootstrap ingênuo.
-7. **Calibração.** Regressão isotônica ajustada dentro da validação, avaliada por escore de Brier e teste de Hosmer-Lemeshow.
+7. **Calibração.** Regressão isotônica, avaliada por escore de Brier e teste de Hosmer-Lemeshow em dobras que não entraram no ajuste da calibração.
 8. **Verificação da reimplementação.** Cada modelo exportado é reexecutado em Python puro (percorrendo as árvores nó a nó, como o JavaScript faz) e comparado ao scikit-learn. **Erro máximo: 3×10⁻⁶.**
 
 ---
@@ -112,26 +119,26 @@ Este é o ponto onde a maioria dos trabalhos superestima o desempenho. O procedi
 
 Tabela completa em `06_tabelas/G04_metricas_16_modelos.csv`; figuras `F01` e `F02`.
 
-| Conjunto | Algoritmo | Var. | AUC | IC 95% | Brier cal. | H-L p |
-| --- | --- | --- | --- | --- | --- | --- |
-| **Combinado** | **XGBoost** | 500 | **0,7488** | 0,725–0,773 | 0,198 | 0,999 |
-| Clínico | Rede neural (MLP) | 11 | 0,7379 | 0,713–0,762 | 0,202 | 0,95 |
-| Clínico | XGBoost | 11 | 0,7352 | 0,711–0,760 | 0,203 | 0,43 |
-| Clínico | Random Forest | 11 | 0,7334 | 0,709–0,758 | 0,203 | 0,99 |
-| Clínico | Gradient Boosting | 11 | 0,7328 | 0,708–0,758 | 0,204 | 0,52 |
-| Combinado | Extra Trees | 500 | 0,7253 | 0,701–0,750 | 0,206 | 0,998 |
-| Clínico | Regressão logística | 11 | 0,7190 | 0,694–0,744 | 0,208 | 0,65 |
-| Clínico | Extra Trees | 11 | 0,7182 | 0,693–0,743 | 0,208 | 0,94 |
-| Combinado | Random Forest | 500 | 0,7047 | 0,679–0,730 | 0,213 | 0,84 |
-| Combinado | Regressão logística | 500 | 0,6914 | 0,665–0,717 | 0,217 | 0,26 |
-| Combinado | Rede neural (MLP) | 500 | 0,6702 | 0,644–0,697 | 0,224 | 0,97 |
-| Genes | XGBoost | 489 | 0,6632 | 0,636–0,690 | 0,223 | 0,99 |
-| Genes | Random Forest | 489 | 0,6511 | 0,624–0,678 | 0,226 | 0,88 |
-| Genes | Extra Trees | 489 | 0,6488 | 0,622–0,676 | 0,227 | 0,996 |
-| Genes | Regressão logística | 489 | 0,6314 | 0,604–0,659 | 0,231 | 0,83 |
-| Genes | Rede neural (MLP) | 489 | 0,6194 | 0,592–0,647 | 0,234 | 0,94 |
+| Conjunto | Algoritmo | Var. | AUC | IC 95% | Mín.–máx. em 5 sorteios | Brier cal. | H-L p |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Combinado | XGBoost | 500 | 0,744 | 0,719–0,768 | 0,737–0,745 | 0,206 | 0,73 |
+| Clínico | XGBoost | 11 | 0,736 | 0,711–0,761 | 0,729–0,736 | 0,209 | 0,55 |
+| Clínico | Rede neural (MLP) | 11 | 0,736 | 0,711–0,761 | 0,728–0,738 | 0,209 | 0,69 |
+| Clínico | Gradient Boosting | 11 | 0,733 | 0,708–0,758 | 0,727–0,733 | 0,210 | 0,45 |
+| Clínico | Random Forest | 11 | 0,732 | 0,707–0,757 | 0,726–0,732 | 0,211 | 0,08 |
+| Combinado | Extra Trees | 500 | 0,723 | 0,698–0,748 | 0,720–0,726 | 0,211 | 0,69 |
+| Clínico | Regressão logística | 11 | 0,718 | 0,693–0,743 | 0,711–0,719 | 0,216 | 0,68 |
+| Clínico | Extra Trees | 11 | 0,718 | 0,693–0,743 | 0,712–0,718 | 0,214 | 0,64 |
+| Combinado | Random Forest | 500 | 0,706 | 0,680–0,731 | 0,703–0,713 | 0,215 | 0,63 |
+| Combinado | Regressão logística | 500 | 0,691 | 0,665–0,717 | 0,678–0,698 | 0,222 | 0,48 |
+| Combinado | Rede neural (MLP) | 500 | 0,672 | 0,645–0,698 | 0,649–0,673 | 0,227 | 0,34 |
+| Genes | XGBoost | 489 | 0,654 | 0,627–0,681 | 0,641–0,656 | 0,232 | 0,93 |
+| Genes | Extra Trees | 489 | 0,646 | 0,619–0,673 | 0,646–0,659 | 0,231 | 0,49 |
+| Genes | Random Forest | 489 | 0,646 | 0,619–0,673 | 0,643–0,650 | 0,232 | 0,15 |
+| Genes | Regressão logística | 489 | 0,631 | 0,604–0,659 | 0,620–0,641 | 0,235 | 0,15 |
+| Genes | Rede neural (MLP) | 489 | 0,615 | 0,587–0,643 | 0,598–0,615 | 0,239 | 0,12 |
 
-**Leitura honesta do ranking.** Os intervalos dos treze primeiros se sobrepõem quase inteiramente. O XGBoost combinado é o único modelo que supera o melhor puramente clínico, mas seu IC (0,725–0,773) cobre o do MLP clínico (0,713–0,762): a diferença de 1,1 ponto **não é conclusiva**. O teto de ~0,75 não cede a troca de algoritmo — é limite da informação nos dados.
+**Leitura do ranking.** O maior valor é o de XGBoost (combinado). A diferença para o melhor modelo clínico, XGBoost (clínico), é de 0,008 (IC 95% por bootstrap: −0,007 a 0,022): **não é conclusiva**. Escolher o maior de 16 valores também é um pouco otimista.
 
 ### Acurácia do classificador de subtipo (figura `F08`)
 

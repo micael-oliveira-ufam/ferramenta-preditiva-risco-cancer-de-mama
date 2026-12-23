@@ -38,7 +38,7 @@ for ax, cj in zip(axes, ["clinico", "genes", "combinado"]):
     ax.set_xlabel("1 − especificidade"); ax.set_xlim(0, 1); ax.set_ylim(0, 1)
     ax.legend(fontsize=6.6, loc="lower right", frameon=False)
 axes[0].set_ylabel("sensibilidade")
-fig.suptitle("Curvas ROC — validação cruzada 5-fold, óbito em 10 anos (n = 1.560)",
+fig.suptitle("Curvas ROC — validação cruzada aninhada, 5 dobras, óbito em 10 anos (n = 1.560)",
              fontsize=11, fontweight="bold", y=1.03)
 fig.savefig(f"{OUT}/F01_curvas_roc.png"); plt.close(fig)
 

@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Resultados — METABRIC | FCF/UFAM</title><link rel="icon" type="image/svg+xml" href="ufam_logo.svg">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Sans+Condensed:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --tinta:#F8FAFC; --tinta-2:#FFFFFF; --tinta-3:#E2E8F0; --tinta-4:#F1F5F9;
+  --papel:#0F172A; --papel-2:#334155; --papel-3:#64748B;
+  --sinal:#0D9488; --sinal-bg:#F0FDFA; --sinal-borda:#99F6E4;
+  --alerta:#D97706; --alerta-bg:#FFFBEB; --alerta-borda:#FDE68A;
+  --falha:#DC2626; --falha-bg:#FEF2F2; --falha-borda:#FECACA;
+  --ufam-azul:#0284C7; --ufam-azul-escuro:#0369A1; --ufam-azul-bg:#F0F9FF; --ufam-azul-borda:#BAE6FD;
+  --linha:#E2E8F0; --r:6px;
+  --sombra:0 1px 3px 0 rgba(15,23,42,.05),0 1px 2px -1px rgba(15,23,42,.05);
+}
+*{box-sizing:border-box}html,body{margin:0;padding:0}
+body{background:var(--tinta);color:var(--papel);font-family:'IBM Plex Sans',system-ui,-apple-system,sans-serif;font-size:15px;line-height:1.55;-webkit-font-smoothing:antialiased}
+.dado{font-family:'IBM Plex Mono',ui-monospace,monospace;font-variant-numeric:tabular-nums}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+
+header{border-bottom:1px solid var(--linha);background:linear-gradient(180deg,#FFF,#F8FAFC);box-shadow:var(--sombra)}
+.top{display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between;padding:24px 0 20px}
+.brand-group{display:flex;gap:20px;align-items:center}
+.logo-ufam{height:78px;width:auto;max-width:90px;object-fit:contain;flex-shrink:0;border-radius:4px;background:#FFF;padding:2px;box-shadow:0 1px 4px rgba(0,0,0,.06);border:1px solid var(--tinta-3);transition:transform .2s ease}
+.logo-ufam:hover{transform:scale(1.03)}
+.inst-meta{display:flex;flex-direction:column;gap:2px}
+.inst-title{font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--ufam-azul-escuro)}
+.inst-dept{font-size:12.5px;font-weight:600;color:var(--papel-2)}
+h1{font-family:'IBM Plex Sans Condensed',sans-serif;font-weight:700;font-size:clamp(24px,3.8vw,36px);line-height:1.1;letter-spacing:-.015em;margin:6px 0 0;color:var(--papel)}
+h1 .sub{display:inline-block;color:var(--ufam-azul);font-size:.42em;letter-spacing:.18em;text-transform:uppercase;font-weight:700;background:var(--ufam-azul-bg);padding:2px 8px;border-radius:4px;border:1px solid var(--ufam-azul-borda);margin-right:8px;vertical-align:middle}
+.origem{color:var(--papel-2);font-size:13.5px;max-width:58ch;margin:6px 0 0}
+.header-actions-group{display:flex;flex-flow:row wrap;align-items:center;gap:10px;width:100%}.header-actions-group .selo{margin-left:auto}
+@media(max-width:780px){.header-actions-group .selo{margin-left:0}}
+.btn-github-topo{display:inline-flex;align-items:center;gap:8px;padding:7px 14px;background:#FFF;border:1px solid var(--tinta-3);border-radius:var(--r);color:var(--papel);font-size:13px;font-weight:600;text-decoration:none;box-shadow:var(--sombra);transition:all .15s ease}
+.btn-github-topo:hover{border-color:var(--ufam-azul);background:var(--ufam-azul-bg);color:var(--ufam-azul-escuro);box-shadow:0 2px 4px rgba(2,132,199,.12);text-decoration:none}
+.btn-github-topo svg{width:16px;height:16px;flex-shrink:0;fill:currentColor}
+.selo{border:1px solid var(--linha);border-radius:var(--r);padding:8px 14px;background:#FFF;box-shadow:var(--sombra);text-align:right}
+.selo b{display:block;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--papel-3);font-weight:600}
+.selo span{font-size:15px;font-weight:700;color:var(--ufam-azul-escuro)}
+
+.bloco-autoria{background:#FFF;border-bottom:1px solid var(--tinta-3);padding:16px 0}
+.autoria-cabecalho{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-bottom:12px}
+.autoria-rotulo{display:flex;align-items:center;gap:6px;font-size:12px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:var(--papel-3);white-space:nowrap}
+.autoria-rotulo .icone{color:var(--ufam-azul);font-size:14px}
+.autores-lista{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.autor-badge{display:inline-flex;align-items:center;gap:6px;background:var(--tinta-4);border:1px solid var(--tinta-3);border-radius:20px;padding:4px 12px;font-size:13px;font-weight:600;color:var(--papel);transition:all .15s ease}
+.autor-badge:hover{background:var(--ufam-azul-bg);border-color:var(--ufam-azul-borda);color:var(--ufam-azul-escuro)}
+.autor-badge .ponto{width:6px;height:6px;border-radius:50%;background:var(--ufam-azul)}
+.autor-badge sup{font-family:'IBM Plex Mono',monospace;color:var(--ufam-azul-escuro);font-weight:700;font-size:11px;margin-left:2px}
+.filiacoes-lista{display:grid;grid-template-columns:repeat(auto-fit,minmax(360px,1fr));gap:6px 20px;padding-top:10px;border-top:1px dashed var(--tinta-3)}
+.filiacao-item{font-size:12px;color:var(--papel-2);line-height:1.45;display:flex;align-items:flex-start;gap:8px}
+.filiacao-item b{display:inline-flex;align-items:center;justify-content:center;width:18px;height:18px;border-radius:50%;background:var(--ufam-azul-bg);color:var(--ufam-azul-escuro);border:1px solid var(--ufam-azul-borda);font-size:10.5px;font-family:'IBM Plex Mono',monospace;flex-shrink:0;margin-top:1px}
+
+.aviso{background:var(--alerta-bg);border-top:1px solid var(--alerta-borda);border-bottom:1px solid var(--alerta-borda);color:#78350F;font-size:13px;padding:12px 0}
+.aviso .wrap{display:flex;gap:12px;align-items:flex-start}
+.aviso strong{color:#92400E;font-weight:700}
+.aviso-icone{font-size:16px;line-height:1.2;color:var(--alerta);flex-shrink:0}
+
+.grade{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:28px;padding:32px 0 60px}
+@media(max-width:940px){.grade{grid-template-columns:1fr;gap:22px}}
+.painel{background:var(--tinta-2);border:1px solid var(--tinta-3);border-radius:var(--r);box-shadow:var(--sombra);overflow:hidden}
+.painel>h2{font-family:'IBM Plex Sans Condensed',sans-serif;font-size:12.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--papel-2);margin:0;padding:14px 20px;background:var(--tinta-4);border-bottom:1px solid var(--tinta-3);font-weight:700}
+.corpo{padding:20px}
+.nota{color:var(--papel-3);font-size:12.5px;margin:10px 0 0;line-height:1.5}
+
+.exemplos{display:grid;gap:8px}
+.ex{display:block;width:100%;text-align:left;cursor:pointer;background:#FFF;border:1px solid var(--tinta-3);border-radius:var(--r);color:var(--papel);padding:12px 14px;font:inherit;transition:border-color .15s,background .15s,box-shadow .15s}
+.ex:hover{border-color:var(--ufam-azul);background:var(--ufam-azul-bg)}
+.ex:focus-visible{outline:2px solid var(--ufam-azul);outline-offset:2px}
+.ex b{display:block;font-size:14px;font-weight:600;color:var(--papel)}
+.ex span{display:block;color:var(--papel-2);font-size:12.5px;margin-top:2px}
+.ex.sel{border-color:var(--ufam-azul);background:var(--ufam-azul-bg);box-shadow:0 0 0 1px var(--ufam-azul)}
+
+.campos{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:520px){.campos{grid-template-columns:1fr}}
+label{display:block;font-size:12.5px;color:var(--papel-2);margin-bottom:5px;font-weight:600}
+input,select{width:100%;background:#FFF;border:1px solid var(--tinta-3);border-radius:var(--r);color:var(--papel);padding:9px 12px;font-family:'IBM Plex Mono',monospace;font-size:14px;transition:border-color .15s,box-shadow .15s}
+input:focus,select:focus{outline:none;border-color:var(--ufam-azul);box-shadow:0 0 0 3px rgba(2,132,199,.15)}
+textarea{width:100%;min-height:86px;background:#FFF;border:1px solid var(--tinta-3);border-radius:var(--r);color:var(--papel);padding:10px 12px;font-family:'IBM Plex Mono',monospace;font-size:12.5px;resize:vertical;transition:border-color .15s,box-shadow .15s}
+textarea:focus{outline:none;border-color:var(--ufam-azul);box-shadow:0 0 0 3px rgba(2,132,199,.15)}
+
+.painel-recolhivel{background:var(--tinta-2);border:1px solid var(--tinta-3);border-radius:var(--r);box-shadow:var(--sombra);margin-top:16px;overflow:hidden}
+.painel-recolhivel summary{padding:12px 18px;font-family:'IBM Plex Sans Condensed',sans-serif;font-size:12.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--papel-2);background:var(--tinta-4);cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:10px;user-select:none;list-style:none;transition:background .15s ease,color .15s ease}
+.painel-recolhivel summary::-webkit-details-marker{display:none}
+.painel-recolhivel summary:hover{background:var(--ufam-azul-bg);color:var(--ufam-azul-escuro)}
+.painel-recolhivel[open] summary{border-bottom:1px solid var(--tinta-3);color:var(--ufam-azul-escuro)}
+.badge-opc{font-size:11px;font-weight:600;color:var(--ufam-azul);background:var(--ufam-azul-bg);border:1px solid var(--ufam-azul-borda);border-radius:12px;padding:2px 8px;text-transform:none;letter-spacing:0;white-space:nowrap}
+.badge-opc.req{color:#92400E;background:var(--alerta-bg);border-color:var(--alerta-borda)}
+
+.modelos{display:grid;gap:8px;margin-top:4px}
+.mod{display:flex;gap:12px;align-items:flex-start;padding:11px 14px;cursor:pointer;border:1px solid var(--tinta-3);border-radius:var(--r);background:#FFF;transition:all .15s ease}
+.mod:hover{border-color:var(--papel-3);background:var(--tinta-4)}
+.mod.on{border-color:var(--ufam-azul);background:var(--ufam-azul-bg);box-shadow:0 0 0 1px var(--ufam-azul)}
+.mod input{width:auto;margin-top:3px;accent-color:var(--ufam-azul)}
+.mod .t{font-size:14px;font-weight:600;color:var(--papel)}
+.mod .d{font-size:12.5px;color:var(--papel-2)}
+.mod .auc{margin-left:auto;font-family:'IBM Plex Mono',monospace;font-size:13px;font-weight:600;color:var(--ufam-azul-escuro);white-space:nowrap;text-align:right}
+.mod .auc small{display:block;font-weight:400;font-size:10.5px;color:var(--papel-3)}
+
+.risco{padding:22px 20px;border-bottom:1px solid var(--tinta-3);background:#FFF}
+.numero{font-family:'IBM Plex Sans Condensed',sans-serif;font-size:68px;font-weight:700;line-height:.92;letter-spacing:-.03em;color:var(--papel);margin-top:4px}
+.numero small{font-size:.36em;font-weight:600;color:var(--papel-3);margin-left:4px}
+.numero.vazio{font-size:24px;line-height:1.3;letter-spacing:0;color:var(--papel-3);font-family:'IBM Plex Sans',sans-serif;font-weight:600}
+.rot{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--papel-3);font-weight:700}
+
+.faixa{margin-top:18px}
+.trilho{position:relative;height:36px;border:1px solid var(--tinta-3);border-radius:var(--r);display:flex;overflow:hidden;background:var(--tinta-4)}
+.seg{flex:1;display:flex;align-items:center;justify-content:center;font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--papel-3);font-weight:600;border-right:1px solid var(--tinta-3);transition:all .2s ease}
+.seg:last-child{border-right:0}
+.seg.on{font-weight:700}
+.seg.b.on{background:var(--sinal);color:#FFF}
+.seg.m.on{background:var(--alerta);color:#FFF}
+.seg.a.on{background:var(--falha);color:#FFF}
+.marca{position:absolute;top:-4px;bottom:-4px;width:3px;background:#0F172A;box-shadow:0 0 0 2px #FFF;transition:left .35s cubic-bezier(.4,0,.2,1);z-index:2}
+.legenda{display:flex;justify-content:space-between;font-size:12px;color:var(--papel-3);margin-top:7px;font-family:'IBM Plex Mono',monospace}
+
+.confianca{padding:20px;background:#FFF}
+.veredito{display:flex;gap:12px;align-items:center;padding:14px 16px;border-radius:var(--r);border:1px solid;font-weight:500;font-size:14px;line-height:1.45}
+.veredito.ok{border-color:var(--sinal-borda);background:var(--sinal-bg);color:#115E59}
+.veredito.nao{border-color:var(--falha-borda);background:var(--falha-bg);color:#991B1B}
+.veredito.neutro{border-color:var(--tinta-3);background:var(--tinta-4);color:var(--papel-2)}
+.veredito .ic{font-size:24px;line-height:1;flex-shrink:0}
+.escala{margin-top:16px}
+.escala h3{font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--papel-2);margin:0 0 10px;font-weight:700}
+.linha-auc{display:grid;grid-template-columns:96px 1fr 124px;gap:10px;align-items:center;padding:6px 8px;font-size:13px;border-radius:4px}
+.barra{position:relative;height:16px;background:var(--tinta-4);border:1px solid var(--tinta-3);border-radius:3px}
+.barra .acaso{position:absolute;top:-3px;bottom:-3px;width:2px;background:#94A3B8}
+.barra .ic{position:absolute;top:3px;bottom:3px;background:var(--sinal);opacity:.4;border-radius:2px}
+.barra .ic.ruim{background:var(--falha);opacity:.45}
+.barra .pt{position:absolute;top:1px;bottom:1px;width:3px;background:var(--sinal);border-radius:1px}
+.barra .pt.ruim{background:var(--falha)}
+.linha-auc.foco{background:var(--ufam-azul-bg);border:1px solid var(--ufam-azul-borda)}
+.linha-auc .v{font-family:'IBM Plex Mono',monospace;color:var(--papel-2);text-align:right;font-size:12px;font-weight:500}
+
+.probs{display:grid;gap:6px;margin-top:12px}
+.prob{display:grid;grid-template-columns:96px 1fr 52px;gap:10px;align-items:center;font-size:13px}
+.pb{height:14px;background:var(--tinta-4);border:1px solid var(--tinta-3);border-radius:3px;overflow:hidden}
+.pb i{display:block;height:100%;background:var(--ufam-azul);opacity:.6;transition:width .35s ease}
+.prob.top i{opacity:1;background:var(--sinal)}
+
+table{width:100%;border-collapse:collapse;font-size:13px;margin-top:8px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--tinta-3)}
+th{color:var(--papel-3);font-weight:700;font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;background:var(--tinta-4)}
+td.n{font-family:'IBM Plex Mono',monospace;text-align:right}
+tr.destaque td{background:var(--ufam-azul-bg);font-weight:600}
+
+details{border-top:1px solid var(--tinta-3);padding:14px 20px;background:#FFF}
+details summary{cursor:pointer;font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--papel-2);font-weight:700}
+details summary:focus-visible{outline:2px solid var(--ufam-azul);outline-offset:2px}
+details[open] summary{color:var(--ufam-azul-escuro)}
+.det{padding-top:12px}
+
+.bt{background:var(--ufam-azul);color:#FFF;border:0;border-radius:var(--r);padding:11px 20px;font:inherit;font-weight:700;cursor:pointer;font-size:14.5px;box-shadow:0 1px 2px rgba(0,0,0,.08);transition:all .15s ease}
+.bt:hover{background:var(--ufam-azul-escuro);box-shadow:0 2px 4px rgba(0,0,0,.12)}
+.bt.sec{background:#FFF;color:var(--papel);border:1px solid var(--tinta-3);box-shadow:none}
+.bt.sec:hover{border-color:var(--ufam-azul);background:var(--ufam-azul-bg);color:var(--ufam-azul-escuro)}
+.acoes{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.status{font-size:13px;color:var(--papel-2);margin-top:10px;min-height:18px;line-height:1.4}
+.status.erro{color:var(--falha);font-weight:600}
+.status.ok{color:var(--sinal);font-weight:600}
+
+.roc-area{display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);gap:20px;align-items:start}
+@media(max-width:780px){.roc-area{grid-template-columns:1fr}}
+.leg{display:grid;gap:4px;font-size:13px}
+.leg .it{display:flex;gap:8px;align-items:center;cursor:pointer;padding:4px 6px;border-radius:4px;border:1px solid transparent}
+.leg .it:hover{background:var(--tinta-4);border-color:var(--tinta-3)}
+.leg .it.off{opacity:.4}
+.leg .it.atual{background:var(--ufam-azul-bg);border-color:var(--ufam-azul-borda);font-weight:600}
+.leg .sw{width:16px;height:3px;border-radius:2px;flex:none}
+.leg .nm{flex:1}
+.leg .vl{font-family:'IBM Plex Mono',monospace;color:var(--papel-2)}
+
+.explica{display:grid;gap:12px}
+.alg{border:1px solid var(--tinta-3);border-radius:var(--r);padding:14px 16px;background:#FFF}
+.alg.atual{border-color:var(--ufam-azul);background:var(--ufam-azul-bg)}
+.alg h4{margin:0 0 5px;font-size:14.5px;font-weight:700;color:var(--papel)}
+.alg p{margin:0;font-size:13px;color:var(--papel-2);line-height:1.5}
+.alg .met{margin-top:8px;font-family:'IBM Plex Mono',monospace;font-size:12px;color:var(--ufam-azul-escuro);font-weight:600}
+
+footer{border-top:1px solid var(--linha);background:#FFF;padding:32px 0 48px;color:var(--papel-2);font-size:13px}
+footer .footer-content{display:flex;flex-direction:column;gap:16px}
+.footer-authorship{padding:16px;background:var(--tinta-4);border-radius:var(--r);border:1px solid var(--tinta-3)}
+.footer-authorship h4{margin:0 0 8px;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--ufam-azul-escuro);font-weight:700}
+.footer-authorship p{margin:4px 0;line-height:1.5}
+footer a{color:var(--ufam-azul);text-decoration:none;font-weight:600}
+footer a:hover{text-decoration:underline}
+.chip{display:inline-block;font-family:'IBM Plex Mono',monospace;font-size:11.5px;background:#FFF;border:1px solid var(--tinta-3);border-radius:4px;padding:2px 8px;color:var(--papel-2);margin-right:6px;font-weight:500}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+
+/* ===== Modo simples e tabela de genes ===== */
+.modos{background:#FFF;border-bottom:1px solid var(--tinta-3);position:sticky;top:0;z-index:20}
+.modos .wrap{display:flex;gap:6px;align-items:flex-end;padding-top:10px;flex-wrap:wrap}
+.aba{font:inherit;font-weight:700;font-size:14px;padding:10px 18px;border:1px solid var(--tinta-3);border-bottom:0;border-radius:var(--r) var(--r) 0 0;background:var(--tinta-4);color:var(--papel-2);cursor:pointer}
+.aba small{display:block;font-weight:500;font-size:11.5px;color:var(--papel-3)}
+.aba[aria-selected="true"]{background:var(--ufam-azul-bg);color:var(--ufam-azul-escuro);border-color:var(--ufam-azul-borda);box-shadow:inset 0 3px 0 var(--ufam-azul)}
+.aba:focus-visible{outline:2px solid var(--ufam-azul);outline-offset:2px}
+.simples-grade{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:28px;padding:28px 0 36px;align-items:start}
+@media(max-width:940px){.simples-grade{grid-template-columns:1fr}}
+.passo{display:flex;gap:10px;align-items:center}
+.passo i{font-style:normal;flex:none;width:26px;height:26px;border-radius:50%;background:var(--ufam-azul);color:#FFF;font-weight:700;font-size:13px;display:flex;align-items:center;justify-content:center}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.chipbt{font:inherit;font-size:13px;font-weight:600;padding:7px 12px;border-radius:20px;border:1px solid var(--tinta-3);background:#FFF;color:var(--papel);cursor:pointer}
+.chipbt:hover{border-color:var(--ufam-azul);background:var(--ufam-azul-bg)}
+.chipbt.on{border-color:var(--ufam-azul);background:var(--ufam-azul-bg);color:var(--ufam-azul-escuro);box-shadow:0 0 0 1px var(--ufam-azul)}
+.chipbt.expl{border-style:dashed}
+.gcards{display:grid;gap:12px;margin-top:14px}
+.gcard{border:1px solid var(--tinta-3);border-radius:var(--r);padding:12px 14px;background:#FFF}
+.gcard.off{opacity:.55;background:var(--tinta-4)}
+.gtop{display:flex;gap:10px;align-items:flex-start}
+.gtop input[type=checkbox]{width:auto;margin-top:5px;accent-color:var(--ufam-azul)}
+.gnome{font-weight:700;font-size:15px;font-family:'IBM Plex Mono',monospace;text-transform:uppercase}
+.gdesc{font-size:12.5px;color:var(--papel-2);line-height:1.35}
+.tag{display:inline-block;font-size:11px;font-weight:700;padding:1px 7px;border-radius:10px;margin-left:6px;vertical-align:middle;letter-spacing:.02em}
+.tag.r{background:var(--falha-bg);color:#991B1B;border:1px solid var(--falha-borda)}
+.tag.p{background:var(--sinal-bg);color:#115E59;border:1px solid var(--sinal-borda)}
+.grow{display:grid;grid-template-columns:1fr 78px;gap:12px;align-items:center;margin-top:8px}
+.grow input[type=range]{padding:0;border:0;box-shadow:none;accent-color:var(--ufam-azul);height:24px;background:transparent}
+.grow input[type=number]{padding:6px 8px;font-size:14px;text-align:right}
+.gleg{display:flex;justify-content:space-between;font-size:11px;color:var(--papel-3);margin-top:-2px}
+.gler{font-size:12.5px;color:var(--papel-2);margin-top:4px;line-height:1.4}
+.gaviso{font-size:12px;color:#92400E;background:var(--alerta-bg);border:1px solid var(--alerta-borda);border-radius:4px;padding:5px 8px;margin-top:6px}
+.res{position:sticky;top:78px}
+@media(max-width:940px){.res{position:static}}
+.res .numero{font-size:72px}
+.frase{font-size:14.5px;line-height:1.5;margin:14px 0 0;color:var(--papel)}
+.contrib{margin-top:16px;display:grid;gap:5px}
+.contrib h3{font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--papel-2);margin:0 0 4px;font-weight:700}
+.crow{display:grid;grid-template-columns:70px 1fr 54px;gap:8px;align-items:center;font-size:12.5px}
+.cbar{position:relative;height:14px;background:var(--tinta-4);border:1px solid var(--tinta-3);border-radius:3px}
+.cbar::after{content:"";position:absolute;left:50%;top:-2px;bottom:-2px;width:1px;background:#94A3B8}
+.cbar i{position:absolute;top:1px;bottom:1px;border-radius:2px}
+.cbar i.r{background:var(--falha);opacity:.75}.cbar i.p{background:var(--sinal);opacity:.85}
+.confiab{margin-top:16px;font-size:12.5px;color:var(--papel-2);background:var(--alerta-bg);border:1px solid var(--alerta-borda);border-radius:var(--r);padding:10px 12px;line-height:1.5}
+.btlink{background:none;border:0;color:var(--ufam-azul);font:inherit;font-weight:600;cursor:pointer;padding:0;text-decoration:underline}
+.tg-barra{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:12px 0}
+.tg-barra input[type=search]{max-width:260px}
+.tg-barra label{display:flex;gap:6px;align-items:center;margin:0;font-weight:500}
+.tg-barra input[type=checkbox]{width:auto;accent-color:var(--ufam-azul)}
+.tg-scroll{max-height:460px;overflow:auto;border:1px solid var(--tinta-3);border-radius:var(--r)}
+.tg-scroll table{margin:0}.tg-scroll th{position:sticky;top:0;z-index:1}
+.nv-alto{color:#991B1B;font-weight:600}.nv-baixo{color:#0369A1;font-weight:600}
+.aviso-parcial{background:var(--alerta-bg);border:1px solid var(--alerta-borda);color:#92400E;border-radius:var(--r);padding:10px 14px;font-size:13px;margin-bottom:16px}
+[hidden]{display:none!important}
+
+.pagina{max-width:900px;margin:0 auto;padding:28px 24px 60px}
+.pagina h2{font-size:21px;margin:38px 0 10px;padding-top:14px;border-top:1px solid var(--linha);letter-spacing:0;text-transform:none;color:var(--papel)}
+.pagina h3{font-size:16px;margin:22px 0 6px;letter-spacing:0;text-transform:none;color:var(--papel)}
+.pagina p,.pagina li{font-size:15px;line-height:1.65;color:var(--papel-2);max-width:74ch}
+.pagina li{margin:5px 0}.pagina a{color:var(--ufam-azul-escuro)}
+.pagina figure{margin:18px 0 26px}.pagina figure img{max-width:100%;height:auto;border:1px solid var(--linha);border-radius:6px;background:#fff}
+.pagina figcaption{font-size:13.5px;color:var(--papel-2);margin:6px 0;line-height:1.5}
+.rola{overflow-x:auto;border:1px solid var(--linha);border-radius:6px;background:#fff}
+.rola table{border-collapse:collapse;width:100%;font-size:13.5px}.rola th,.rola td{padding:7px 11px;text-align:left;border-bottom:1px solid var(--linha);vertical-align:top;text-transform:none;letter-spacing:0}
+.rola th{background:var(--tinta-4);color:var(--papel);font-weight:600}.rola .n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.pagina .compara td,.pagina .compara th{text-align:left;white-space:normal;font-family:inherit}
+.rola table{margin:0}.navp a[aria-current]{background:var(--ufam-azul);color:#fff}
+.indice{columns:2;column-gap:32px;padding-left:20px;margin:8px 0 0}.indice li{break-inside:avoid}
+.navp{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0 0}
+.caixa{border:1px solid var(--alerta-borda);background:var(--alerta-bg);border-radius:6px;padding:12px 16px;margin:16px 0}.caixa p{margin:4px 0}
+.formula{font-family:'IBM Plex Mono',monospace;font-size:13.5px;background:var(--tinta-4);border-radius:6px;padding:10px 14px;overflow-x:auto;white-space:nowrap}
+code{font-family:'IBM Plex Mono',monospace;font-size:.92em}
+@media(max-width:600px){.indice{columns:1}.pagina{padding:20px 14px 40px}}
+</style></head><body>
+<header><div class="pagina" style="padding-bottom:20px"><span class="inst-title">Universidade Federal do Amazonas · Faculdade de Ciências Farmacêuticas</span>
+<h1><span class="sub">METABRIC</span>Resultados</h1><p>Câncer de mama: 1.897 pacientes, 489 genes. Clique em uma figura para ampliá-la.</p><nav class="navp" aria-label="Páginas"><a class="btn-github-topo" href="./">Painel de inferência</a><a class="btn-github-topo" href="resultados.html" aria-current=page>Resultados</a><a class="btn-github-topo" href="metodologia.html">Metodologia estatística</a><a class="btn-github-topo" href="tcga-cesc/resultados.html">Resultados TCGA-CESC →</a></nav></div></header>
+<main class="pagina" style="padding-top:8px"><p><strong>Uso exclusivo em pesquisa e ensino.</strong> Não é dispositivo médico e não deve orientar decisão clínica.</p>
+<ol class="indice"><li><a href="#sintese">Síntese</a></li><li><a href="#coorte">Pacientes</a></li><li><a href="#diferencial">Genes que distinguem os subtipos</a></li><li><a href="#sobrevida">Genes associados à sobrevida</a></li><li><a href="#assinatura">Assinatura multigênica</a></li><li><a href="#modelos">Os 16 modelos de óbito em 10 anos</a></li><li><a href="#mutacoes">Mutações</a></li><li><a href="#complementares">Estágio e tratamento</a></li></ol><section id="sintese"><h2>Síntese</h2><ul><li><b>125 dos 489 genes</b> associam-se à sobrevida global (FDR &lt; 0,05): 61 com maior e 64 com menor sobrevida.</li><li><b>Predição de óbito em 10 anos:</b> o melhor dos 16 modelos (XGBoost, combinado) tem AUC 0,744 (IC 95% 0,719–0,768).</li><li><b>Os genes acrescentam pouco às variáveis clínicas:</b> a diferença para o melhor modelo clínico é 0,008 (IC 95% −0,007 a 0,022).</li><li><b>Nada foi validado em outra coorte.</b></li></ul></section><section id="coorte"><h2>Pacientes</h2><figure class="tb"><figcaption><b>Características por subtipo</b> (1.897 pacientes, 1.098 óbitos)</figcaption><div class="rola"><table><tr><th>Subtipo</th><th class=n>n</th><th class=n>Óbitos</th><th class=n>Idade mediana</th><th class=n>Grau 3</th><th class=n>Linfonodo +</th><th class=n>Sobrevida mediana (meses)</th></tr><tr><td>LumA</td><td class=n>679</td><td class=n>364 (54%)</td><td class=n>63</td><td class=n>26%</td><td class=n>42%</td><td class=n>187</td></tr><tr><td>LumB</td><td class=n>461</td><td class=n>303 (66%)</td><td class=n>66</td><td class=n>56%</td><td class=n>51%</td><td class=n>123</td></tr><tr><td>Her2</td><td class=n>220</td><td class=n>155 (70%)</td><td class=n>59</td><td class=n>74%</td><td class=n>57%</td><td class=n>104</td></tr><tr><td>Basal</td><td class=n>199</td><td class=n>111 (56%)</td><td class=n>54</td><td class=n>90%</td><td class=n>54%</td><td class=n>131</td></tr><tr><td>claudin-low</td><td class=n>198</td><td class=n>89 (45%)</td><td class=n>58</td><td class=n>68%</td><td class=n>48%</td><td class=n>219</td></tr><tr><td>Normal</td><td class=n>140</td><td class=n>76 (54%)</td><td class=n>58</td><td class=n>34%</td><td class=n>40%</td><td class=n>159</td></tr></table></div></figure><figure><a href="figuras/R_F01_distribuicao_subtipos.png"><img loading="lazy" src="figuras/R_F01_distribuicao_subtipos.png" alt="&lt;b&gt;Subtipos e proporção de óbitos.&lt;/b&gt;"></a><figcaption><b>Subtipos e proporção de óbitos.</b></figcaption></figure></section><section id="diferencial"><h2>Genes que distinguem os subtipos</h2><figure class="tb"><figcaption><b>Expressão diferencial</b>: FDR &lt; 0,01 e diferença de pelo menos 0,5 desvio-padrão</figcaption><div class="rola"><table><tr><th>Subtipo</th><th class=n>Genes diferenciais</th><th class=n>Mais expressos</th><th class=n>Menos expressos</th></tr><tr><td>Basal</td><td class=n>151</td><td class=n>89</td><td class=n>62</td></tr><tr><td>Her2</td><td class=n>63</td><td class=n>36</td><td class=n>27</td></tr><tr><td>LumA</td><td class=n>77</td><td class=n>30</td><td class=n>47</td></tr><tr><td>LumB</td><td class=n>92</td><td class=n>33</td><td class=n>59</td></tr><tr><td>Normal</td><td class=n>78</td><td class=n>38</td><td class=n>40</td></tr><tr><td>claudin-low</td><td class=n>107</td><td class=n>62</td><td class=n>45</td></tr></table></div></figure><figure><a href="figuras/R_F02_volcano_por_subtipo.png"><img loading="lazy" src="figuras/R_F02_volcano_por_subtipo.png" alt="&lt;b&gt;Volcano por subtipo.&lt;/b&gt; Cada ponto é um gene."></a><figcaption><b>Volcano por subtipo.</b> Cada ponto é um gene.</figcaption></figure><figure><a href="figuras/R_F03_heatmap_genes_discriminantes.png"><img loading="lazy" src="figuras/R_F03_heatmap_genes_discriminantes.png" alt="&lt;b&gt;Genes mais discriminantes.&lt;/b&gt; Expressão média por subtipo."></a><figcaption><b>Genes mais discriminantes.</b> Expressão média por subtipo.</figcaption></figure><p>Entre 11 classificadores de subtipo, o melhor foi Gradient Boosting, com acurácia de 78,7% e acurácia balanceada de 72,6%.</p><figure><a href="figuras/F08_matriz_confusao_subtipo.png"><img loading="lazy" src="figuras/F08_matriz_confusao_subtipo.png" alt="&lt;b&gt;Matriz de confusão do melhor classificador.&lt;/b&gt; Os erros se concentram entre subtipos próximos."></a><figcaption><b>Matriz de confusão do melhor classificador.</b> Os erros se concentram entre subtipos próximos.</figcaption></figure></section><section id="sobrevida"><h2>Genes associados à sobrevida</h2><figure class="tb"><figcaption><b>Maior expressão, menor sobrevida</b> (12 de menor p)</figcaption><div class="rola"><table><tr><th>Gene</th><th class=n>HR</th><th class=n>IC 95%</th><th class=n>p</th><th class=n>FDR</th><th class=n>HR, óbito por câncer</th></tr><tr><td><i>GSK3B</i></td><td class=n>1,22</td><td class=n>1,16–1,29</td><td class=n>7,7×10<sup>−13</sup></td><td class=n>3,8×10<sup>−10</sup></td><td class=n>1,33</td></tr><tr><td><i>AURKA</i></td><td class=n>1,19</td><td class=n>1,12–1,26</td><td class=n>4,0×10<sup>−9</sup></td><td class=n>2,6×10<sup>−7</sup></td><td class=n>1,46</td></tr><tr><td><i>VEGFA</i></td><td class=n>1,16</td><td class=n>1,10–1,23</td><td class=n>1,8×10<sup>−7</sup></td><td class=n>5,8×10<sup>−6</sup></td><td class=n>1,21</td></tr><tr><td><i>FANCD2</i></td><td class=n>1,16</td><td class=n>1,10–1,23</td><td class=n>5,4×10<sup>−7</sup></td><td class=n>1,5×10<sup>−5</sup></td><td class=n>1,32</td></tr><tr><td><i>E2F7</i></td><td class=n>1,15</td><td class=n>1,08–1,21</td><td class=n>2,0×10<sup>−6</sup></td><td class=n>5,1×10<sup>−5</sup></td><td class=n>1,28</td></tr><tr><td><i>KRAS</i></td><td class=n>1,15</td><td class=n>1,09–1,22</td><td class=n>2,7×10<sup>−6</sup></td><td class=n>6,3×10<sup>−5</sup></td><td class=n>1,20</td></tr><tr><td><i>SLC19A1</i></td><td class=n>1,14</td><td class=n>1,08–1,21</td><td class=n>5,6×10<sup>−6</sup></td><td class=n>1,2×10<sup>−4</sup></td><td class=n>1,24</td></tr><tr><td><i>TUBB4B</i></td><td class=n>1,14</td><td class=n>1,08–1,21</td><td class=n>8,9×10<sup>−6</sup></td><td class=n>1,9×10<sup>−4</sup></td><td class=n>1,23</td></tr><tr><td><i>WWOX</i></td><td class=n>1,12</td><td class=n>1,07–1,19</td><td class=n>1,6×10<sup>−5</sup></td><td class=n>3,0×10<sup>−4</sup></td><td class=n>1,06</td></tr><tr><td><i>RPS6KB2</i></td><td class=n>1,13</td><td class=n>1,07–1,20</td><td class=n>2,9×10<sup>−5</sup></td><td class=n>5,0×10<sup>−4</sup></td><td class=n>1,23</td></tr><tr><td><i>CTCF</i></td><td class=n>1,13</td><td class=n>1,07–1,20</td><td class=n>3,0×10<sup>−5</sup></td><td class=n>5,0×10<sup>−4</sup></td><td class=n>1,17</td></tr><tr><td><i>EIF4EBP1</i></td><td class=n>1,13</td><td class=n>1,06–1,19</td><td class=n>4,5×10<sup>−5</sup></td><td class=n>6,8×10<sup>−4</sup></td><td class=n>1,23</td></tr></table></div></figure><figure class="tb"><figcaption><b>Maior expressão, maior sobrevida</b> (12 de menor p)</figcaption><div class="rola"><table><tr><th>Gene</th><th class=n>HR</th><th class=n>IC 95%</th><th class=n>p</th><th class=n>FDR</th><th class=n>HR, óbito por câncer</th></tr><tr><td><i>STAT5A</i></td><td class=n>0,81</td><td class=n>0,76–0,86</td><td class=n>6,9×10<sup>−12</sup></td><td class=n>1,7×10<sup>−9</sup></td><td class=n>0,75</td></tr><tr><td><i>SPRY2</i></td><td class=n>0,81</td><td class=n>0,76–0,86</td><td class=n>1,6×10<sup>−10</sup></td><td class=n>2,6×10<sup>−8</sup></td><td class=n>0,86</td></tr><tr><td><i>IGF1</i></td><td class=n>0,80</td><td class=n>0,75–0,86</td><td class=n>8,4×10<sup>−10</sup></td><td class=n>1,0×10<sup>−7</sup></td><td class=n>0,82</td></tr><tr><td><i>ABCB1</i></td><td class=n>0,82</td><td class=n>0,77–0,88</td><td class=n>2,7×10<sup>−9</sup></td><td class=n>2,6×10<sup>−7</sup></td><td class=n>0,88</td></tr><tr><td><i>LAMA2</i></td><td class=n>0,84</td><td class=n>0,79–0,89</td><td class=n>4,1×10<sup>−9</sup></td><td class=n>2,6×10<sup>−7</sup></td><td class=n>0,86</td></tr><tr><td><i>FLT3</i></td><td class=n>0,82</td><td class=n>0,77–0,88</td><td class=n>4,3×10<sup>−9</sup></td><td class=n>2,6×10<sup>−7</sup></td><td class=n>0,79</td></tr><tr><td><i>STAT5B</i></td><td class=n>0,84</td><td class=n>0,79–0,89</td><td class=n>8,9×10<sup>−9</sup></td><td class=n>4,8×10<sup>−7</sup></td><td class=n>0,74</td></tr><tr><td><i>CDKN2C</i></td><td class=n>0,82</td><td class=n>0,76–0,87</td><td class=n>1,0×10<sup>−8</sup></td><td class=n>5,0×10<sup>−7</sup></td><td class=n>0,87</td></tr><tr><td><i>PDGFRA</i></td><td class=n>0,84</td><td class=n>0,80–0,89</td><td class=n>1,4×10<sup>−8</sup></td><td class=n>6,2×10<sup>−7</sup></td><td class=n>0,94</td></tr><tr><td><i>RPS6</i></td><td class=n>0,85</td><td class=n>0,81–0,90</td><td class=n>4,0×10<sup>−8</sup></td><td class=n>1,6×10<sup>−6</sup></td><td class=n>0,88</td></tr><tr><td><i>CCND2</i></td><td class=n>0,85</td><td class=n>0,80–0,90</td><td class=n>6,0×10<sup>−8</sup></td><td class=n>2,3×10<sup>−6</sup></td><td class=n>0,90</td></tr><tr><td><i>BCL2</i></td><td class=n>0,85</td><td class=n>0,80–0,90</td><td class=n>1,4×10<sup>−7</sup></td><td class=n>5,0×10<sup>−6</sup></td><td class=n>0,72</td></tr></table></div></figure><p>A lista completa está em <a href="https://github.com/micael-oliveira-ufam/ferramenta-preditiva-risco-cancer-de-mama/blob/main/06_tabelas/G01_genes_sobrevida_significativos.csv"><code>G01_genes_sobrevida_significativos.csv</code></a>. Em 12 dos 20 genes de menor p, o efeito muda ao longo do tempo (riscos não proporcionais); nesses, o HR é uma média do período.</p><figure><a href="figuras/F06_genes_forest.png"><img loading="lazy" src="figuras/F06_genes_forest.png" alt="&lt;b&gt;Hazard ratios e IC 95%.&lt;/b&gt;"></a><figcaption><b>Hazard ratios e IC 95%.</b></figcaption></figure><figure><a href="figuras/R_F06_km_subtipos.png"><img loading="lazy" src="figuras/R_F06_km_subtipos.png" alt="&lt;b&gt;Sobrevida global por subtipo.&lt;/b&gt; Kaplan-Meier."></a><figcaption><b>Sobrevida global por subtipo.</b> Kaplan-Meier.</figcaption></figure><figure><a href="figuras/R_F07_km_top4_genes.png"><img loading="lazy" src="figuras/R_F07_km_top4_genes.png" alt="&lt;b&gt;Sobrevida pelos quatro genes de menor p&lt;/b&gt;, divididos pela mediana de expressão."></a><figcaption><b>Sobrevida pelos quatro genes de menor p</b>, divididos pela mediana de expressão.</figcaption></figure><figure><a href="figuras/R_F08_heatmap_cox_estratificado.png"><img loading="lazy" src="figuras/R_F08_heatmap_cox_estratificado.png" alt="&lt;b&gt;O efeito depende do subtipo.&lt;/b&gt; Cox refeito dentro de cada grupo."></a><figcaption><b>O efeito depende do subtipo.</b> Cox refeito dentro de cada grupo.</figcaption></figure></section><section id="assinatura"><h2>Assinatura multigênica</h2><figure class="tb"><figcaption><b>Discriminação em 25 partições 70/30</b></figcaption><div class="rola"><table><tr><th>Modelo</th><th class=n>C-index médio</th><th class=n>Desvio-padrão</th><th class=n>Mínimo–máximo</th></tr><tr><td>Assinatura gênica (LASSO lambda.1se)</td><td class=n>0,555</td><td class=n>0,035</td><td class=n>0,500–0,611</td></tr><tr><td>Clínico</td><td class=n>0,655</td><td class=n>0,014</td><td class=n>0,627–0,689</td></tr><tr><td>Combinado</td><td class=n>0,656</td><td class=n>0,014</td><td class=n>0,634–0,691</td></tr></table></div></figure><p>Somar a assinatura às variáveis clínicas muda o C-index em 0,0003 (p = 0,702). Os genes selecionados com mais frequência foram <i>GSK3B</i> (72%), <i>STAT5A</i> (60%), <i>FLT3</i> (32%), <i>SPRY2</i> (32%).</p><figure><a href="figuras/R_F13_estabilidade_validacao_repetida.png"><img loading="lazy" src="figuras/R_F13_estabilidade_validacao_repetida.png" alt="&lt;b&gt;C-index e estabilidade da seleção de genes.&lt;/b&gt;"></a><figcaption><b>C-index e estabilidade da seleção de genes.</b></figcaption></figure><figure><a href="figuras/R_F09_km_grupos_risco_validacao.png"><img loading="lazy" src="figuras/R_F09_km_grupos_risco_validacao.png" alt="&lt;b&gt;Grupos de risco da assinatura&lt;/b&gt; nos 30% da coorte não usados no ajuste."></a><figcaption><b>Grupos de risco da assinatura</b> nos 30% da coorte não usados no ajuste.</figcaption></figure></section><section id="modelos"><h2>Os 16 modelos de óbito em 10 anos</h2><figure class="tb"><figcaption><b>Desempenho dos 16 modelos</b>, em validação cruzada aninhada. 1.560 pacientes, 702 óbitos. O Brier de quem atribui o mesmo risco a todas é 0,247.</figcaption><div class="rola"><table><tr><th>Modelo</th><th class=n>AUC</th><th class=n>IC 95%</th><th class=n>Variação em 5 sorteios</th><th class=n>Brier calibrado</th></tr><tr><td>Combinado · XGBoost</td><td class=n>0,744</td><td class=n>0,719–0,768</td><td class=n>0,736–0,745</td><td class=n>0,206</td></tr><tr><td>Clínico · XGBoost</td><td class=n>0,736</td><td class=n>0,711–0,761</td><td class=n>0,729–0,736</td><td class=n>0,209</td></tr><tr><td>Clínico · Rede neural (MLP)</td><td class=n>0,736</td><td class=n>0,711–0,761</td><td class=n>0,728–0,738</td><td class=n>0,209</td></tr><tr><td>Clínico · Gradient Boosting</td><td class=n>0,733</td><td class=n>0,708–0,758</td><td class=n>0,727–0,733</td><td class=n>0,210</td></tr><tr><td>Clínico · Random Forest</td><td class=n>0,732</td><td class=n>0,707–0,757</td><td class=n>0,726–0,732</td><td class=n>0,211</td></tr><tr><td>Combinado · Extra Trees</td><td class=n>0,723</td><td class=n>0,698–0,748</td><td class=n>0,720–0,726</td><td class=n>0,211</td></tr><tr><td>Clínico · Regressão logística</td><td class=n>0,718</td><td class=n>0,693–0,743</td><td class=n>0,711–0,719</td><td class=n>0,216</td></tr><tr><td>Clínico · Extra Trees</td><td class=n>0,718</td><td class=n>0,692–0,743</td><td class=n>0,712–0,718</td><td class=n>0,214</td></tr><tr><td>Combinado · Random Forest</td><td class=n>0,706</td><td class=n>0,680–0,731</td><td class=n>0,703–0,713</td><td class=n>0,215</td></tr><tr><td>Combinado · Regressão logística</td><td class=n>0,691</td><td class=n>0,665–0,717</td><td class=n>0,678–0,698</td><td class=n>0,222</td></tr><tr><td>Combinado · Rede neural (MLP)</td><td class=n>0,672</td><td class=n>0,645–0,698</td><td class=n>0,649–0,673</td><td class=n>0,227</td></tr><tr><td>Genes · XGBoost</td><td class=n>0,654</td><td class=n>0,627–0,681</td><td class=n>0,641–0,656</td><td class=n>0,232</td></tr><tr><td>Genes · Extra Trees</td><td class=n>0,646</td><td class=n>0,619–0,673</td><td class=n>0,646–0,659</td><td class=n>0,231</td></tr><tr><td>Genes · Random Forest</td><td class=n>0,646</td><td class=n>0,619–0,673</td><td class=n>0,643–0,650</td><td class=n>0,232</td></tr><tr><td>Genes · Regressão logística</td><td class=n>0,631</td><td class=n>0,604–0,659</td><td class=n>0,620–0,641</td><td class=n>0,235</td></tr><tr><td>Genes · Rede neural (MLP)</td><td class=n>0,615</td><td class=n>0,587–0,643</td><td class=n>0,597–0,615</td><td class=n>0,239</td></tr></table></div></figure><p>O melhor modelo só com genes tem AUC 0,654; o melhor clínico, 0,736. Escolher o maior de 16 valores também é um pouco otimista.</p><figure><a href="figuras/F01_curvas_roc.png"><img loading="lazy" src="figuras/F01_curvas_roc.png" alt="&lt;b&gt;Curvas ROC&lt;/b&gt; dos 16 modelos, na validação aninhada."></a><figcaption><b>Curvas ROC</b> dos 16 modelos, na validação aninhada.</figcaption></figure><figure><a href="figuras/F04_confiabilidade_estratos.png"><img loading="lazy" src="figuras/F04_confiabilidade_estratos.png" alt="&lt;b&gt;Discriminação por grupo&lt;/b&gt;, na regressão logística com seleção L1"></a><figcaption><b>Discriminação por grupo</b>, na regressão logística com seleção L1. No Basal e no estágio III–IV o intervalo inclui 0,5: a predição não se distingue do acaso.</figcaption></figure><figure><a href="figuras/F05_tercis_risco.png"><img loading="lazy" src="figuras/F05_tercis_risco.png" alt="&lt;b&gt;Desfecho por terço de risco previsto&lt;/b&gt;, no mesmo modelo."></a><figcaption><b>Desfecho por terço de risco previsto</b>, no mesmo modelo.</figcaption></figure></section><section id="mutacoes"><h2>Mutações</h2><figure class="tb"><figcaption><b>Mutações associadas à sobrevida</b> (FDR &lt; 0,05, entre 71 genes com frequência de pelo menos 2%)</figcaption><div class="rola"><table><tr><th>Gene</th><th class=n>Frequência</th><th class=n>HR</th><th class=n>IC 95%</th><th class=n>p</th><th class=n>FDR</th></tr><tr><td><i>GATA3</i></td><td class=n>12,1%</td><td class=n>0,59</td><td class=n>0,48–0,72</td><td class=n>4,7×10<sup>−7</sup></td><td class=n>3,3×10<sup>−5</sup></td></tr><tr><td><i>CBFB</i></td><td class=n>4,8%</td><td class=n>0,50</td><td class=n>0,36–0,70</td><td class=n>3,7×10<sup>−5</sup></td><td class=n>0,001</td></tr><tr><td><i>TP53</i></td><td class=n>34,7%</td><td class=n>1,29</td><td class=n>1,14–1,46</td><td class=n>5,3×10<sup>−5</sup></td><td class=n>0,001</td></tr></table></div></figure><figure><a href="figuras/R_F11_mutacoes_por_subtipo.png"><img loading="lazy" src="figuras/R_F11_mutacoes_por_subtipo.png" alt="&lt;b&gt;Frequência de mutações por subtipo.&lt;/b&gt;"></a><figcaption><b>Frequência de mutações por subtipo.</b></figcaption></figure></section><section id="complementares"><h2>Estágio e tratamento</h2><ul><li><b>Por estágio:</b> 1 gene(s) no estágio I, 71 no II e 1 no III–IV com FDR &lt; 0,05.</li><li><b>Hormonioterapia:</b> 14 genes com interação (FDR &lt; 0,05). <b>Quimioterapia e radioterapia:</b> nenhum.</li><li>O tratamento não foi sorteado. Essas interações podem refletir quem recebeu cada tratamento, e não o efeito dele: servem para gerar hipóteses.</li></ul><figure class="tb"><figcaption><b>Interação gene × hormonioterapia</b></figcaption><div class="rola"><table><tr><th>Gene</th><th class=n>HR da interação</th><th class=n>p</th><th class=n>FDR</th></tr><tr><td><i>EIF4E</i></td><td class=n>0,76</td><td class=n>2,4×10<sup>−5</sup></td><td class=n>0,012</td></tr><tr><td><i>TWIST1</i></td><td class=n>0,78</td><td class=n>6,3×10<sup>−5</sup></td><td class=n>0,013</td></tr><tr><td><i>DNAH2</i></td><td class=n>1,29</td><td class=n>8,1×10<sup>−5</sup></td><td class=n>0,013</td></tr><tr><td><i>SETDB1</i></td><td class=n>1,28</td><td class=n>1,4×10<sup>−4</sup></td><td class=n>0,017</td></tr><tr><td><i>PDGFRA</i></td><td class=n>0,78</td><td class=n>2,3×10<sup>−4</sup></td><td class=n>0,022</td></tr><tr><td><i>EPCAM</i></td><td class=n>0,79</td><td class=n>2,9×10<sup>−4</sup></td><td class=n>0,023</td></tr><tr><td><i>MYC</i></td><td class=n>0,80</td><td class=n>4,9×10<sup>−4</sup></td><td class=n>0,030</td></tr><tr><td><i>MTOR</i></td><td class=n>1,24</td><td class=n>5,5×10<sup>−4</sup></td><td class=n>0,030</td></tr><tr><td><i>MAP3K13</i></td><td class=n>1,24</td><td class=n>5,5×10<sup>−4</sup></td><td class=n>0,030</td></tr><tr><td><i>ACKR3</i></td><td class=n>0,80</td><td class=n>6,4×10<sup>−4</sup></td><td class=n>0,031</td></tr><tr><td><i>BAP1</i></td><td class=n>1,23</td><td class=n>7,1×10<sup>−4</sup></td><td class=n>0,032</td></tr><tr><td><i>DTX3</i></td><td class=n>1,21</td><td class=n>9,0×10<sup>−4</sup></td><td class=n>0,034</td></tr><tr><td><i>CASP6</i></td><td class=n>0,81</td><td class=n>9,1×10<sup>−4</sup></td><td class=n>0,034</td></tr><tr><td><i>MMP16</i></td><td class=n>0,81</td><td class=n>0,001</td><td class=n>0,042</td></tr></table></div></figure><figure><a href="figuras/F07_genes_ml_e_estagio.png"><img loading="lazy" src="figuras/F07_genes_ml_e_estagio.png" alt="&lt;b&gt;Importância dos genes no Random Forest e genes do estágio II.&lt;/b&gt;"></a><figcaption><b>Importância dos genes no Random Forest e genes do estágio II.</b></figcaption></figure></section></main></body></html>
