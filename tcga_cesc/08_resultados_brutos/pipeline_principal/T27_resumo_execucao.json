@@ -1,0 +1,11 @@
+{
+ "n": 276,
+ "obitos": 68,
+ "genes": 463,
+ "seguimento_mediano": 29.95035671,
+ "logrank": {
+  "subtipo": 0.84736236056102,
+  "estagio_grp": 0.010686108277113955
+ },
+ "rf_oob": 0.927536231884058
+}

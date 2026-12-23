@@ -1,0 +1,16 @@
+parametro,valor
+R,R version 4.6.2 (2026-10-29 ucrt)
+Pacientes,276
+Óbitos,68
+Óbitos por câncer,51
+Genes,463
+"Seguimento mediano (KM reverso, meses)",30
+Genes diferenciais por histologia,170
+"Genes OS FDR<0,05",3
+"Genes OS FDR<0,10",10
+Genes na assinatura LASSO,10
+C-index assinatura,0.5508
+C-index clínico,0.635
+C-index combinado,0.6178
+Erro OOB RF (%),8.7
+Partições,25

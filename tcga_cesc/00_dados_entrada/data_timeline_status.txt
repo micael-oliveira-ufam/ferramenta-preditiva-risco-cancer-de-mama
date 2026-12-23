@@ -1,0 +1,932 @@
+PATIENT_ID	START_DATE	STOP_DATE	EVENT_TYPE	STATUS	CLINICAL_STAGE	SYSTEM_VERSION	PATHOLOGIC_M	PATHOLOGIC_N	PATHOLOGIC_T	INITIAL_PATHOLOGIC_DIAGNOSIS_METHOD	ANATOMIC_SITE	TUMOR_STATUS	PRIMARY_THERAPY_OUTCOME_SUCCESS	VITAL_STATUS
+TCGA-C5-A7CJ	3097		STATUS	DECEASED										
+TCGA-C5-A7CK	4086		STATUS	DECEASED										
+TCGA-C5-A7CL	471		STATUS	DECEASED										
+TCGA-C5-A7UC	523		STATUS	DECEASED										
+TCGA-C5-A7UI	2888		STATUS	DECEASED										
+TCGA-C5-A7X3	284		STATUS	DECEASED										
+TCGA-C5-A7X5	414		STATUS	DECEASED										
+TCGA-C5-A8XH	1394		STATUS	DECEASED										
+TCGA-C5-A8YQ	715		STATUS	DECEASED										
+TCGA-C5-A8YR	837		STATUS	DECEASED										
+TCGA-IR-A3LB	2032		STATUS	DECEASED										
+TCGA-JX-A3PZ	642		STATUS	DECEASED										
+TCGA-UC-A7PD	355		STATUS	DECEASED										
+TCGA-UC-A7PF	2859		STATUS	DECEASED										
+TCGA-UC-A7PG	370		STATUS	DECEASED										
+TCGA-VS-A8EB	305		STATUS	DECEASED										
+TCGA-VS-A8EJ	607		STATUS	DECEASED										
+TCGA-VS-A8Q8	978		STATUS	DECEASED										
+TCGA-VS-A8QC	350		STATUS	DECEASED										
+TCGA-VS-A8QH	1210		STATUS	DECEASED										
+TCGA-VS-A8QM	951		STATUS	DECEASED										
+TCGA-VS-A94X	506		STATUS	DECEASED										
+TCGA-VS-A94Y	144		STATUS	DECEASED										
+TCGA-VS-A953	477		STATUS	DECEASED										
+TCGA-VS-A9UJ	52		STATUS	DECEASED										
+TCGA-VS-A9UL	442		STATUS	DECEASED										
+TCGA-VS-A9UM	829		STATUS	DECEASED										
+TCGA-VS-A9UV	104		STATUS	DECEASED										
+TCGA-VS-A9UY	555		STATUS	DECEASED										
+TCGA-VS-A9V1	157		STATUS	DECEASED										
+TCGA-VS-A9V4	132		STATUS	DECEASED										
+TCGA-VS-A9V5	494		STATUS	DECEASED										
+TCGA-VS-AA62	469		STATUS	DECEASED										
+TCGA-ZJ-A8QR	582		STATUS	DECEASED										
+TCGA-C5-A0TN	348		STATUS	DECEASED										
+TCGA-C5-A1BE	2094		STATUS	DECEASED										
+TCGA-C5-A1BF	570		STATUS	DECEASED										
+TCGA-C5-A1BM	2520		STATUS	DECEASED										
+TCGA-C5-A1BN	166		STATUS	DECEASED										
+TCGA-C5-A1BQ	604		STATUS	DECEASED										
+TCGA-C5-A1M5	2052		STATUS	DECEASED										
+TCGA-C5-A1M6	955		STATUS	DECEASED										
+TCGA-C5-A1M9	1065		STATUS	DECEASED										
+TCGA-C5-A1MH	1186		STATUS	DECEASED										
+TCGA-C5-A1MI	1083		STATUS	DECEASED										
+TCGA-C5-A1MJ	14		STATUS	DECEASED										
+TCGA-C5-A1MK	74		STATUS	DECEASED										
+TCGA-C5-A1ML	636		STATUS	DECEASED										
+TCGA-C5-A1MN	1245		STATUS	DECEASED										
+TCGA-C5-A2LZ	3046		STATUS	DECEASED										
+TCGA-C5-A2M2	1011		STATUS	DECEASED										
+TCGA-C5-A3HF	543		STATUS	DECEASED										
+TCGA-C5-A8YT	633		STATUS	DECEASED										
+TCGA-DS-A0VK	1118		STATUS	DECEASED										
+TCGA-DS-A0VL	1692		STATUS	DECEASED										
+TCGA-DS-A1OA	879		STATUS	DECEASED										
+TCGA-DS-A7WF	492		STATUS	DECEASED										
+TCGA-DS-A7WI	252		STATUS	DECEASED										
+TCGA-EA-A50E	227		STATUS	DECEASED										
+TCGA-EK-A2RL	1453		STATUS	DECEASED										
+TCGA-EX-A69M	253		STATUS	DECEASED										
+TCGA-FU-A3NI	638		STATUS	DECEASED										
+TCGA-HG-A2PA	773		STATUS	DECEASED										
+TCGA-HM-A3JJ	659		STATUS	DECEASED										
+TCGA-IR-A3LK	908		STATUS	DECEASED										
+TCGA-JW-A5VH	100		STATUS	DECEASED										
+TCGA-JW-A852	252		STATUS	DECEASED										
+TCGA-Q1-A6DT	275		STATUS	DECEASED										
+TCGA-VS-A9UI	1372		STATUS	DECEASED										
+TCGA-2W-A8YY	145		STATUS	FDG or CT_PET										
+TCGA-2W-A8YY	148		STATUS	Performance Status Assessment										
+TCGA-4J-AA1J	226		STATUS	Performance Status Assessment										
+TCGA-BI-A0VR	15		STATUS	Diagnostic Computed Tomography										
+TCGA-BI-A0VS	12		STATUS	Diagnostic Computed Tomography										
+TCGA-BI-A0VS	12		STATUS	FDG or CT_PET										
+TCGA-C5-A0TN	-2		STATUS	Diagnostic MRI										
+TCGA-C5-A1BF	13		STATUS	Diagnostic Computed Tomography										
+TCGA-C5-A1BI	1		STATUS	Diagnostic Computed Tomography										
+TCGA-C5-A1BI	16		STATUS	FDG or CT_PET										
+TCGA-C5-A1BL	1		STATUS	Diagnostic Computed Tomography										
+TCGA-C5-A1BL	-5		STATUS	Performance Status Assessment										
+TCGA-C5-A1BM	22		STATUS	Diagnostic Computed Tomography										
+TCGA-C5-A1BM	102		STATUS	FDG or CT_PET										
+TCGA-C5-A1BN	1		STATUS	FDG or CT_PET										
+TCGA-C5-A1M6	316		STATUS	Diagnostic Computed Tomography										
+TCGA-C5-A1M7	-33		STATUS	Performance Status Assessment										
+TCGA-C5-A1M8	4		STATUS	Diagnostic MRI										
+TCGA-C5-A1M9	5		STATUS	Diagnostic Computed Tomography										
+TCGA-C5-A1M9	5		STATUS	FDG or CT_PET										
+TCGA-C5-A1ME	13		STATUS	Diagnostic Computed Tomography										
+TCGA-C5-A1MF	31		STATUS	Diagnostic Computed Tomography										
+TCGA-C5-A1MF	34		STATUS	Performance Status Assessment										
+TCGA-C5-A1MH	-2		STATUS	Diagnostic Computed Tomography										
+TCGA-C5-A1MH	1		STATUS	FDG or CT_PET										
+TCGA-C5-A1MI	16		STATUS	Diagnostic Computed Tomography										
+TCGA-C5-A1MI	23		STATUS	FDG or CT_PET										
+TCGA-C5-A1ML	37		STATUS	Diagnostic Computed Tomography										
+TCGA-C5-A1ML	37		STATUS	FDG or CT_PET										
+TCGA-C5-A1MN	1		STATUS	FDG or CT_PET										
+TCGA-C5-A1MN	875		STATUS	Performance Status Assessment										
+TCGA-C5-A1MP	7		STATUS	Diagnostic Computed Tomography										
+TCGA-C5-A1MP	7		STATUS	FDG or CT_PET										
+TCGA-C5-A1MQ	23		STATUS	FDG or CT_PET										
+TCGA-C5-A2LT	14		STATUS	Performance Status Assessment										
+TCGA-C5-A2LV	8		STATUS	Diagnostic Computed Tomography										
+TCGA-C5-A2LV	-1		STATUS	Performance Status Assessment										
+TCGA-C5-A2LX	31		STATUS	FDG or CT_PET										
+TCGA-C5-A2LX	52		STATUS	Performance Status Assessment										
+TCGA-C5-A2LY	12		STATUS	Diagnostic Computed Tomography										
+TCGA-C5-A2LY	12		STATUS	FDG or CT_PET										
+TCGA-C5-A2LY	15		STATUS	Performance Status Assessment										
+TCGA-C5-A2M1	13		STATUS	Performance Status Assessment										
+TCGA-C5-A2M2	18		STATUS	FDG or CT_PET										
+TCGA-C5-A3HD	3		STATUS	FDG or CT_PET										
+TCGA-C5-A3HD	0		STATUS	Performance Status Assessment										
+TCGA-C5-A7CG	20		STATUS	Diagnostic Computed Tomography										
+TCGA-C5-A7CM	294		STATUS	Performance Status Assessment										
+TCGA-DR-A0ZL	9		STATUS	Diagnostic Computed Tomography										
+TCGA-DR-A0ZM	8		STATUS	Diagnostic Computed Tomography										
+TCGA-DR-A0ZM	519		STATUS	Diagnostic MRI										
+TCGA-DR-A0ZM	521		STATUS	FDG or CT_PET										
+TCGA-DR-A0ZM	8		STATUS	Performance Status Assessment										
+TCGA-DS-A0VK	-1		STATUS	Diagnostic Computed Tomography										
+TCGA-DS-A0VK	-71		STATUS	Performance Status Assessment										
+TCGA-DS-A0VL	0		STATUS	Performance Status Assessment										
+TCGA-DS-A0VM	1		STATUS	Diagnostic Computed Tomography										
+TCGA-DS-A0VM	0		STATUS	Performance Status Assessment										
+TCGA-DS-A0VN	8		STATUS	Diagnostic Computed Tomography										
+TCGA-DS-A0VN	18		STATUS	Performance Status Assessment										
+TCGA-DS-A1OA	24		STATUS	Diagnostic Computed Tomography										
+TCGA-DS-A1OA	29		STATUS	Performance Status Assessment										
+TCGA-DS-A3LQ	2		STATUS	Performance Status Assessment										
+TCGA-DS-A5RQ	32		STATUS	Diagnostic Computed Tomography										
+TCGA-DS-A5RQ	0		STATUS	Performance Status Assessment										
+TCGA-DS-A7WH	5		STATUS	FDG or CT_PET										
+TCGA-DS-A7WI	4		STATUS	Diagnostic Computed Tomography										
+TCGA-EA-A3QD	33		STATUS	Performance Status Assessment										
+TCGA-EA-A3Y4	35		STATUS	Performance Status Assessment										
+TCGA-EA-A439	12		STATUS	Diagnostic Computed Tomography										
+TCGA-EA-A43B	36		STATUS	Diagnostic Computed Tomography										
+TCGA-EA-A43B	53		STATUS	Performance Status Assessment										
+TCGA-EA-A44S	9		STATUS	Performance Status Assessment										
+TCGA-EA-A4BA	7		STATUS	Performance Status Assessment										
+TCGA-EA-A50E	-1		STATUS	Diagnostic Computed Tomography										
+TCGA-EA-A556	-1		STATUS	Performance Status Assessment										
+TCGA-EA-A5FO	45		STATUS	Performance Status Assessment										
+TCGA-EA-A5O9	26		STATUS	Performance Status Assessment										
+TCGA-EA-A97N	11		STATUS	Performance Status Assessment										
+TCGA-EK-A2GZ	-3		STATUS	FDG or CT_PET										
+TCGA-EK-A2GZ	-1		STATUS	Performance Status Assessment										
+TCGA-EK-A2H0	21		STATUS	FDG or CT_PET										
+TCGA-EK-A2H0	28		STATUS	Performance Status Assessment										
+TCGA-EK-A2H1	44		STATUS	Performance Status Assessment										
+TCGA-EK-A2IP	-2		STATUS	Diagnostic Computed Tomography										
+TCGA-EK-A2IP	8		STATUS	Performance Status Assessment										
+TCGA-EK-A2PG	0		STATUS	Performance Status Assessment										
+TCGA-EK-A2PI	0		STATUS	Performance Status Assessment										
+TCGA-EK-A2PK	0		STATUS	Performance Status Assessment										
+TCGA-EK-A2PL	0		STATUS	Performance Status Assessment										
+TCGA-EK-A2PM	0		STATUS	Performance Status Assessment										
+TCGA-EK-A2R7	16		STATUS	Performance Status Assessment										
+TCGA-EK-A2R8	37		STATUS	Performance Status Assessment										
+TCGA-EK-A2R9	0		STATUS	Performance Status Assessment										
+TCGA-EK-A2RA	30		STATUS	Diagnostic Computed Tomography										
+TCGA-EK-A2RA	0		STATUS	Performance Status Assessment										
+TCGA-EK-A2RB	0		STATUS	Performance Status Assessment										
+TCGA-EK-A2RC	120		STATUS	Performance Status Assessment										
+TCGA-EK-A2RD	0		STATUS	Performance Status Assessment										
+TCGA-EK-A2RE	0		STATUS	Performance Status Assessment										
+TCGA-EK-A2RJ	33		STATUS	Performance Status Assessment										
+TCGA-EK-A2RK	0		STATUS	Performance Status Assessment										
+TCGA-EK-A2RL	20		STATUS	Diagnostic Computed Tomography										
+TCGA-EK-A2RL	24		STATUS	Performance Status Assessment										
+TCGA-EK-A2RM	0		STATUS	Performance Status Assessment										
+TCGA-EK-A2RN	0		STATUS	Performance Status Assessment										
+TCGA-EK-A2RO	-11		STATUS	FDG or CT_PET										
+TCGA-EK-A2RO	1		STATUS	Performance Status Assessment										
+TCGA-EK-A3GJ	-1		STATUS	Performance Status Assessment										
+TCGA-EK-A3GK	0		STATUS	Performance Status Assessment										
+TCGA-EK-A3GM	0		STATUS	Performance Status Assessment										
+TCGA-EK-A3GN	0		STATUS	Performance Status Assessment										
+TCGA-EX-A1H6	24		STATUS	Diagnostic Computed Tomography										
+TCGA-EX-A69L	11		STATUS	Diagnostic Computed Tomography										
+TCGA-EX-A69M	18		STATUS	FDG or CT_PET										
+TCGA-EX-A8YF	21		STATUS	Diagnostic Computed Tomography										
+TCGA-FU-A23K	6		STATUS	Diagnostic Computed Tomography										
+TCGA-FU-A3EO	14		STATUS	Performance Status Assessment										
+TCGA-FU-A3HZ	-7		STATUS	Diagnostic Computed Tomography										
+TCGA-FU-A3NI	14		STATUS	Diagnostic Computed Tomography										
+TCGA-FU-A3TX	8		STATUS	Diagnostic Computed Tomography										
+TCGA-FU-A3TX	8		STATUS	FDG or CT_PET										
+TCGA-FU-A3WB	0		STATUS	Performance Status Assessment										
+TCGA-FU-A40J	10		STATUS	Diagnostic MRI										
+TCGA-FU-A57G	40		STATUS	Performance Status Assessment										
+TCGA-FU-A5XV	55		STATUS	Performance Status Assessment										
+TCGA-FU-A770	0		STATUS	FDG or CT_PET										
+TCGA-FU-A770	30		STATUS	Performance Status Assessment										
+TCGA-GH-A9DA	42		STATUS	FDG or CT_PET										
+TCGA-HG-A2PA	2		STATUS	Diagnostic Computed Tomography										
+TCGA-HG-A2PA	21		STATUS	Performance Status Assessment										
+TCGA-HG-A9SC	3		STATUS	Diagnostic Computed Tomography										
+TCGA-HG-A9SC	21		STATUS	Performance Status Assessment										
+TCGA-HM-A3JJ	13		STATUS	Diagnostic Computed Tomography										
+TCGA-HM-A3JJ	26		STATUS	Performance Status Assessment										
+TCGA-HM-A3JK	17		STATUS	Diagnostic Computed Tomography										
+TCGA-HM-A3JK	17		STATUS	FDG or CT_PET										
+TCGA-HM-A3JK	21		STATUS	Performance Status Assessment										
+TCGA-HM-A4S6	11		STATUS	Diagnostic Computed Tomography										
+TCGA-HM-A4S6	24		STATUS	FDG or CT_PET										
+TCGA-HM-A4S6	38		STATUS	Performance Status Assessment										
+TCGA-HM-A6W2	9		STATUS	Diagnostic Computed Tomography										
+TCGA-HM-A6W2	62		STATUS	FDG or CT_PET										
+TCGA-HM-A6W2	28		STATUS	Performance Status Assessment										
+TCGA-JW-A5VG	-8		STATUS	Diagnostic Computed Tomography										
+TCGA-JW-A5VG	439		STATUS	Performance Status Assessment										
+TCGA-JW-A5VH	7		STATUS	Diagnostic Computed Tomography										
+TCGA-JW-A5VH	5		STATUS	Performance Status Assessment										
+TCGA-JW-A5VI	6		STATUS	Diagnostic Computed Tomography										
+TCGA-JW-A5VI	6		STATUS	Performance Status Assessment										
+TCGA-JW-A5VJ	0		STATUS	Diagnostic Computed Tomography										
+TCGA-JW-A5VJ	7		STATUS	Performance Status Assessment										
+TCGA-JW-A5VK	16		STATUS	Diagnostic Computed Tomography										
+TCGA-JW-A5VK	9		STATUS	Performance Status Assessment										
+TCGA-JW-A5VL	14		STATUS	Diagnostic Computed Tomography										
+TCGA-JW-A5VL	-4		STATUS	Performance Status Assessment										
+TCGA-JW-A69B	34		STATUS	Diagnostic Computed Tomography										
+TCGA-JW-A69B	34		STATUS	Performance Status Assessment										
+TCGA-JW-A852	-1		STATUS	Diagnostic Computed Tomography										
+TCGA-JW-A852	6		STATUS	FDG or CT_PET										
+TCGA-JW-A852	13		STATUS	Performance Status Assessment										
+TCGA-JW-AAVH	21		STATUS	Diagnostic Computed Tomography										
+TCGA-JW-AAVH	170		STATUS	Performance Status Assessment										
+TCGA-JX-A3PZ	-1		STATUS	Diagnostic Computed Tomography										
+TCGA-JX-A3PZ	538		STATUS	Performance Status Assessment										
+TCGA-JX-A3Q0	-1		STATUS	Diagnostic Computed Tomography										
+TCGA-JX-A3Q0	89		STATUS	Performance Status Assessment										
+TCGA-JX-A3Q8	32		STATUS	FDG or CT_PET										
+TCGA-JX-A3Q8	6		STATUS	Performance Status Assessment										
+TCGA-JX-A5QV	8		STATUS	FDG or CT_PET										
+TCGA-JX-A5QV	7		STATUS	Performance Status Assessment										
+TCGA-LP-A5U2	6		STATUS	Performance Status Assessment										
+TCGA-MA-AA3W	5		STATUS	Diagnostic Computed Tomography										
+TCGA-MA-AA3W	65		STATUS	FDG or CT_PET										
+TCGA-MA-AA3W	7		STATUS	Performance Status Assessment										
+TCGA-MA-AA3X	83		STATUS	Diagnostic Computed Tomography										
+TCGA-MA-AA3X	1		STATUS	Diagnostic MRI										
+TCGA-MA-AA3X	77		STATUS	FDG or CT_PET										
+TCGA-MA-AA3X	0		STATUS	Performance Status Assessment										
+TCGA-MA-AA3Y	20		STATUS	Diagnostic Computed Tomography										
+TCGA-MA-AA3Y	22		STATUS	Performance Status Assessment										
+TCGA-MA-AA3Z	41		STATUS	Diagnostic Computed Tomography										
+TCGA-MA-AA3Z	52		STATUS	FDG or CT_PET										
+TCGA-MA-AA3Z	36		STATUS	Performance Status Assessment										
+TCGA-MA-AA41	15		STATUS	FDG or CT_PET										
+TCGA-MA-AA41	0		STATUS	Performance Status Assessment										
+TCGA-MA-AA42	14		STATUS	Diagnostic MRI										
+TCGA-MA-AA42	19		STATUS	FDG or CT_PET										
+TCGA-MA-AA42	0		STATUS	Performance Status Assessment										
+TCGA-MA-AA43	70		STATUS	Diagnostic MRI										
+TCGA-MA-AA43	66		STATUS	FDG or CT_PET										
+TCGA-MA-AA43	39		STATUS	Performance Status Assessment										
+TCGA-MU-A51Y	52		STATUS	FDG or CT_PET										
+TCGA-MU-A8JM	28		STATUS	FDG or CT_PET										
+TCGA-MY-A913	166		STATUS	Diagnostic Computed Tomography										
+TCGA-MY-A913	21		STATUS	Diagnostic MRI										
+TCGA-MY-A913	-7		STATUS	FDG or CT_PET										
+TCGA-MY-A913	152		STATUS	Performance Status Assessment										
+TCGA-PN-A8MA	90		STATUS	Performance Status Assessment										
+TCGA-Q1-A5R1	6		STATUS	Performance Status Assessment										
+TCGA-Q1-A5R2	105		STATUS	Performance Status Assessment										
+TCGA-Q1-A5R3	178		STATUS	Performance Status Assessment										
+TCGA-Q1-A6DV	-12		STATUS	Performance Status Assessment										
+TCGA-Q1-A6DW	114		STATUS	Performance Status Assessment										
+TCGA-Q1-A73O	146		STATUS	Performance Status Assessment										
+TCGA-Q1-A73P	146		STATUS	Performance Status Assessment										
+TCGA-Q1-A73Q	179		STATUS	Performance Status Assessment										
+TCGA-Q1-A73R	190		STATUS	Performance Status Assessment										
+TCGA-Q1-A73S	316		STATUS	Performance Status Assessment										
+TCGA-R2-A69V	15		STATUS	FDG or CT_PET										
+TCGA-RA-A741	-15		STATUS	Diagnostic Computed Tomography										
+TCGA-RA-A741	14		STATUS	Diagnostic MRI										
+TCGA-RA-A741	0		STATUS	Performance Status Assessment										
+TCGA-UC-A7PD	-1		STATUS	Performance Status Assessment										
+TCGA-UC-A7PG	-54		STATUS	Diagnostic Computed Tomography										
+TCGA-UC-A7PG	-10		STATUS	Performance Status Assessment										
+TCGA-UC-A7PI	25		STATUS	Diagnostic Computed Tomography										
+TCGA-UC-A7PI	27		STATUS	Performance Status Assessment										
+TCGA-VS-A8EB	28		STATUS	Performance Status Assessment										
+TCGA-VS-A8EC	46		STATUS	Performance Status Assessment										
+TCGA-VS-A8EG	76		STATUS	Performance Status Assessment										
+TCGA-VS-A8EH	41		STATUS	Performance Status Assessment										
+TCGA-VS-A8EI	-1		STATUS	Performance Status Assessment										
+TCGA-VS-A8EJ	0		STATUS	Performance Status Assessment										
+TCGA-VS-A8EL	-9		STATUS	Performance Status Assessment										
+TCGA-VS-A8Q8	-84		STATUS	Performance Status Assessment										
+TCGA-VS-A8Q9	90		STATUS	Performance Status Assessment										
+TCGA-VS-A8QA	0		STATUS	Performance Status Assessment										
+TCGA-VS-A8QC	-1		STATUS	Performance Status Assessment										
+TCGA-VS-A8QF	92		STATUS	Performance Status Assessment										
+TCGA-VS-A8QH	-1		STATUS	Performance Status Assessment										
+TCGA-VS-A8QM	-334		STATUS	Performance Status Assessment										
+TCGA-VS-A94W	0		STATUS	Performance Status Assessment										
+TCGA-VS-A94X	0		STATUS	Performance Status Assessment										
+TCGA-VS-A94Y	1		STATUS	Performance Status Assessment										
+TCGA-VS-A94Z	39		STATUS	Performance Status Assessment										
+TCGA-VS-A950	0		STATUS	Performance Status Assessment										
+TCGA-VS-A952	0		STATUS	Performance Status Assessment										
+TCGA-VS-A953	0		STATUS	Performance Status Assessment										
+TCGA-VS-A954	92		STATUS	Performance Status Assessment										
+TCGA-VS-A957	118		STATUS	Performance Status Assessment										
+TCGA-VS-A958	0		STATUS	Performance Status Assessment										
+TCGA-VS-A9U5	-3		STATUS	Performance Status Assessment										
+TCGA-VS-A9U6	0		STATUS	Performance Status Assessment										
+TCGA-VS-A9U7	0		STATUS	Performance Status Assessment										
+TCGA-VS-A9UA	0		STATUS	Performance Status Assessment										
+TCGA-VS-A9UB	0		STATUS	Performance Status Assessment										
+TCGA-VS-A9UC	-2		STATUS	Performance Status Assessment										
+TCGA-VS-A9UD	-1		STATUS	Performance Status Assessment										
+TCGA-VS-A9UH	139		STATUS	Performance Status Assessment										
+TCGA-VS-A9UI	62		STATUS	Performance Status Assessment										
+TCGA-VS-A9UJ	0		STATUS	Performance Status Assessment										
+TCGA-VS-A9UL	-1		STATUS	Performance Status Assessment										
+TCGA-VS-A9UM	0		STATUS	Performance Status Assessment										
+TCGA-VS-A9UO	0		STATUS	Performance Status Assessment										
+TCGA-VS-A9UP	54		STATUS	Performance Status Assessment										
+TCGA-VS-A9UR	0		STATUS	Performance Status Assessment										
+TCGA-VS-A9UT	-1		STATUS	Performance Status Assessment										
+TCGA-VS-A9UU	26		STATUS	Performance Status Assessment										
+TCGA-VS-A9UV	-2		STATUS	Performance Status Assessment										
+TCGA-VS-A9UY	0		STATUS	Performance Status Assessment										
+TCGA-VS-A9V2	-1		STATUS	Performance Status Assessment										
+TCGA-VS-A9V3	-2		STATUS	Performance Status Assessment										
+TCGA-VS-A9V4	-1		STATUS	Performance Status Assessment										
+TCGA-VS-A9V5	0		STATUS	Performance Status Assessment										
+TCGA-VS-AA62	-1		STATUS	Performance Status Assessment										
+TCGA-WL-A834	0		STATUS	Diagnostic Computed Tomography										
+TCGA-WL-A834	0		STATUS	Diagnostic MRI										
+TCGA-XS-A8TJ	0		STATUS	Performance Status Assessment										
+TCGA-ZJ-A8QQ	845		STATUS	Performance Status Assessment										
+TCGA-ZJ-A8QR	-2		STATUS	Performance Status Assessment										
+TCGA-ZX-AA5X	-2		STATUS	Diagnostic Computed Tomography										
+TCGA-ZX-AA5X	52		STATUS	FDG or CT_PET										
+TCGA-ZX-AA5X	7		STATUS	Performance Status Assessment										
+TCGA-2W-A8YY	0		STATUS	Initial Diagnosis	stage Ib2	2009	m0	n0	t2a2	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-4J-AA1J	0		STATUS	Initial Diagnosis	stage Ib2	2009	m0	n0	t1b2	Cytology (E.G. Peritoneal Or Pleural Fluid)				
+TCGA-BI-A0VR	0		STATUS	Initial Diagnosis	stage IIIb		m0	n1	t2b	Cytology (E.G. Peritoneal Or Pleural Fluid)				
+TCGA-BI-A0VS	0		STATUS	Initial Diagnosis	stage Ib		m0	n0	t1b1	Cytology (E.G. Peritoneal Or Pleural Fluid)				
+TCGA-BI-A20A	0		STATUS	Initial Diagnosis	stage Ib1	7th	m0	n0	t1b1	Cone Biopsy / Leep				
+TCGA-C5-A0TN	0		STATUS	Initial Diagnosis	stage Ib2	1995	mx	n1	t1b	Other Method, Specify:				
+TCGA-C5-A1BE	0		STATUS	Initial Diagnosis	stage Ib2	1995	mx	n1	t1b	Cone Biopsy / Leep				
+TCGA-C5-A1BF	0		STATUS	Initial Diagnosis	stage Ib	1995	mx	n0	tx	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-C5-A1BI	0		STATUS	Initial Diagnosis	stage IIIb	1995				Other Method, Specify:				
+TCGA-C5-A1BJ	0		STATUS	Initial Diagnosis	stage IIb	1995				Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-C5-A1BK	0		STATUS	Initial Diagnosis	stage Ib	1988	mx	n0	t1b	Other Method, Specify:				
+TCGA-C5-A1BL	0		STATUS	Initial Diagnosis	stage Ib	1988				Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-C5-A1BM	0		STATUS	Initial Diagnosis	stage Ib	1995	mx	n1	t2	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-C5-A1BN	0		STATUS	Initial Diagnosis	stage Ib2	1995				Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-C5-A1BQ	0		STATUS	Initial Diagnosis	stage IIIb	1995				Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-C5-A1M5	0		STATUS	Initial Diagnosis	stage Ib	1995	m0	n0	t1b	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-C5-A1M6	0		STATUS	Initial Diagnosis	stage IIb	1995				Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-C5-A1M7	0		STATUS	Initial Diagnosis	stage Ib	1995	mx	n0	t1b	Other Method, Specify:				
+TCGA-C5-A1M8	0		STATUS	Initial Diagnosis	stage Ib1	1995	mx	n0	t1b	Cone Biopsy / Leep				
+TCGA-C5-A1M9	0		STATUS	Initial Diagnosis	stage Ib1	1995	m0	n1	t3b	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-C5-A1ME	0		STATUS	Initial Diagnosis	stage Ib1	1995	m0	n0	t1b1	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-C5-A1MF	0		STATUS	Initial Diagnosis	stage Ib2	1995	mx	n0	t1b2	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-C5-A1MH	0		STATUS	Initial Diagnosis	stage IIIb	1995				Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-C5-A1MI	0		STATUS	Initial Diagnosis	stage Ib1	1995	m0	n1	t1b1	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-C5-A1MJ	0		STATUS	Initial Diagnosis	stage Ib1	1995	mx	n0	t1b1	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-C5-A1MK	0		STATUS	Initial Diagnosis	stage IIIb	1995				Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-C5-A1ML	0		STATUS	Initial Diagnosis	stage Ib2	1995				Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-C5-A1MN	0		STATUS	Initial Diagnosis	stage IIIb	1995				Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-C5-A1MP	0		STATUS	Initial Diagnosis	stage Ib2	1995	mx	n1	t1b2	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-C5-A1MQ	0		STATUS	Initial Diagnosis	stage IIa	1995	m0	n0	t2b	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-C5-A2LS	0		STATUS	Initial Diagnosis	stage Ib2	1995	m0	n0	t1b2	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-C5-A2LT	0		STATUS	Initial Diagnosis	stage Ib	1995	m0	n0	t1b	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-C5-A2LV	0		STATUS	Initial Diagnosis	stage Ib	1995	mx	n1	t1b	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-C5-A2LX	0		STATUS	Initial Diagnosis	stage Ib1	1995	mx	n1	t2	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-C5-A2LY	0		STATUS	Initial Diagnosis	stage Ib1	1995	m0	n0	t1b1	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-C5-A2LZ	0		STATUS	Initial Diagnosis	stage IIIb	1995				Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-C5-A2M1	0		STATUS	Initial Diagnosis	stage Ib1	1995	mx	n0	t1b1	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-C5-A2M2	0		STATUS	Initial Diagnosis	stage Ib2	2009				Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-C5-A3HD	0		STATUS	Initial Diagnosis	stage IIb	1995				Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-C5-A3HE	0		STATUS	Initial Diagnosis	stage Ib2	1995	m0	n0	t1b2	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-C5-A3HF	0		STATUS	Initial Diagnosis	stage Ib2	1995				Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-C5-A3HL	0		STATUS	Initial Diagnosis	stage Ib2	1995	mx	n0	t1b2	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-C5-A7CG	0		STATUS	Initial Diagnosis	stage Ib	1995	mx	n0	t1b	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-C5-A7CH	0		STATUS	Initial Diagnosis	stage IIb	1995				Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-C5-A7CJ	0		STATUS	Initial Diagnosis	stage IIa	1995	mx	n1	t2a	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-C5-A7CK	0		STATUS	Initial Diagnosis	stage IVa	1995				Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-C5-A7CL	0		STATUS	Initial Diagnosis	stage IIIb	1995				Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-C5-A7CM	0		STATUS	Initial Diagnosis	stage Ib2	2009				Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-C5-A7CO	0		STATUS	Initial Diagnosis	stage Ib2	1995				Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-C5-A7UC	0		STATUS	Initial Diagnosis	stage Ib	1995	m0	n0	t1b					
+TCGA-C5-A7UE	0		STATUS	Initial Diagnosis	stage Ib1	1995				Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-C5-A7UH	0		STATUS	Initial Diagnosis	stage IIIb	1995				Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-C5-A7UI	0		STATUS	Initial Diagnosis	stage Ib1	1995	mx	n0	t1b1	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-C5-A7X3	0		STATUS	Initial Diagnosis	stage IIIb	1995				Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-C5-A7X5	0		STATUS	Initial Diagnosis	stage IVb	1995				Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-C5-A7X8	0		STATUS	Initial Diagnosis	stage Ib1	1995	m0	n1	t2a	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-C5-A7XC	0		STATUS	Initial Diagnosis	stage Ib1	1995	m0	n0	t1b	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-C5-A8XH	0		STATUS	Initial Diagnosis	stage Ib1	2009	mx	n0	t1b1	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-C5-A8XI	0		STATUS	Initial Diagnosis	stage Ib2	1995	mx	n0	t1b2	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-C5-A8XJ	0		STATUS	Initial Diagnosis	stage Ib	1995				Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-C5-A8XK	0		STATUS	Initial Diagnosis						Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-C5-A8YQ	0		STATUS	Initial Diagnosis	stage Ib1	1995				Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-C5-A8YR	0		STATUS	Initial Diagnosis	stage Ib	1988	m0	n0	t1b	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-C5-A8YT	0		STATUS	Initial Diagnosis	stage Ib1	1995				Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-C5-A8ZZ	0		STATUS	Initial Diagnosis	stage IIb	1995				Cone Biopsy / Leep				
+TCGA-C5-A907	0		STATUS	Initial Diagnosis	stage Ib2	2009				Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-DG-A2KH	0		STATUS	Initial Diagnosis	stage Ib1	1995	m0	n0	t1b1	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-DG-A2KJ	0		STATUS	Initial Diagnosis	stage IIIb	1995	m0	n1	t1b	Other Method, Specify:				
+TCGA-DG-A2KK	0		STATUS	Initial Diagnosis	stage IIIb	1995	m0	n1	t1b1	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-DG-A2KL	0		STATUS	Initial Diagnosis	stage IIa	1995	m0	n0	t2a	Other Method, Specify:				
+TCGA-DG-A2KM	0		STATUS	Initial Diagnosis	stage Ib1	1995	m0	n1	t1b1	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-DR-A0ZL	0		STATUS	Initial Diagnosis	stage Ib	2009	m0	n0	t1b1	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-DR-A0ZM	0		STATUS	Initial Diagnosis	stage IIIb	2009	m0	n0	t2b	Cone Biopsy / Leep				
+TCGA-DS-A0VK	0		STATUS	Initial Diagnosis	stage Ib		m0	n1	t1b1	Other Method, Specify:				
+TCGA-DS-A0VL	0		STATUS	Initial Diagnosis	stage Ib		m0	n0	t1b1	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-DS-A0VM	0		STATUS	Initial Diagnosis	stage Ib		m0	n1	t1b1	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-DS-A0VN	0		STATUS	Initial Diagnosis	stage Ib		m0	n0	t1b2	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-DS-A1OA	0		STATUS	Initial Diagnosis	stage Ib	1995	m0	n1	t1b1	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-DS-A3LQ	0		STATUS	Initial Diagnosis	stage IIIb	2009	m0	n1	t3b	Cone Biopsy / Leep				
+TCGA-DS-A5RQ	0		STATUS	Initial Diagnosis	stage Ib1	2009	mx	n0	t1b1	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-DS-A7WF	0		STATUS	Initial Diagnosis	stage Ib2	1995	mx	n0	t1b2	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-DS-A7WH	0		STATUS	Initial Diagnosis	stage Ib1	2009	mx	n0	t1b1	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-DS-A7WI	0		STATUS	Initial Diagnosis	stage IIa2	2009	mx	n1	t2a2	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-EA-A1QS	0		STATUS	Initial Diagnosis	stage Ib1	2009	m0	n0	t1b1	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-EA-A1QT	0		STATUS	Initial Diagnosis	stage Ib	2009	m0	n0	t1b	Cytology (E.G. Peritoneal Or Pleural Fluid)				
+TCGA-EA-A3HQ	0		STATUS	Initial Diagnosis	stage II	2009	m0	n0	t2a	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-EA-A3HR	0		STATUS	Initial Diagnosis	stage II	2009	m0	n0	t2a	Cytology (E.G. Peritoneal Or Pleural Fluid)				
+TCGA-EA-A3HS	0		STATUS	Initial Diagnosis	stage Ib	2009	m0	n0	t1b	Cytology (E.G. Peritoneal Or Pleural Fluid)				
+TCGA-EA-A3HT	0		STATUS	Initial Diagnosis	stage Ib	2009	m0	n0	t1b	Cytology (E.G. Peritoneal Or Pleural Fluid)				
+TCGA-EA-A3HU	0		STATUS	Initial Diagnosis	stage II	2009	m0	n0	t2a2	Cytology (E.G. Peritoneal Or Pleural Fluid)				
+TCGA-EA-A3QD	0		STATUS	Initial Diagnosis	stage IIIb	2009	m0	n1	t1b1	Cytology (E.G. Peritoneal Or Pleural Fluid)				
+TCGA-EA-A3QE	0		STATUS	Initial Diagnosis	stage Ib	2009	m0	n0	t1b	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-EA-A3Y4	0		STATUS	Initial Diagnosis	stage Ib	2009	m0	n0	t1b	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-EA-A410	0		STATUS	Initial Diagnosis	stage IIa2	2009	m0	n0	t2a2	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-EA-A411	0		STATUS	Initial Diagnosis	stage Ib1	2009	m0	n0	t1b1	Cytology (E.G. Peritoneal Or Pleural Fluid)				
+TCGA-EA-A439	0		STATUS	Initial Diagnosis	stage IIa1	2009	m0	n0	t2a1	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-EA-A43B	0		STATUS	Initial Diagnosis	stage Ib1	2009	m0	n0	t1b1	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-EA-A44S	0		STATUS	Initial Diagnosis	stage IIIb	2009	m0	n1	t2a2	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-EA-A4BA	0		STATUS	Initial Diagnosis	stage Ib2	2009	m0	n0	t1b2	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-EA-A50E	0		STATUS	Initial Diagnosis	stage IVa	2009	m0	n1	t4	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-EA-A556	0		STATUS	Initial Diagnosis	stage Ib1	2009	m0	n0	t1b1	Cytology (E.G. Peritoneal Or Pleural Fluid)				
+TCGA-EA-A5FO	0		STATUS	Initial Diagnosis	stage Ib1	2009	m0	n0	t1b1	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-EA-A5O9	0		STATUS	Initial Diagnosis	stage Ib2	2009	m0	n0	t1b2	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-EA-A5ZD	0		STATUS	Initial Diagnosis	stage Ib1	2009	m0	n0	t1b1	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-EA-A5ZE	0		STATUS	Initial Diagnosis	stage Ib1	2009	m0	n0	t1b1	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-EA-A5ZF	0		STATUS	Initial Diagnosis	stage Ib1	2009	m0	nx	t1b1	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-EA-A6QX	0		STATUS	Initial Diagnosis	stage IIIb	2009	m0	n1	t1b1	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-EA-A78R	0		STATUS	Initial Diagnosis	stage Ib1	2009	m0	nx	t1b1	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-EA-A97N	0		STATUS	Initial Diagnosis	stage Ib2	2009	m0	n0	t1b2	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-EK-A2GZ	0		STATUS	Initial Diagnosis	stage IIIb	1995				Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-EK-A2H0	0		STATUS	Initial Diagnosis	stage IIb	1995				Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-EK-A2H1	0		STATUS	Initial Diagnosis	stage Ib2	1995				Other Method, Specify:				
+TCGA-EK-A2IP	0		STATUS	Initial Diagnosis	stage Ib1	1995	mx	n0	t1b1	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-EK-A2PG	0		STATUS	Initial Diagnosis		1988				Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-EK-A2PI	0		STATUS	Initial Diagnosis	stage IIIb	1988				Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-EK-A2PK	0		STATUS	Initial Diagnosis	stage Ib1	1988				Other Method, Specify:				
+TCGA-EK-A2PL	0		STATUS	Initial Diagnosis	stage IIIb	1988				Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-EK-A2PM	0		STATUS	Initial Diagnosis	stage IIb	1988				Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-EK-A2R7	0		STATUS	Initial Diagnosis	stage Ib	1988	m0	n1	t1b1	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-EK-A2R8	0		STATUS	Initial Diagnosis	stage Ib2	1988	mx	n1	t1b2	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-EK-A2R9	0		STATUS	Initial Diagnosis	stage Ib1	1988		n0	t1b1	Other Method, Specify:				
+TCGA-EK-A2RA	0		STATUS	Initial Diagnosis	stage IIa2	2009	mx	n0	t2a2	Other Method, Specify:				
+TCGA-EK-A2RB	0		STATUS	Initial Diagnosis	stage IVb	1988				Other Method, Specify:				
+TCGA-EK-A2RC	0		STATUS	Initial Diagnosis	stage Ib1	1988				Other Method, Specify:				
+TCGA-EK-A2RD	0		STATUS	Initial Diagnosis	stage Ib1	1988	mx	n0	t1b1	Other Method, Specify:				
+TCGA-EK-A2RE	0		STATUS	Initial Diagnosis	stage IIa	1988	mx	n0	t2a2	Other Method, Specify:				
+TCGA-EK-A2RJ	0		STATUS	Initial Diagnosis	stage Ib2	1988	mx	n0	t1b2	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-EK-A2RK	0		STATUS	Initial Diagnosis	stage Ia2	1988	mx	n0	t1b1	Other Method, Specify:				
+TCGA-EK-A2RL	0		STATUS	Initial Diagnosis	stage Ib	1988	mx	n1	t1b1	Other Method, Specify:				
+TCGA-EK-A2RM	0		STATUS	Initial Diagnosis	stage Ib	1988				Other Method, Specify:				
+TCGA-EK-A2RN	0		STATUS	Initial Diagnosis	stage Ib1	1988	mx	n1	t2b	Cone Biopsy / Leep				
+TCGA-EK-A2RO	0		STATUS	Initial Diagnosis	stage IIb	1988				Lymph Node Sampling Or Dissection				
+TCGA-EK-A3GJ	0		STATUS	Initial Diagnosis	stage Ib1	1988		n0	t1b1	Other Method, Specify:				
+TCGA-EK-A3GK	0		STATUS	Initial Diagnosis	stage Ib1	1988	mx	n0	t1b1	Other Method, Specify:				
+TCGA-EK-A3GM	0		STATUS	Initial Diagnosis	stage IIa	1988				Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-EK-A3GN	0		STATUS	Initial Diagnosis	stage IIIb	1988		nx	tx	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-EX-A1H5	0		STATUS	Initial Diagnosis	stage IIb	2009	mx	n1	t2b	Cone Biopsy / Leep				
+TCGA-EX-A1H6	0		STATUS	Initial Diagnosis	stage Ib1	2009	mx	n0	t1b1	Cone Biopsy / Leep				
+TCGA-EX-A3L1	0		STATUS	Initial Diagnosis	stage IIa1	2009	m0	n0	t2a1	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-EX-A69L	0		STATUS	Initial Diagnosis	stage Ib1	2009	m0	n0	t1b1	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-EX-A69M	0		STATUS	Initial Diagnosis	stage Ib2	2009	m0	n0	t1b2	Cytology (E.G. Peritoneal Or Pleural Fluid)				
+TCGA-EX-A8YF	0		STATUS	Initial Diagnosis	stage Ib1	2009	m0	n0	t2a1	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-FU-A23K	0		STATUS	Initial Diagnosis	stage IIIb	2009	mx	n1	t1b1	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-FU-A23L	0		STATUS	Initial Diagnosis	stage IIa1	2009	mx	n0	t2a1	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-FU-A2QG	0		STATUS	Initial Diagnosis	stage Ib1	2009		n0	t1b1	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-FU-A3EO	0		STATUS	Initial Diagnosis	stage IIb	2009	mx	n0	t2b	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-FU-A3HY	0		STATUS	Initial Diagnosis	stage Ib2	2009	mx	n1	t1b2	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-FU-A3HZ	0		STATUS	Initial Diagnosis	stage IIa2	2009	m0	n0	t2a2	Other Method, Specify:				
+TCGA-FU-A3NI	0		STATUS	Initial Diagnosis	stage Ib1	2009	mx	n1	t1b1	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-FU-A3TQ	0		STATUS	Initial Diagnosis	stage IIIb	2009	mx	n1	t2b	Cone Biopsy / Leep				
+TCGA-FU-A3TX	0		STATUS	Initial Diagnosis	stage Ib2	2009	m0	n0	t1b2	Cytology (E.G. Peritoneal Or Pleural Fluid)				
+TCGA-FU-A3WB	0		STATUS	Initial Diagnosis	stage IIa2	2009	mx	n0	t2a2	Other Method, Specify:				
+TCGA-FU-A3YQ	0		STATUS	Initial Diagnosis	stage Ib1	2009	mx	n0	t1b1	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-FU-A40J	0		STATUS	Initial Diagnosis	stage IIIb	2009	mx	n1	t2a1	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-FU-A57G	0		STATUS	Initial Diagnosis	stage Ib2	2009	mx	n0	t1b2	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-FU-A5XV	0		STATUS	Initial Diagnosis	stage IIIb	2009	mx	n1	t1b2	Cone Biopsy / Leep				
+TCGA-FU-A770	0		STATUS	Initial Diagnosis	stage IIIb	2009	mx	n1	t2a2	Other Method, Specify:				
+TCGA-GH-A9DA	0		STATUS	Initial Diagnosis	stage Ib1	2009	mx	n0	t1b	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-HG-A2PA	0		STATUS	Initial Diagnosis	stage Ib2	2009	m0	n0	t1b2	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-HG-A9SC	0		STATUS	Initial Diagnosis	stage IIb	2009	mx	n0	t2b	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-HM-A3JJ	0		STATUS	Initial Diagnosis	stage Ib1	2009	mx	n1	t1b1	Cone Biopsy / Leep				
+TCGA-HM-A3JK	0		STATUS	Initial Diagnosis	stage IIa2	2009	mx	n1	t2b	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-HM-A4S6	0		STATUS	Initial Diagnosis	stage IIIb	2009	mx	n1	t1b2	Other Method, Specify:				
+TCGA-HM-A6W2	0		STATUS	Initial Diagnosis	stage IVb	2009	m1	n0	t2a	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-IR-A3L7	0		STATUS	Initial Diagnosis	stage Ib1	2009	m0	n0	t1b1	Cone Biopsy / Leep				
+TCGA-IR-A3LA	0		STATUS	Initial Diagnosis	stage Ib1	2009	m0	n0	t1b1	Other Method, Specify:				
+TCGA-IR-A3LB	0		STATUS	Initial Diagnosis	stage Ib1	2009	m0	n0	t1b1	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-IR-A3LC	0		STATUS	Initial Diagnosis	stage Ib1	2009	m0	n0	t1b1	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-IR-A3LF	0		STATUS	Initial Diagnosis	stage Ib1	2009	m0	n0	t1b1	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-IR-A3LH	0		STATUS	Initial Diagnosis	stage IIa1	2009	m0	n0	t2a1	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-IR-A3LI	0		STATUS	Initial Diagnosis	stage IVb	2009	m1	n1	t2b	Other Method, Specify:				
+TCGA-IR-A3LK	0		STATUS	Initial Diagnosis	stage Ib2	2009	m0	n0	t1b2	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-IR-A3LL	0		STATUS	Initial Diagnosis	stage Ib1	2009	m0	n0	t1b1	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-JW-A5VG	0		STATUS	Initial Diagnosis	stage IIa	2009	mx	nx	t2a	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-JW-A5VH	0		STATUS	Initial Diagnosis	stage IVb	2009	m1	nx	t4	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-JW-A5VI	0		STATUS	Initial Diagnosis	stage IIb	2009	mx	nx	t2b	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-JW-A5VJ	0		STATUS	Initial Diagnosis	stage IIb	2009	mx	nx	t2b	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-JW-A5VK	0		STATUS	Initial Diagnosis	stage Ib2	2009	mx	nx	t1b2	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-JW-A5VL	0		STATUS	Initial Diagnosis	stage Ib2	2009	mx	nx	t1b2	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-JW-A69B	0		STATUS	Initial Diagnosis	stage Ib2	2009	mx	nx	t1b2	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-JW-A852	0		STATUS	Initial Diagnosis	stage IIb	2009	mx	n1	t2b	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-JW-AAVH	0		STATUS	Initial Diagnosis	stage Ib1	2009	m0	n0	t1b1	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-JX-A3PZ	0		STATUS	Initial Diagnosis	stage Ib	1995	m0	n0	t1b	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-JX-A3Q0	0		STATUS	Initial Diagnosis	stage III	1995	m0	n0	t3	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-JX-A3Q8	0		STATUS	Initial Diagnosis	stage Ib1	2009	mx	n0	t1b1	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-JX-A5QV	0		STATUS	Initial Diagnosis	stage Ib1	2009	m0	n0	t1b1	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-LP-A4AU	0		STATUS	Initial Diagnosis	stage IIIb	2009	m0	n1	t2	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-LP-A4AV	0		STATUS	Initial Diagnosis	stage Ib	2009	m0	n0	t1b	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-LP-A4AW	0		STATUS	Initial Diagnosis	stage Ia	2009	m0	n0	t1b	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-LP-A4AX	0		STATUS	Initial Diagnosis	stage Ib1	2009	m0	n0	t1b1	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-LP-A5U2	0		STATUS	Initial Diagnosis	stage IIIb	2009	mx	n1	t2a	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-LP-A5U3	0		STATUS	Initial Diagnosis	stage Ib1	2009	m0	n0	t1b1	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-LP-A7HU	0		STATUS	Initial Diagnosis	stage II	2009	m0	n0	t2	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-MA-AA3W	0		STATUS	Initial Diagnosis	stage Ib1	2009	m0	n1	t1b1	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-MA-AA3X	0		STATUS	Initial Diagnosis	stage IIIb	2009	mx	nx	t3b	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-MA-AA3Y	0		STATUS	Initial Diagnosis	stage Ib1	2009	m0	n0	t1b1	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-MA-AA3Z	0		STATUS	Initial Diagnosis	stage Ib2	2009	m0	n0	t1b2	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-MA-AA41	0		STATUS	Initial Diagnosis	stage IIb	2009	m1	n1	t2	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-MA-AA42	0		STATUS	Initial Diagnosis	stage IIb	2009	m0	n0	t2b	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-MA-AA43	0		STATUS	Initial Diagnosis	stage IIIb	2009	mx	nx	t3b	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-MU-A51Y	0		STATUS	Initial Diagnosis	stage IIa1	2009	mx	n0	t2a1	Cone Biopsy / Leep				
+TCGA-MU-A5YI	0		STATUS	Initial Diagnosis	stage Ia1	2009	mx	nx	t1a1	Other Method, Specify:				
+TCGA-MU-A8JM	0		STATUS	Initial Diagnosis	stage Ib1	2009	mx	n0	t1b	Cone Biopsy / Leep				
+TCGA-MY-A5BD	0		STATUS	Initial Diagnosis	stage IIb	2009	m0	n0	t2b	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-MY-A5BE	0		STATUS	Initial Diagnosis	stage Ib1	2009	mx	n0	t1b1	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-MY-A5BF	0		STATUS	Initial Diagnosis	stage IIa2	2009	mx	n0	t2a2	Lymph Node Sampling Or Dissection				
+TCGA-MY-A913	0		STATUS	Initial Diagnosis	stage IIa	2009	m1	n0	tis	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-PN-A8MA	0		STATUS	Initial Diagnosis	stage IIb	2009	m0	n0	t2b	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-Q1-A5R1	0		STATUS	Initial Diagnosis	stage Ib1	2009	mx	n0	t1b1	Cytology (E.G. Peritoneal Or Pleural Fluid)				
+TCGA-Q1-A5R2	0		STATUS	Initial Diagnosis		7th	mx	nx	tx	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-Q1-A5R3	0		STATUS	Initial Diagnosis		7th	mx	nx	tx	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-Q1-A6DT	0		STATUS	Initial Diagnosis	stage I	2009	mx	nx	tx	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-Q1-A6DV	0		STATUS	Initial Diagnosis	stage Ib1	2009	m0	n0	t1b1	Other Method, Specify:				
+TCGA-Q1-A6DW	0		STATUS	Initial Diagnosis	stage I	2009	mx	nx	tx	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-Q1-A73O	0		STATUS	Initial Diagnosis	stage Ib2	2009	mx	nx	tx	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-Q1-A73P	0		STATUS	Initial Diagnosis	stage Ib1	2009	mx	n0	t1b	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-Q1-A73Q	0		STATUS	Initial Diagnosis	stage I	2009	mx	nx	tx	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-Q1-A73R	0		STATUS	Initial Diagnosis	stage I	2009	mx	nx	tx	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-Q1-A73S	0		STATUS	Initial Diagnosis	stage Ib1	2009	mx	n1	t1b1	Other Method, Specify:				
+TCGA-R2-A69V	0		STATUS	Initial Diagnosis	stage Ib	2009	m0	n0	t1b	Cytology (E.G. Peritoneal Or Pleural Fluid)				
+TCGA-RA-A741	0		STATUS	Initial Diagnosis	stage IIb	2009				Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-UC-A7PD	0		STATUS	Initial Diagnosis	stage Ib	1995	m0	n0	t1b	Other Method, Specify:				
+TCGA-UC-A7PF	0		STATUS	Initial Diagnosis	stage Ib1	2009	m0	n1	t1b1	Cone Biopsy / Leep				
+TCGA-UC-A7PG	0		STATUS	Initial Diagnosis	stage IIIb	1995	mx	n1	t3b	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-UC-A7PI	0		STATUS	Initial Diagnosis	stage Ib1	2009	mx	n0	t1b1	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-VS-A8EB	0		STATUS	Initial Diagnosis	stage IIIb	2009	m1	nx	t3b	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-VS-A8EC	0		STATUS	Initial Diagnosis	stage IIIb	2009	m0	nx	t3b	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-VS-A8EG	0		STATUS	Initial Diagnosis	stage Ib1	2009	m0	nx	t1b1	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-VS-A8EH	0		STATUS	Initial Diagnosis	stage IIIb	2009	m0	nx	t3b	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-VS-A8EI	0		STATUS	Initial Diagnosis	stage IIb	2009	m0	nx	t3b	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-VS-A8EJ	0		STATUS	Initial Diagnosis	stage IIb	2009	m1	nx	t2b	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-VS-A8EL	0		STATUS	Initial Diagnosis	stage IIb	2009	m0	nx	t2b	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-VS-A8Q8	0		STATUS	Initial Diagnosis	stage Ib	2009	mx	n0	t1b	Other Method, Specify:				
+TCGA-VS-A8Q9	0		STATUS	Initial Diagnosis	stage Ib1	2009	mx	nx	tx	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-VS-A8QA	0		STATUS	Initial Diagnosis	stage Ib1	2009	mx	n0	t1b1	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-VS-A8QC	0		STATUS	Initial Diagnosis	stage IVa	2009	mx	nx	tx	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-VS-A8QF	0		STATUS	Initial Diagnosis	stage IIb	2009	mx	nx	tx	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-VS-A8QH	0		STATUS	Initial Diagnosis	stage Ib1	2009	mx	nx	tx	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-VS-A8QM	0		STATUS	Initial Diagnosis	stage IVb	2009	m1	nx	tx	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-VS-A94W	0		STATUS	Initial Diagnosis	stage IIb	2009	mx	n1	t2b	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-VS-A94X	0		STATUS	Initial Diagnosis	stage IIb	2009	mx	nx	t2b	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-VS-A94Y	0		STATUS	Initial Diagnosis	stage IIb	2009	mx	nx	t2b	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-VS-A94Z	0		STATUS	Initial Diagnosis	stage IIb	2009	mx	nx	t2b	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-VS-A950	0		STATUS	Initial Diagnosis	stage IIIa	2009	mx	nx	t3a	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-VS-A952	0		STATUS	Initial Diagnosis	stage Ib1	2009	mx	n0	t1b	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-VS-A953	0		STATUS	Initial Diagnosis	stage IVa	2009	mx	nx	t4	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-VS-A954	0		STATUS	Initial Diagnosis	stage IIIb	2009	mx	nx	t3b	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-VS-A957	0		STATUS	Initial Diagnosis	stage Ib1	2009	mx	nx	t1b1	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-VS-A958	0		STATUS	Initial Diagnosis	stage IIb	2009	mx	nx	t2b	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-VS-A959	0		STATUS	Initial Diagnosis	stage IIb	2009	mx	nx	t2b	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-VS-A9U5	0		STATUS	Initial Diagnosis	stage IIb	2009	mx	nx	t2b	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-VS-A9U6	0		STATUS	Initial Diagnosis	stage IVb	2009	m1	nx	t4	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-VS-A9U7	0		STATUS	Initial Diagnosis	stage Ib1	2009	m0	n1	t1b	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-VS-A9UA	0		STATUS	Initial Diagnosis	stage IIIa	2009	mx	nx	t3	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-VS-A9UB	0		STATUS	Initial Diagnosis	stage IIb	2009	mx	n0	t2b	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-VS-A9UC	0		STATUS	Initial Diagnosis	stage IIb	2009	mx	nx	t2b	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-VS-A9UD	0		STATUS	Initial Diagnosis	stage IIIa	2009	mx	nx	t3a	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-VS-A9UH	0		STATUS	Initial Diagnosis	stage IVa	2009	mx	nx	t4	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-VS-A9UI	0		STATUS	Initial Diagnosis	stage IIb	2009	mx	nx	t2b	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-VS-A9UJ	0		STATUS	Initial Diagnosis	stage IIb	2009	mx	nx	t2b	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-VS-A9UL	0		STATUS	Initial Diagnosis	stage IIIb	2009	mx	nx	t3b	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-VS-A9UM	0		STATUS	Initial Diagnosis	stage IVb	2009	mx	nx	t3b	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-VS-A9UO	0		STATUS	Initial Diagnosis	stage IIb	2009	mx	n0	t2b	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-VS-A9UP	0		STATUS	Initial Diagnosis	stage IIa	2009	mx	nx	t2a	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-VS-A9UQ	0		STATUS	Initial Diagnosis	stage Ib	2009	mx	n0	t1b	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-VS-A9UR	0		STATUS	Initial Diagnosis	stage IIa	2009	mx	nx	t2a	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-VS-A9UT	0		STATUS	Initial Diagnosis	stage Ib	2009	mx	n1	t1b1	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-VS-A9UU	0		STATUS	Initial Diagnosis	stage IIb	2009	mx	nx	t2b	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-VS-A9UV	0		STATUS	Initial Diagnosis	stage IVa	2009	mx	nx	t4	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-VS-A9UY	0		STATUS	Initial Diagnosis	stage IVb	2009	mx	nx	t1b2	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-VS-A9UZ	0		STATUS	Initial Diagnosis	stage Ib1	2009	mx	n0	t1b	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-VS-A9V0	0		STATUS	Initial Diagnosis	stage Ib	2009	mx	nx	t1b	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-VS-A9V1	0		STATUS	Initial Diagnosis	stage IVb	2009	mx	nx	t3b	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-VS-A9V2	0		STATUS	Initial Diagnosis	stage Ib1	2009	mx	n0	t1b	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-VS-A9V3	0		STATUS	Initial Diagnosis	stage IVb	2009	mx	nx	t4	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-VS-A9V4	0		STATUS	Initial Diagnosis	stage IVa	2009	mx	nx	t4	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-VS-A9V5	0		STATUS	Initial Diagnosis	stage IIb	2009	mx	nx	t2b	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-VS-AA62	0		STATUS	Initial Diagnosis	stage IIb	2009	mx	nx	t2b	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-WL-A834	0		STATUS	Initial Diagnosis				n1	t1b1	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-XS-A8TJ	0		STATUS	Initial Diagnosis	stage Ib1	2009	m0	n1	t1b1	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-ZJ-A8QO	0		STATUS	Initial Diagnosis						Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-ZJ-A8QQ	0		STATUS	Initial Diagnosis	stage IIb	1995	m0	n0	t1b2	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-ZJ-A8QR	0		STATUS	Initial Diagnosis	stage I	2009	mx	nx	tx	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-ZJ-AAX4	0		STATUS	Initial Diagnosis	stage II	2009	m0	n0	t2	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-ZJ-AAX8	0		STATUS	Initial Diagnosis	stage IIIb	2009	m0	n1	t3b	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-ZJ-AAXA	0		STATUS	Initial Diagnosis	stage Ib1	2009	mx	n0	t1b	Cone Biopsy / Leep				
+TCGA-ZJ-AAXB	0		STATUS	Initial Diagnosis	stage Ib2	2009	m0	n0	t1b2	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-ZJ-AAXD	0		STATUS	Initial Diagnosis	stage IIIb	2009	m0	n0	t3b	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-ZJ-AAXF	0		STATUS	Initial Diagnosis	stage IIb	2009	m0	n0	t2b	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-ZJ-AAXI	0		STATUS	Initial Diagnosis	stage IIb	2009	m0	nx	t2b	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-ZJ-AAXJ	0		STATUS	Initial Diagnosis	stage IIb	2009	mx	n0	t2b	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-ZJ-AAXN	0		STATUS	Initial Diagnosis	stage Ib2	2009	m0	n1	t1b2	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-ZJ-AAXT	0		STATUS	Initial Diagnosis	stage IIIb	2009	m0	n1	t3b	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-ZJ-AAXU	0		STATUS	Initial Diagnosis	stage IIb	2009	m0	n0	t2b	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-ZJ-AB0H	0		STATUS	Initial Diagnosis	stage IIIb	2009	m0	n1	t3b	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-ZJ-AB0I	0		STATUS	Initial Diagnosis	stage IIb	1995	mx	n1	t2b	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-ZX-AA5X	0		STATUS	Initial Diagnosis	stage IIIb	2009	mx	nx	tx	Biopsy (Cervical / Ct-Guided / Other)				
+TCGA-C5-A2LZ	2893		STATUS	Distant Metastasis										
+TCGA-C5-A3HE	252		STATUS	Locoregional Recurrence							Cervix			
+TCGA-C5-A8YR	272		STATUS	Locoregional Recurrence										
+TCGA-DS-A0VK	209		STATUS	Distant Metastasis							Vagina			
+TCGA-DS-A0VM	868		STATUS	Distant Metastasis							Lung			
+TCGA-DS-A7WF	321		STATUS	Distant Metastasis										
+TCGA-DS-A7WF	321		STATUS	Distant Metastasis							Brain			
+TCGA-DS-A7WF	321		STATUS	Distant Metastasis							Liver			
+TCGA-DS-A7WF	321		STATUS	Distant Metastasis							Lung			
+TCGA-DS-A7WI	206		STATUS	Locoregional Recurrence										
+TCGA-DS-A7WI	206		STATUS	Locoregional Recurrence							Retroperitoneum			
+TCGA-EA-A5ZE	425		STATUS	Distant Metastasis							Lymph Node, Inguinal			
+TCGA-EA-A5ZF	440		STATUS	Locoregional Recurrence							Cervix			
+TCGA-EA-A50E	208		STATUS	Locoregional Recurrence							Vulva			
+TCGA-EA-A439	316		STATUS	Locoregional Recurrence							Cervix			
+TCGA-EK-A2RL	1143		STATUS	Locoregional Recurrence							Cervix			
+TCGA-EX-A8YF	396		STATUS	Distant Metastasis							Abdominopelvis			
+TCGA-EX-A8YF	396		STATUS	Locoregional Recurrence							Vagina			
+TCGA-EX-A69M	77		STATUS	New Primary Tumor							Lung			
+TCGA-IR-A3LB	317		STATUS	Distant Metastasis							Lung			
+TCGA-IR-A3LK	574		STATUS	Locoregional Recurrence							Peritoneum, Pelvis			
+TCGA-IR-A3LK	574		STATUS	Distant Metastasis							Thoracic Lymph Nodes, Liver, Abdominal Wall			
+TCGA-JW-A5VH	94		STATUS	Distant Metastasis							Brain			
+TCGA-JW-A5VI	558		STATUS	Distant Metastasis							Lung			
+TCGA-JW-A5VJ	267		STATUS	Distant Metastasis							Head & Neck			
+TCGA-JW-A852	153		STATUS	New Primary Tumor										
+TCGA-JW-A852	187		STATUS	Distant Metastasis							Breast			
+TCGA-JX-A3PZ	491		STATUS	Locoregional Recurrence							Pelvis			
+TCGA-JX-A3PZ	617		STATUS	Distant Metastasis							Brain			
+TCGA-JX-A3PZ	617		STATUS	Distant Metastasis							L Chest Wall			
+TCGA-JX-A3PZ	617		STATUS	Distant Metastasis							L Shoulder			
+TCGA-MU-A5YI	630		STATUS	Distant Metastasis							Thoracic Spine			
+TCGA-UC-A7PD	202		STATUS	Locoregional Recurrence										
+TCGA-UC-A7PI	778		STATUS	Locoregional Recurrence										
+TCGA-UC-A7PI	1638		STATUS	Locoregional Recurrence										
+TCGA-VS-A8Q8	488		STATUS	Locoregional Recurrence										
+TCGA-VS-A8Q8	508		STATUS	Distant Metastasis										
+TCGA-VS-A8QC	263		STATUS	Distant Metastasis										
+TCGA-VS-A9U6	711		STATUS	Distant Metastasis										
+TCGA-VS-A9U6	1311		STATUS	Distant Metastasis							Liver			
+TCGA-VS-A9U6	1311		STATUS	Distant Metastasis							Ovary			
+TCGA-VS-A9UL	336		STATUS	Distant Metastasis										
+TCGA-VS-A9UP	352		STATUS	Distant Metastasis							Paraortic Lymph Nodes			
+TCGA-VS-A9UP	1360		STATUS	Distant Metastasis							Brain			
+TCGA-VS-A9UQ	561		STATUS	Distant Metastasis							Ovary			
+TCGA-VS-A9UQ	988		STATUS	Distant Metastasis							Paraortic Lymph Node			
+TCGA-VS-A9UR	675		STATUS	Distant Metastasis							Retroperitoneal			
+TCGA-VS-A9UY	412		STATUS	Distant Metastasis							Head & Neck			
+TCGA-VS-A9V0	475		STATUS	Distant Metastasis							Retroperitoneal Lymph Node And Pelvic Lymph Node And Lung			
+TCGA-VS-A9V1	58		STATUS	Distant Metastasis										
+TCGA-VS-A9V3	456		STATUS	Distant Metastasis							Mediastinal Lymph Nodes			
+TCGA-VS-A9V3	601		STATUS	Distant Metastasis							Supraclavicular Lymph Nodes			
+TCGA-VS-A9V4	100		STATUS	New Primary Tumor										
+TCGA-C5-A0TN	62		STATUS	Distant Metastasis							Pelvis/Liver			
+TCGA-C5-A1BF	93		STATUS	Distant Metastasis							Lung, Sternum			
+TCGA-C5-A1M5	693		STATUS	Distant Metastasis							Regional Recurrence Nos			
+TCGA-C5-A1M6	316		STATUS	Distant Metastasis							Lung			
+TCGA-C5-A1M9	555		STATUS	Distant Metastasis							Lung			
+TCGA-C5-A1MH	178		STATUS	Distant Metastasis							Lung			
+TCGA-C5-A1MI	805		STATUS	Distant Metastasis							Distant Recurrence Multiple Sites			
+TCGA-C5-A3HF	450		STATUS	Distant Metastasis							Pelvis			
+TCGA-DS-A1OA	379		STATUS	Locoregional Recurrence										
+TCGA-HM-A3JJ	385		STATUS	Distant Metastasis										
+TCGA-2W-A8YY	533		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-4J-AA1J	542		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-BI-A0VR	1505		STATUS	Last Follow Up								Tumor Free		Alive
+TCGA-BI-A0VS	1735		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-BI-A20A	720		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-C5-A1BI	1112		STATUS	Last Follow Up									Complete Remission/Response	Alive
+TCGA-C5-A1BJ	4385		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-C5-A1BK	5385		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-C5-A1BL	5271		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-C5-A1M7	1409		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-C5-A1M8	919		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-C5-A1ME	1756		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-C5-A1MF	1617		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-C5-A1MP	109		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-C5-A1MQ	1031		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-C5-A2LS	1345		STATUS	Last Follow Up										
+TCGA-C5-A2LT	2226		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-C5-A2LV	2234		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-C5-A2LX	2526		STATUS	Last Follow Up								Tumor Free		Alive
+TCGA-C5-A2LY	2383		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-C5-A2M1	1169		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-C5-A3HD	1582		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-C5-A3HE	548		STATUS	Last Follow Up										
+TCGA-C5-A3HL	621		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-C5-A7CG	6408		STATUS	Last Follow Up								Tumor Free		Alive
+TCGA-C5-A7CH	4694		STATUS	Last Follow Up								Tumor Free		Alive
+TCGA-C5-A7CM	619		STATUS	Last Follow Up								Tumor Free		Alive
+TCGA-C5-A7CO	4482		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-C5-A7UE	4738		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-C5-A7UH	3988		STATUS	Last Follow Up								Tumor Free		Alive
+TCGA-C5-A7X8	83		STATUS	Last Follow Up										
+TCGA-C5-A7XC	1551		STATUS	Last Follow Up										
+TCGA-C5-A8XI	254		STATUS	Last Follow Up										
+TCGA-C5-A8XJ	4467		STATUS	Last Follow Up								Tumor Free		Alive
+TCGA-C5-A8XK	3039		STATUS	Last Follow Up										
+TCGA-C5-A8ZZ	636		STATUS	Last Follow Up										
+TCGA-C5-A907	448		STATUS	Last Follow Up								Tumor Free		Alive
+TCGA-DG-A2KH	34		STATUS	Last Follow Up										
+TCGA-DG-A2KJ	2893		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-DG-A2KK	2496		STATUS	Last Follow Up									Complete Remission/Response	Alive
+TCGA-DG-A2KL	1367		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-DG-A2KM	1946		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-DR-A0ZL	2669		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-DR-A0ZM	1791		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-DS-A0VM	2128		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-DS-A0VN	2910		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-DS-A3LQ	699		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-DS-A5RQ	512		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-DS-A7WH	533		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-EA-A1QS	1203		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-EA-A1QT	1243		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-EA-A3HQ	1136		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-EA-A3HR	940		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-EA-A3HS	959		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-EA-A3HT	954		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-EA-A3HU	1013		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-EA-A3QD	397		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-EA-A3QE	761		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-EA-A3Y4	1122		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-EA-A4BA	755		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-EA-A5FO	815		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-EA-A5O9	788		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-EA-A5ZD	830		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-EA-A5ZE	829		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-EA-A5ZF	828		STATUS	Last Follow Up								With Tumor	Complete Remission/Response	Alive
+TCGA-EA-A6QX	730		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-EA-A43B	791		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-EA-A44S	369		STATUS	Last Follow Up									Stable Disease	Alive
+TCGA-EA-A78R	410		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-EA-A97N	11		STATUS	Last Follow Up										
+TCGA-EA-A410	803		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-EA-A411	747		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-EA-A439	965		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-EA-A556	453		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-EK-A2GZ	383		STATUS	Last Follow Up								With Tumor		Alive
+TCGA-EK-A2H0	1847		STATUS	Last Follow Up										Alive
+TCGA-EK-A2H1	799		STATUS	Last Follow Up										Alive
+TCGA-EK-A2IP	202		STATUS	Last Follow Up										Alive
+TCGA-EK-A2PG	46		STATUS	Last Follow Up										Alive
+TCGA-EK-A2PI	586		STATUS	Last Follow Up										Alive
+TCGA-EK-A2PK	12		STATUS	Last Follow Up										Alive
+TCGA-EK-A2PL	13		STATUS	Last Follow Up										Alive
+TCGA-EK-A2PM	18		STATUS	Last Follow Up										Alive
+TCGA-EK-A2R7	27		STATUS	Last Follow Up										Alive
+TCGA-EK-A2R8	44		STATUS	Last Follow Up										Alive
+TCGA-EK-A2R9	4		STATUS	Last Follow Up										Alive
+TCGA-EK-A2RA	1246		STATUS	Last Follow Up										Alive
+TCGA-EK-A2RB	9		STATUS	Last Follow Up										Alive
+TCGA-EK-A2RC	129		STATUS	Last Follow Up								Tumor Free		Alive
+TCGA-EK-A2RD	2		STATUS	Last Follow Up										Alive
+TCGA-EK-A2RE	57		STATUS	Last Follow Up								Tumor Free		Alive
+TCGA-EK-A2RJ	53		STATUS	Last Follow Up										Alive
+TCGA-EK-A2RK	13		STATUS	Last Follow Up										Alive
+TCGA-EK-A2RM	50		STATUS	Last Follow Up								With Tumor		Alive
+TCGA-EK-A2RN	71		STATUS	Last Follow Up								With Tumor		Alive
+TCGA-EK-A2RO	2		STATUS	Last Follow Up										Alive
+TCGA-EK-A3GJ	3		STATUS	Last Follow Up								Tumor Free		Alive
+TCGA-EK-A3GK	15		STATUS	Last Follow Up								Tumor Free		Alive
+TCGA-EK-A3GM	0		STATUS	Last Follow Up										Alive
+TCGA-EK-A3GN	27		STATUS	Last Follow Up								With Tumor		Alive
+TCGA-EX-A1H5	619		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-EX-A1H6	241		STATUS	Last Follow Up										
+TCGA-EX-A3L1	463		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-EX-A8YF	473		STATUS	Last Follow Up								With Tumor	Complete Remission/Response	Alive
+TCGA-EX-A69L	602		STATUS	Last Follow Up								Tumor Free		Alive
+TCGA-FU-A2QG	579		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-FU-A3EO	490		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-FU-A3HY	954		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-FU-A3HZ	1103		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-FU-A3TQ	795		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-FU-A3TX	45		STATUS	Last Follow Up										
+TCGA-FU-A3WB	491		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-FU-A3YQ	861		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-FU-A5XV	321		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-FU-A23K	372		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-FU-A23L	725		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-FU-A40J	426		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-FU-A57G	1078		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-FU-A770	34		STATUS	Last Follow Up										
+TCGA-GH-A9DA	540		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-HG-A9SC	504		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-HM-A3JK	632		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-HM-A4S6	454		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-HM-A6W2	287		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-IR-A3L7	4483		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-IR-A3LA	4172		STATUS	Last Follow Up								Tumor Free		Alive
+TCGA-IR-A3LC	3935		STATUS	Last Follow Up								Tumor Free		Alive
+TCGA-IR-A3LF	2949		STATUS	Last Follow Up										Alive
+TCGA-IR-A3LH	2394		STATUS	Last Follow Up								Tumor Free		Alive
+TCGA-IR-A3LI	2493		STATUS	Last Follow Up								Tumor Free		Alive
+TCGA-IR-A3LL	1106		STATUS	Last Follow Up								Tumor Free		Alive
+TCGA-JW-A5VG	834		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-JW-A5VI	747		STATUS	Last Follow Up								With Tumor		Alive
+TCGA-JW-A5VJ	652		STATUS	Last Follow Up								With Tumor	Progressive Disease	Alive
+TCGA-JW-A5VK	623		STATUS	Last Follow Up									Complete Remission/Response	Alive
+TCGA-JW-A5VL	474		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-JW-A69B	863		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-JW-AAVH	552		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-JX-A3Q0	6375		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-JX-A3Q8	1357		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-JX-A5QV	636		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-LP-A4AU	343		STATUS	Last Follow Up								Tumor Free		Alive
+TCGA-LP-A4AV	0		STATUS	Last Follow Up										
+TCGA-LP-A4AW	27		STATUS	Last Follow Up										
+TCGA-LP-A4AX	380		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-LP-A5U2	9		STATUS	Last Follow Up										
+TCGA-LP-A5U3	25		STATUS	Last Follow Up										
+TCGA-LP-A7HU	406		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-MA-AA3W	685		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-MA-AA3X	595		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-MA-AA3Y	542		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-MA-AA3Z	595		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-MA-AA41	254		STATUS	Last Follow Up								With Tumor	Progressive Disease	Alive
+TCGA-MA-AA42	259		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-MA-AA43	346		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-MU-A5YI	1053		STATUS	Last Follow Up								With Tumor		Alive
+TCGA-MU-A8JM	607		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-MU-A51Y	854		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-MY-A5BD	1667		STATUS	Last Follow Up								Tumor Free	Stable Disease	Alive
+TCGA-MY-A5BE	1066		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-MY-A5BF	634		STATUS	Last Follow Up								Tumor Free	Stable Disease	Alive
+TCGA-MY-A913	524		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-PN-A8MA	90		STATUS	Last Follow Up								With Tumor	Stable Disease	Alive
+TCGA-Q1-A5R1	474		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-Q1-A5R2	499		STATUS	Last Follow Up								Tumor Free		Alive
+TCGA-Q1-A5R3	485		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-Q1-A6DV	491		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-Q1-A6DW	534		STATUS	Last Follow Up										Alive
+TCGA-Q1-A73O	428		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-Q1-A73P	483		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-Q1-A73Q	284		STATUS	Last Follow Up								With Tumor		Alive
+TCGA-Q1-A73R	567		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-Q1-A73S	688		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-R2-A69V	596		STATUS	Last Follow Up										
+TCGA-RA-A741	444		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-UC-A7PI	2114		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-VS-A8EC	1415		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-VS-A8EG	1386		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-VS-A8EH	986		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-VS-A8EI	729		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-VS-A8EL	1992		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-VS-A8Q9	1630		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-VS-A8QA	1099		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-VS-A8QF	1800		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-VS-A9U5	1535		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-VS-A9U6	1320		STATUS	Last Follow Up								With Tumor		Alive
+TCGA-VS-A9U7	1472		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-VS-A9UA	867		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-VS-A9UB	911		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-VS-A9UC	825		STATUS	Last Follow Up									Stable Disease	Alive
+TCGA-VS-A9UD	739		STATUS	Last Follow Up									Complete Remission/Response	Alive
+TCGA-VS-A9UH	1427		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-VS-A9UO	1456		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-VS-A9UP	1444		STATUS	Last Follow Up								With Tumor	Complete Remission/Response	Alive
+TCGA-VS-A9UQ	1263		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-VS-A9UR	793		STATUS	Last Follow Up								With Tumor	Complete Remission/Response	Alive
+TCGA-VS-A9UT	482		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-VS-A9UU	442		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-VS-A9UZ	2044		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-VS-A9V0	573		STATUS	Last Follow Up								With Tumor	Complete Remission/Response	Alive
+TCGA-VS-A9V2	555		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-VS-A9V3	540		STATUS	Last Follow Up								With Tumor	Complete Remission/Response	Alive
+TCGA-VS-A94W	1243		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-VS-A94Z	1015		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-VS-A950	1221		STATUS	Last Follow Up								With Tumor	Partial Remission/Response	Alive
+TCGA-VS-A952	1778		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-VS-A954	1714		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-VS-A957	1688		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-VS-A958	1525		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-VS-A959	1561		STATUS	Last Follow Up								Tumor Free	Complete Remission/Response	Alive
+TCGA-WL-A834	791		STATUS	Last Follow Up								Tumor Free	Partial Remission/Response	Alive
+TCGA-XS-A8TJ	890		STATUS	Last Follow Up										
+TCGA-ZJ-A8QO	0		STATUS	Last Follow Up										
+TCGA-ZJ-A8QQ	2056		STATUS	Last Follow Up										
+TCGA-ZJ-AAX4	21		STATUS	Last Follow Up										
+TCGA-ZJ-AAX8	0		STATUS	Last Follow Up										
+TCGA-ZJ-AAXA	43		STATUS	Last Follow Up										
+TCGA-ZJ-AAXB	0		STATUS	Last Follow Up										
+TCGA-ZJ-AAXD	0		STATUS	Last Follow Up										
+TCGA-ZJ-AAXF	0		STATUS	Last Follow Up										
+TCGA-ZJ-AAXI	0		STATUS	Last Follow Up										
+TCGA-ZJ-AAXJ	0		STATUS	Last Follow Up										
+TCGA-ZJ-AAXN	0		STATUS	Last Follow Up										
+TCGA-ZJ-AAXT	0		STATUS	Last Follow Up										
+TCGA-ZJ-AAXU	5		STATUS	Last Follow Up										
+TCGA-ZJ-AB0H	0		STATUS	Last Follow Up										
+TCGA-ZJ-AB0I	0		STATUS	Last Follow Up										
+TCGA-ZX-AA5X	119		STATUS	Last Follow Up								With Tumor		Alive

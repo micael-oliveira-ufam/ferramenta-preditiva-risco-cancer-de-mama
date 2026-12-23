@@ -1,0 +1,438 @@
+PATIENT_ID	START_DATE	STOP_DATE	EVENT_TYPE	TREATMENT_TYPE	TREATMENT_SUBTYPE	AGENT	NUMBER_OF_CYCLES	PRESCRIBED_DOSE	PRESCRIBED_DOSE_UNITS	REGIMEN_NUMBER	REGIMEN_INDICATION	REGIMEN_INDICATION_NOTES	MEASURE_OF_RESPONSE	CLINICAL_TRIAL_DRUG_CLASSIFICATION	ROUTE_OF_ADMINISTRATION	ROUTE_OF_ADMINISTRATION-2	THERAPY_ONGOING	TOTAL_DOSE	TOTAL_DOSE_UNITS	TX_ON_CLINICAL_TRIAL	ANATOMIC_TREATMENT_SITE	COURSE_NUMBER	NUMBER_OF_FRACTIONS	RADIATION_DOSAGE	RADIATION_TREATMENT_ONGOING	RADIATION_TYPE	RADIATION_UNITS	PHARM_REGIMEN	STEM_CELL_TRANSPLANTATION	STEM_CELL_TRANSPLANTATION_TYPE
+TCGA-2W-A8YY	57	99	Treatment	Chemotherapy		Cisplatin							complete response				No			No										
+TCGA-2W-A8YY	47	79	Treatment	Radiation Therapy		Radiation 1							complete response								Primary Tumor Field		25	45	No	External	gy			
+TCGA-2W-A8YY	93	100	Treatment	Radiation Therapy		Radiation 2							complete response								Primary Tumor Field		3	15	No	Internal	gy			
+TCGA-4J-AA1J	50	71	Treatment	Radiation Therapy		Radiation 1							complete response								Primary Tumor Field		20	40	No	Internal	gy			
+TCGA-C5-A0TN	67		Treatment	Chemotherapy		Cisplatin				1	Progression				IV		No													
+TCGA-C5-A0TN	98	111	Treatment	Radiation Therapy		Radiation 1					Progression										Local Recurrence	2	2	360	No	External Beam	cgy			
+TCGA-C5-A0TN	47	57	Treatment	Radiation Therapy		Radiation 2					Adjuvant										Primary Tumor Field	1	4	1440	No	External Beam	cgy			
+TCGA-C5-A1BE	84		Treatment	Chemotherapy		Cisplatin				1	Adjuvant				IV		No													
+TCGA-C5-A1BE	1666		Treatment	Chemotherapy		Cisplatin				2	Recurrence				IV		No													
+TCGA-C5-A1BE	65	90	Treatment	Radiation Therapy		Radiation 1					Adjuvant										Primary Tumor Field	1		4500	No	Combination	cgy			
+TCGA-C5-A1BF	181		Treatment	Chemotherapy		Cisplatin				1	Recurrence				IV		No													
+TCGA-C5-A1BF	26	69	Treatment	Radiation Therapy		Radiation 1					Adjuvant										Primary Tumor Field	1		4500	No	Combination	cgy			
+TCGA-C5-A1BI	27	74	Treatment	Chemotherapy		Cisplatin	6			1	Adjuvant				IV		No													
+TCGA-C5-A1BI	27	74	Treatment	Radiation Therapy		Radiation 1					Adjuvant										Primary Tumor Field	1	24	4320	No	Combination	cgy			
+TCGA-C5-A1BJ	2	57	Treatment	Radiation Therapy		Radiation 1					Adjuvant										Primary Tumor Field	1		5040	No	Combination	cgy			
+TCGA-C5-A1BL	19	64	Treatment	Radiation Therapy		Radiation 1					Adjuvant										Primary Tumor Field	1		5040	No	Combination	cgy			
+TCGA-C5-A1BM	154		Treatment	Radiation Therapy		Radiation 1					Adjuvant										Primary Tumor Field	1			No	Combination				
+TCGA-C5-A1BN	32	67	Treatment	Chemotherapy		Cisplatin				1	Adjuvant				IV		No													
+TCGA-C5-A1BN	36	85	Treatment	Radiation Therapy		Radiation 1					Adjuvant										Primary Tumor Field	1			No	Combination				
+TCGA-C5-A1BQ	11	47	Treatment	Chemotherapy		Cisplatin							complete response				No			No										
+TCGA-C5-A1BQ	7	69	Treatment	Radiation Therapy		Radiation 1							complete response								Primary Tumor Field				No	External				
+TCGA-C5-A1BQ	1	60	Treatment	Radiation Therapy		Radiation 2							complete response								Primary Tumor Field				No	Internal				
+TCGA-C5-A1M5	698	1124	Treatment	Radiation Therapy		Radiation 1					Recurrence										Local Recurrence	1			No	Combination				
+TCGA-C5-A1M6	341	489	Treatment	Chemotherapy		Cisplatin	6	10	mg/m2/day	1	Recurrence				IV		No													
+TCGA-C5-A1M6	341	489	Treatment	Chemotherapy		Bleomycin							clinical progressive disease				No			No										
+TCGA-C5-A1M6	341	489	Treatment	Chemotherapy		Vincristine							clinical progressive disease				No			No										
+TCGA-C5-A1M6	341	489	Treatment	Chemotherapy		Mitomycin							clinical progressive disease				No			No										
+TCGA-C5-A1M6	341	489	Treatment	Hormone Therapy		Hydrocortisone							clinical progressive disease				No			No										
+TCGA-C5-A1M6	20	75	Treatment	Radiation Therapy		Radiation 1					Adjuvant										Primary Tumor Field	1		4500	No	Combination	cgy			
+TCGA-C5-A1M8	64	130	Treatment	Radiation Therapy		Radiation 1					Adjuvant										Primary Tumor Field	1		5040	No	External Beam	cgy			
+TCGA-C5-A1M9	81	116	Treatment	Chemotherapy		Cisplatin	6			1	Adjuvant				IV		No													
+TCGA-C5-A1M9	555		Treatment	Chemotherapy		Cisplatin				2	Other, Specify In Notes				IV		No													
+TCGA-C5-A1M9	76	116	Treatment	Radiation Therapy		Radiation 1					Adjuvant										Primary Tumor Field	1		4500	No	External Beam	cgy			
+TCGA-C5-A1MF	72	119	Treatment	Radiation Therapy		Radiation 1					Adjuvant										Primary Tumor Field	1		5040	No	Combination	cgy			
+TCGA-C5-A1MH	8	65	Treatment	Chemotherapy		Cisplatin				1	Adjuvant				IV		No													
+TCGA-C5-A1MH	1036		Treatment	Chemotherapy		Cisplatin				2	Other, Specify In Notes				IV		No													
+TCGA-C5-A1MH	38	71	Treatment	Radiation Therapy		Radiation 1					Adjuvant										Primary Tumor Field	1	6		No	Combination				
+TCGA-C5-A1MI	76	118	Treatment	Chemotherapy		Cisplatin	6	40	mg/m2/wk	1	Adjuvant				IV		No													
+TCGA-C5-A1MI	812		Treatment	Chemotherapy		Cisplatin				2	Recurrence				IV		No													
+TCGA-C5-A1MI	76	125	Treatment	Radiation Therapy		Radiation 1					Adjuvant										Primary Tumor Field	1	28	5040	No	Combination	cgy			
+TCGA-C5-A1MK	41	74	Treatment	Chemotherapy		Carboplatin	5			1	Adjuvant				IV		No													
+TCGA-C5-A1MK	41	74	Treatment	Radiation Therapy		Radiation 1					Adjuvant										Primary Tumor Field	1		4180	No	Combination	cgy			
+TCGA-C5-A1ML	68	111	Treatment	Radiation Therapy		Radiation 1					Adjuvant										Primary Tumor Field	1		5040	No	Combination	cgy			
+TCGA-C5-A1MN	25		Treatment	Chemotherapy		Cisplatin				1	Adjuvant				IV		No													
+TCGA-C5-A1MN	25		Treatment	Radiation Therapy		Radiation 1					Adjuvant										Primary Tumor Field	1			No	Combination				
+TCGA-C5-A1MQ	99	151	Treatment	Chemotherapy		Cisplatin	6	40	mg/m2	1	Adjuvant				IV		No	70	mg											
+TCGA-C5-A1MQ	99	151	Treatment	Radiation Therapy		Radiation 1					Adjuvant										Primary Tumor Field	1	32	5120	No	Combination	cgy			
+TCGA-C5-A2LT	115	152	Treatment	Chemotherapy		Cisplatin	6	50	mg/m2/wk	1	Adjuvant				IV		No													
+TCGA-C5-A2LT	115	152	Treatment	Radiation Therapy		Radiation 1					Adjuvant										Primary Tumor Field	1		5040	No	External Beam	cgy			
+TCGA-C5-A2LX	77	134	Treatment	Chemotherapy		Cisplatin	6			1	Adjuvant				IV		No													
+TCGA-C5-A2LX	77	134	Treatment	Radiation Therapy		Radiation 1					Adjuvant										Primary Tumor Field	1		5120	No	Combination	cgy			
+TCGA-C5-A2LY	45	106	Treatment	Chemotherapy		Cisplatin	6	40	mg/m2/wk	1	Adjuvant				IV		No													
+TCGA-C5-A2LY	45	106	Treatment	Radiation Therapy		Radiation 1					Adjuvant										Primary Tumor Field	1		5040	No	Combination	cgy			
+TCGA-C5-A2LZ	14	62	Treatment	Radiation Therapy		Radiation 1							complete response								Primary Tumor Field			4500	No	External	cgy			
+TCGA-C5-A2LZ	28	58	Treatment	Radiation Therapy		Radiation 2							complete response								Primary Tumor Field				No	Internal				
+TCGA-C5-A3HD	17		Treatment	Chemotherapy		Cisplatin				1	Adjuvant				IV		No													
+TCGA-C5-A3HD	13		Treatment	Radiation Therapy		Radiation 1					Adjuvant										Primary Tumor Field	1		5040	No	Combination	cgy			
+TCGA-C5-A3HE	76		Treatment	Radiation Therapy		Radiation 1															Primary Tumor Field				No	External				
+TCGA-C5-A3HF	57	101	Treatment	Radiation Therapy		Radiation 1					Adjuvant										Primary Tumor Field	1		5040	No	Combination	cgy			
+TCGA-C5-A3HL	130	174	Treatment	Radiation Therapy		Radiation 1					Adjuvant										Primary Tumor Field	1			No	External Beam				
+TCGA-C5-A7CJ	62		Treatment	Chemotherapy		Cisplatin																								
+TCGA-C5-A7CJ	61		Treatment	Radiation Therapy		Radiation 1															Regional Site				No					
+TCGA-C5-A7CK	15	50	Treatment	Chemotherapy		Cisplatin											No													
+TCGA-C5-A7CK	10	45	Treatment	Radiation Therapy		Radiation 1																			No	External				
+TCGA-C5-A7CL	35	77	Treatment	Chemotherapy		Cisplatin											No			No										
+TCGA-C5-A7CL	27		Treatment	Radiation Therapy		Radiation 1																	6	650	No	Internal	cgy			
+TCGA-C5-A7CL	27		Treatment	Radiation Therapy		Radiation 2															Regional Site			61.2	No	External	gy			
+TCGA-C5-A7CM	47	84	Treatment	Chemotherapy		Cisplatin											No			No										
+TCGA-C5-A7CM	56	92	Treatment	Radiation Therapy		Radiation 1															Regional Site		28	50.4	No	External	gy			
+TCGA-C5-A7CM	91	105	Treatment	Radiation Therapy		Radiation 2															Primary Tumor Field		5	4000	No	Internal	cgy			
+TCGA-C5-A7CO	34	69	Treatment	Chemotherapy		Cisplatin											No			No										
+TCGA-C5-A7CO	43	78	Treatment	Radiation Therapy		Radiation 1																			No	Internal				
+TCGA-C5-A7CO	33		Treatment	Radiation Therapy		Radiation 2															Regional Site		28	5040	No	External	cgy			
+TCGA-C5-A7UE	47	83	Treatment	Chemotherapy		Cisplatin											No			No										
+TCGA-C5-A7UE	46	97	Treatment	Radiation Therapy		Radiation 1															Regional Site		28	5040	No	External	cgy			
+TCGA-C5-A7UE	53	92	Treatment	Radiation Therapy		Radiation 2															Primary Tumor Field		6	4621	No	Internal				
+TCGA-C5-A7UH	18		Treatment	Chemotherapy		Cisplatin														No										
+TCGA-C5-A7UH	24	38	Treatment	Radiation Therapy		Radiation 1															Primary Tumor Field		2	1000	No	Internal	cgy			
+TCGA-C5-A7UH	7		Treatment	Radiation Therapy		Radiation 2															Regional Site				No	External				
+TCGA-C5-A7X3	5	26	Treatment	Chemotherapy		Cisplatin								cisplatinum			No			Yes										
+TCGA-C5-A7X3	5	26	Treatment	Chemotherapy		Fluorouracil								5-flurouracil			No			Yes										
+TCGA-C5-A7X3	5	16	Treatment	Chemotherapy		Amifostine								amifostine			No			Yes										
+TCGA-C5-A7X3	5	62	Treatment	Radiation Therapy		Radiation 1															Regional Site		17	3060	No	External	cgy			
+TCGA-C5-A7X3	26	48	Treatment	Radiation Therapy		Radiation 2															Primary Tumor Field				No	Internal				
+TCGA-C5-A7X5	93	202	Treatment	Chemotherapy		Carboplatin											No			No										
+TCGA-C5-A7X5	93	202	Treatment	Chemotherapy		Paclitaxel											No			No										
+TCGA-C5-A7X5	48	76	Treatment	Radiation Therapy		Radiation 1															Regional Site		20	5000	No	External	cgy			
+TCGA-C5-A7X5	92	92	Treatment	Radiation Therapy		Radiation 2															Primary Tumor Field			2476.5	No	Internal				
+TCGA-C5-A7X8	83		Treatment	Chemotherapy		Cisplatin														No										
+TCGA-C5-A7X8	80		Treatment	Radiation Therapy		Radiation 1															Regional Site					External				
+TCGA-C5-A8XI	205		Treatment	Chemotherapy		Cisplatin											No			No										
+TCGA-C5-A8XI	196		Treatment	Radiation Therapy		Radiation 1															Regional Site				No	External				
+TCGA-C5-A8XJ	42	77	Treatment	Chemotherapy		Cisplatin											No			No										
+TCGA-C5-A8XJ	37		Treatment	Radiation Therapy		Radiation 1															Regional Site		28	5040	No	External	cgy			
+TCGA-C5-A8XJ	69	83	Treatment	Radiation Therapy		Radiation 2															Primary Tumor Field		2	6102	No	Internal				
+TCGA-C5-A8XK	2		Treatment	Chemotherapy		Cisplatin											No			No										
+TCGA-C5-A8XK	2		Treatment	Radiation Therapy		Radiation 1															Regional Site		11	1980	No	External	cgy			
+TCGA-C5-A8XK	13	28	Treatment	Radiation Therapy		Radiation 2															Primary Tumor Field		2		No	Internal				
+TCGA-C5-A8YQ	214		Treatment	Chemotherapy		Cisplatin											No			No										
+TCGA-C5-A8YQ	214		Treatment	Radiation Therapy		Radiation 1															Regional Site			4800	No	External	cgy			
+TCGA-C5-A8YQ	214		Treatment	Radiation Therapy		Radiation 2															Primary Tumor Field			3900	No	Internal	cgy			
+TCGA-C5-A8YT	62		Treatment	Chemotherapy		Cisplatin											No			No										
+TCGA-C5-A8YT	55	104	Treatment	Radiation Therapy		Radiation 1															Primary Tumor Field			3600	No	Internal	gy			
+TCGA-C5-A8YT	55	104	Treatment	Radiation Therapy		Radiation 2															Regional Site		28	5040	No	External	cgy			
+TCGA-C5-A907	38	73	Treatment	Chemotherapy		Cisplatin											No			No										
+TCGA-C5-A907	38	88	Treatment	Radiation Therapy		Radiation 1															Regional Site		25	4860	No	External	cgy			
+TCGA-C5-A907	75	88	Treatment	Radiation Therapy		Radiation 2															Primary Tumor Field		5	550	No	Internal	cgy			
+TCGA-DG-A2KJ	145	175	Treatment	Chemotherapy		Cisplatin											No													
+TCGA-DG-A2KJ	145	180	Treatment	Radiation Therapy		Radiation 1															Regional Site		25	4500	No	External	cgy			
+TCGA-DG-A2KK	121	149	Treatment	Chemotherapy		Cisplatin											No													
+TCGA-DG-A2KK	116	156	Treatment	Radiation Therapy		Radiation 1															Regional Site		25	4500	No	External	cgy			
+TCGA-DG-A2KL	141	169	Treatment	Chemotherapy		Cisplatin											No			No										
+TCGA-DG-A2KL	141	177	Treatment	Radiation Therapy		Radiation 1															Regional Site		25	4500	No	External	cgy			
+TCGA-DG-A2KL	179	193	Treatment	Radiation Therapy		Radiation 2															Primary Tumor Field		3	2100	No	Internal	cgy			
+TCGA-DG-A2KM	118	155	Treatment	Chemotherapy		Cisplatin											No													
+TCGA-DG-A2KM	118	160	Treatment	Radiation Therapy		Radiation 1															Regional Site		30	5500	No	External	cgy			
+TCGA-DR-A0ZM	55	92	Treatment	Radiation Therapy		Radiation 1					Adjuvant										Regional Site	1	25	4500	No	External Beam	cgy			
+TCGA-DS-A0VK	209	398	Treatment	Chemotherapy		Carboplatin	6	588	mg	1	Recurrence				IV		No	3528	mg											
+TCGA-DS-A0VK	229	272	Treatment	Radiation Therapy		Radiation 1					Recurrence										Local Recurrence	1	25	4500	No	External Beam	cgy			
+TCGA-DS-A0VM	42	70	Treatment	Chemotherapy		Cisplatin	4	30	mg	1	Adjuvant				IV		No	120	mg											
+TCGA-DS-A0VN	34	64	Treatment	Chemotherapy		Cisplatin	5	68	mg	1	Adjuvant				IV		No	340	mg											
+TCGA-DS-A0VN	36	68	Treatment	Radiation Therapy		Radiation 1					Adjuvant										Primary Tumor Field	1	25	4500	No	External Beam	cgy			
+TCGA-DS-A1OA	758	786	Treatment	Chemotherapy		Gemcitabine	3	1200	mg	5	Progression				IV		No	3600	mg											
+TCGA-DS-A1OA	423	596	Treatment	Chemotherapy		Gemcitabine	14	1000	mg	2	Recurrence				IV		No	14600	mg											
+TCGA-DS-A1OA	702	702	Treatment	Chemotherapy		Capecitabine	1	14000	mg	4	Other, Specify In Notes				PO		No	14000	mg											
+TCGA-DS-A1OA	607	682	Treatment	Chemotherapy		Vincristine	8	35	mg	3	Other, Specify In Notes				IV		No	275	mg											
+TCGA-DS-A1OA	63	91	Treatment	Chemotherapy		Carboplatin	5	150	mg	1	Adjuvant				IV		No	750	mg											
+TCGA-DS-A1OA	113	120	Treatment	Radiation Therapy		Radiation 1					Adjuvant										Primary Tumor Field	1	2	1000	No	Implants	cgy			
+TCGA-DS-A3LQ	54	89	Treatment	Chemotherapy		Cisplatin	6	40	mg/m2	1	Adjuvant				IV		No	427	mg											
+TCGA-DS-A3LQ	55	90	Treatment	Radiation Therapy		Radiation 1					Adjuvant										Primary Tumor Field	1	25	4500	No	External Beam	cgy			
+TCGA-DS-A5RQ	63	98	Treatment	Chemotherapy		Cisplatin							complete response				No			No										
+TCGA-DS-A5RQ	62	103	Treatment	Radiation Therapy		Radiation 1							complete response								Primary Tumor Field		30	4500	No	External	cgy			
+TCGA-DS-A7WF	80	397	Treatment	Chemotherapy		Cisplatin							partial response				No			No										
+TCGA-DS-A7WF	80	387	Treatment	Radiation Therapy		Radiation 1							partial response								Primary Tumor Field				No					
+TCGA-DS-A7WF	341	397	Treatment	Radiation Therapy		Radiation 2							radiographic progressive disease								Distant Recurrence		10	3000	No	External	cgy			
+TCGA-DS-A7WH	74	112	Treatment	Chemotherapy		Cisplatin							complete response				No			No										
+TCGA-DS-A7WH	74	112	Treatment	Radiation Therapy		Radiation 1							complete response								Primary Tumor Field		28	5040	No	External	cgy			
+TCGA-DS-A7WI	80	108	Treatment	Chemotherapy		Cisplatin							complete response				No			No										
+TCGA-DS-A7WI	81	123	Treatment	Radiation Therapy		Radiation 1							complete response								Primary Tumor Field		28	5040	No	External	cgy			
+TCGA-EA-A3QD	75	109	Treatment	Chemotherapy		Cisplatin							complete response				No			No										
+TCGA-EA-A3QD	75	112	Treatment	Radiation Therapy		Radiation 1							complete response								Primary Tumor Field		25	4500	No	External	cgy			
+TCGA-EA-A3Y4	48	76	Treatment	Radiation Therapy		Radiation 1							complete response								Primary Tumor Field			37.4	No	External	gy			
+TCGA-EA-A439	46	91	Treatment	Radiation Therapy		Radiation 1							complete response								Primary Tumor Field			40	No	Internal	gy			
+TCGA-EA-A43B	70	70	Treatment	Chemotherapy		Cisplatin							complete response				No			No										
+TCGA-EA-A43B	70	70	Treatment	Chemotherapy		Fluorouracil							complete response				No			No										
+TCGA-EA-A43B	70	131	Treatment	Radiation Therapy		Radiation 1							complete response								Regional Site			82	No	External	gy			
+TCGA-EA-A43B	70	131	Treatment	Radiation Therapy		Radiation 2							complete response								Primary Tumor Field			35	No	Internal	gy			
+TCGA-EA-A44S	20	155	Treatment	Chemotherapy		Carboplatin							stable disease				No			No										
+TCGA-EA-A44S	20	155	Treatment	Chemotherapy		Bleomycin							stable disease				No			No										
+TCGA-EA-A44S	299	369	Treatment	Chemotherapy		Gemcitabine							stable disease				No			No										
+TCGA-EA-A44S	299	369	Treatment	Chemotherapy		Doxorubicin							stable disease				No			No										
+TCGA-EA-A44S	299	369	Treatment	Chemotherapy		Bleomycin							stable disease				No			No										
+TCGA-EA-A44S	41	68	Treatment	Radiation Therapy		Radiation 1							stable disease								Primary Tumor Field			37.4	No	External	gy			
+TCGA-EA-A4BA	38	134	Treatment	Chemotherapy		Carboplatin							complete response				No			No										
+TCGA-EA-A4BA	38	134	Treatment	Chemotherapy		Cyclophosphamide							complete response				No			No										
+TCGA-EA-A4BA	38	134	Treatment	Chemotherapy		Doxorubicin							complete response				No			No										
+TCGA-EA-A4BA	58	79	Treatment	Radiation Therapy		Radiation 1							complete response								Primary Tumor Field			37.7	No	External	gy			
+TCGA-EA-A5FO	68	129	Treatment	Radiation Therapy		Radiation 1							complete response								Primary Tumor Field			35	No	Internal	gy			
+TCGA-EA-A5FO	68	129	Treatment	Radiation Therapy		Radiation 2							complete response								Regional Site			42	No	External	gy			
+TCGA-EA-A5O9	56	81	Treatment	Radiation Therapy		Radiation 1							complete response								Primary Tumor Field			37	No	External	gy			
+TCGA-EK-A2H0	54	90	Treatment	Chemotherapy		Cisplatin							complete response				No			Yes										
+TCGA-EK-A2H0	54	112	Treatment	Radiation Therapy		Radiation 1					Adjuvant										Primary Tumor Field	1	26	4500	No	External Beam	cgy			
+TCGA-EK-A2H1	70	70	Treatment	Chemotherapy		Cetuximab	1	400	mg/m2	1	Adjuvant				IV		No	640	mg											
+TCGA-EK-A2RL	912	968	Treatment	Chemotherapy		Paclitaxel							clinical progressive disease				No			No										
+TCGA-EX-A3L1	96	131	Treatment	Chemotherapy		Cisplatin							complete response				No			Yes										
+TCGA-EX-A3L1	84	130	Treatment	Radiation Therapy		Radiation 1							complete response								Primary Tumor Field		25	4500	No	External	cgy			
+TCGA-EX-A3L1	137	152	Treatment	Radiation Therapy		Radiation 2							complete response								Primary Tumor Field		3	1500	No	Internal	cgy			
+TCGA-FU-A23L	80	106	Treatment	Chemotherapy		Cisplatin							complete response				No			No										
+TCGA-FU-A23L	75	113	Treatment	Radiation Therapy		Radiation 1							complete response								Primary Tumor Field		25	4500	No	External	cgy			
+TCGA-FU-A23L	120	134	Treatment	Radiation Therapy		Radiation 2							complete response								Primary Tumor Field		3	1500	No	Internal	cgy			
+TCGA-FU-A3EO	161	163	Treatment	Radiation Therapy		Radiation 1							complete response								Primary Tumor Field		3	1500	No	Internal	cgy			
+TCGA-FU-A3EO	121	159	Treatment	Radiation Therapy		Radiation 2							complete response								Primary Tumor Field		25	4500	No	External	cgy			
+TCGA-FU-A3HY	60	91	Treatment	Chemotherapy		Cisplatin							complete response				No			No										
+TCGA-FU-A3HY	61	95	Treatment	Radiation Therapy		Radiation 1							complete response								Primary Tumor Field		25	4500	No	External	cgy			
+TCGA-FU-A3HY	113	125	Treatment	Radiation Therapy		Radiation 2							complete response								Primary Tumor Field		3	2400	No	Internal	cgy			
+TCGA-FU-A3HZ	53	114	Treatment	Chemotherapy		Cisplatin							complete response				No			No										
+TCGA-FU-A3HZ	66	114	Treatment	Radiation Therapy		Radiation 1							complete response								Primary Tumor Field		25	4500	No	External	cgy			
+TCGA-FU-A3HZ	106	120	Treatment	Radiation Therapy		Radiation 2							complete response								Primary Tumor Field		3	1500	No	Internal	cgy			
+TCGA-FU-A3WB	65	116	Treatment	Chemotherapy		Cisplatin							complete response				No			No										
+TCGA-FU-A3WB	65	116	Treatment	Ancillary		Palonosetron							complete response				No			No										
+TCGA-FU-A3WB	65	85	Treatment	Radiation Therapy		Radiation 1							complete response								Primary Tumor Field		25	4500	No	External	cgy			
+TCGA-FU-A40J	104	306	Treatment	Chemotherapy		Carboplatin							complete response				No			No										
+TCGA-FU-A40J	104	306	Treatment	Chemotherapy		Paclitaxel							complete response				No			No										
+TCGA-FU-A40J	89	196	Treatment	Radiation Therapy		Radiation 1							complete response								Primary Tumor Field		25	4500	No	External	cgy			
+TCGA-FU-A5XV	106	148	Treatment	Radiation Therapy		Radiation 1							complete response								Primary Tumor Field		25	4500	No	External	cgy			
+TCGA-FU-A5XV	154	168	Treatment	Radiation Therapy		Radiation 2							complete response								Primary Tumor Field		3	1500	No	Internal	cgy			
+TCGA-HG-A9SC	69	106	Treatment	Chemotherapy		Cisplatin							complete response				No			No										
+TCGA-HG-A9SC	69	108	Treatment	Radiation Therapy		Radiation 1							complete response								Primary Tumor Field				No					
+TCGA-HM-A3JJ	110	138	Treatment	Chemotherapy		Cisplatin	5	70	mg	1	Adjuvant				IV		No	350	mg											
+TCGA-HM-A3JJ	110	150	Treatment	Radiation Therapy		Radiation 1					Adjuvant										Primary Tumor Field	1	28	5040	No	External Beam	cgy			
+TCGA-HM-A3JJ	530	532	Treatment	Radiation Therapy		Radiation 2					Palliative										Local Recurrence	2	3	2250	No	Other	cgy			
+TCGA-HM-A3JK	79	107	Treatment	Chemotherapy		Cisplatin	5	70	mg	1	Adjuvant				IV		No	350	mg											
+TCGA-HM-A3JK	79	113	Treatment	Radiation Therapy		Radiation 1					Adjuvant										Primary Tumor Field	1	25	4500	No	External Beam	cgy			
+TCGA-HM-A4S6	223	243	Treatment	Chemotherapy		Cisplatin							complete response				No			No										
+TCGA-HM-A4S6	222	262	Treatment	Radiation Therapy		Radiation 1							complete response								Primary Tumor Field		25	4500	No	External	cgy			
+TCGA-HM-A4S6	263	277	Treatment	Radiation Therapy		Radiation 2							complete response								Primary Tumor Field		6	2100	No	Internal	cgy			
+TCGA-HM-A6W2	85	120	Treatment	Chemotherapy		Cisplatin											No			No										
+TCGA-HM-A6W2	85	120	Treatment	Radiation Therapy		Radiation 1															Primary Tumor Field		25	4500	No	External	cgy			
+TCGA-IR-A3L7	67	99	Treatment	Chemotherapy		Cisplatin							complete response				No			No										
+TCGA-IR-A3L7	65	105	Treatment	Radiation Therapy		Radiation 1							complete response								Primary Tumor Field		28	5040	No	External	cgy			
+TCGA-IR-A3LA	81	148	Treatment	Chemotherapy		Cisplatin							complete response				No			No										
+TCGA-IR-A3LA	81	151	Treatment	Chemotherapy		Fluorouracil							complete response				No			No										
+TCGA-IR-A3LA	81	124	Treatment	Radiation Therapy		Radiation 1							complete response								Primary Tumor Field		28	5040	No	External	cgy			
+TCGA-IR-A3LB	72	138	Treatment	Chemotherapy		Cisplatin							complete response				No			No										
+TCGA-IR-A3LB	72	141	Treatment	Chemotherapy		Fluorouracil							complete response				No			No										
+TCGA-IR-A3LB	363	500	Treatment	Chemotherapy		Carboplatin							stable disease				No			No										
+TCGA-IR-A3LB	363	500	Treatment	Chemotherapy		Paclitaxel							stable disease				No			No										
+TCGA-IR-A3LB	72	118	Treatment	Radiation Therapy		Radiation 1							complete response								Primary Tumor Field		28	5040	No	External	cgy			
+TCGA-IR-A3LF	82	121	Treatment	Radiation Therapy		Radiation 1							complete response								Primary Tumor Field		25	4500	No	External	cgy			
+TCGA-IR-A3LF	127	162	Treatment	Radiation Therapy		Radiation 2							complete response								Primary Tumor Field		5	2500	No	Internal	cgy			
+TCGA-IR-A3LH	148	183	Treatment	Chemotherapy		Cisplatin							complete response				No			No										
+TCGA-IR-A3LH	148	182	Treatment	Radiation Therapy		Radiation 1							complete response								Primary Tumor Field		25	4500	No	External	cgy			
+TCGA-IR-A3LH	192	220	Treatment	Radiation Therapy		Radiation 2							complete response								Primary Tumor Field		5	2000	No	Internal	cgy			
+TCGA-IR-A3LI	52	73	Treatment	Chemotherapy		Cisplatin							complete response				No			No										
+TCGA-IR-A3LI	52	73	Treatment	Chemotherapy		Paclitaxel							complete response				No			No										
+TCGA-IR-A3LI	135	211	Treatment	Chemotherapy		Topotecan							complete response				No			No										
+TCGA-IR-A3LI	135	211	Treatment	Chemotherapy		Cisplatin							complete response				No			No										
+TCGA-IR-A3LI	50	91	Treatment	Radiation Therapy		Radiation 1							complete response								Primary Tumor Field		28	5040	No	External	cgy			
+TCGA-IR-A3LK	73	101	Treatment	Chemotherapy		Cisplatin							complete response				No			No										
+TCGA-IR-A3LK	598	707	Treatment	Chemotherapy		Carboplatin							clinical progressive disease				No			No										
+TCGA-IR-A3LK	598	707	Treatment	Chemotherapy		Paclitaxel							clinical progressive disease				No			No										
+TCGA-IR-A3LK	71	108	Treatment	Radiation Therapy		Radiation 1							complete response								Primary Tumor Field		28	5040	No	External	cgy			
+TCGA-IR-A3LL	48	80	Treatment	Chemotherapy		Cisplatin							complete response				No			No										
+TCGA-IR-A3LL	48	89	Treatment	Radiation Therapy		Radiation 1							complete response								Primary Tumor Field		28	5040	No	External	cgy			
+TCGA-JW-A5VG	26	53	Treatment	Chemotherapy		Cisplatin											No			No										
+TCGA-JW-A5VG	27	55	Treatment	Radiation Therapy		Radiation 1							complete response								Regional Site		25	6150	No	External	cgy			
+TCGA-JW-A5VG	57	57	Treatment	Radiation Therapy		Radiation 2							complete response								Primary Tumor Field			4745	No	Internal	cgy			
+TCGA-JW-A5VH	27	48	Treatment	Chemotherapy		Carboplatin							clinical progressive disease				No			No										
+TCGA-JW-A5VH	27	48	Treatment	Chemotherapy		Paclitaxel							clinical progressive disease				No			No										
+TCGA-JW-A5VH	40	46	Treatment	Radiation Therapy		Radiation 1							radiographic progressive disease								Regional Site		5	1900	No	External	cgy			
+TCGA-JW-A5VI	571	623	Treatment	Chemotherapy		Topotecan							clinical progressive disease				No			No										
+TCGA-JW-A5VI	29	75	Treatment	Radiation Therapy		Radiation 1							complete response								Primary Tumor Field		25	4500	No	External	cgy			
+TCGA-JX-A3Q0	45	75	Treatment	Radiation Therapy		Radiation 1							complete response								Primary Tumor Field		11	1980	No	External	cgy			
+TCGA-JX-A3Q0	61	75	Treatment	Radiation Therapy		Radiation 2							complete response								Primary Tumor Field			6545	No	Internal	cgy			
+TCGA-JX-A5QV	68	124	Treatment	Radiation Therapy		Radiation 1							complete response								Primary Tumor Field		6	2400	No	Internal	cgy			
+TCGA-JX-A5QV	68	124	Treatment	Radiation Therapy		Radiation 2							complete response								Primary Tumor Field		32	5120	No	External	cgy			
+TCGA-LP-A4AU	91	307	Treatment	Not Specified		Cisplatin							complete response				No			No										
+TCGA-LP-A4AU	91	307	Treatment	Chemotherapy		Fluorouracil							complete response				No			No										
+TCGA-LP-A4AU	104	135	Treatment	Radiation Therapy		Radiation 1							complete response								Primary Tumor Field		33	65	No	External	gy			
+TCGA-LP-A4AX	60	94	Treatment	Radiation Therapy		Radiation 1							complete response								Regional Site		25	50	No	External	gy			
+TCGA-LP-A7HU	53	78	Treatment	Radiation Therapy		Radiation 1							complete response								Primary Tumor Field		25	50	No	External	gy			
+TCGA-MA-AA3W	75	110	Treatment	Chemotherapy		Cisplatin							complete response				No			No										
+TCGA-MA-AA3W	75	110	Treatment	Radiation Therapy		Radiation 1							complete response								Primary Tumor Field		25	4500	No	External	cgy			
+TCGA-MA-AA3X	92	140	Treatment	Chemotherapy		Cisplatin							complete response				No			No										
+TCGA-MA-AA3X	85	140	Treatment	Radiation Therapy		Radiation 1							complete response								Primary Tumor Field		28	5040	No	External	cgy			
+TCGA-MU-A5YI	636	655	Treatment	Radiation Therapy		Radiation 1							partial response								Primary Tumor Field			3500	No	External	cgy			
+TCGA-MY-A5BD	70	119	Treatment	Chemotherapy		Cisplatin							complete response				No			No										
+TCGA-MY-A5BD	60	126	Treatment	Radiation Therapy		Radiation 1							complete response								Primary Tumor Field		28	60	No	External	gy			
+TCGA-MY-A5BF	160	188	Treatment	Chemotherapy		Cisplatin							complete response				No			No										
+TCGA-MY-A5BF	158	193	Treatment	Radiation Therapy		Radiation 1							complete response								Regional Site		25	45	No	External	gy			
+TCGA-MY-A913	30	79	Treatment	Chemotherapy		Cisplatin							complete response				No			No										
+TCGA-MY-A913	98	108	Treatment	Radiation Therapy		Radiation 1							complete response								Primary Tumor Field		3	21	No	Internal	gy			
+TCGA-MY-A913	30	84	Treatment	Radiation Therapy		Radiation 2							complete response								Primary Tumor Field		25	50	No	External	gy			
+TCGA-PN-A8MA	13	48	Treatment	Chemotherapy		Cisplatin											No			No										
+TCGA-PN-A8MA	13	48	Treatment	Radiation Therapy		Radiation 1															Regional Site		27	54	No	External	gy			
+TCGA-Q1-A5R2	5	48	Treatment	Chemotherapy		Cisplatin							partial response				No			Yes										
+TCGA-Q1-A5R2	51	198	Treatment	Radiation Therapy		Radiation 1							partial response								Primary Tumor Field		5	600	No	External	cgy			
+TCGA-Q1-A5R3	21	56	Treatment	Chemotherapy		Cisplatin							partial response				No			Yes										
+TCGA-Q1-A5R3	43	80	Treatment	Radiation Therapy		Radiation 1							partial response								Primary Tumor Field		5	3000	No	External	cgy			
+TCGA-Q1-A6DW	35	114	Treatment	Chemotherapy		Cisplatin											No			Yes										
+TCGA-Q1-A6DW	59	80	Treatment	Radiation Therapy		Radiation 1															Primary Tumor Field		5	2900	No	Internal	cgy			
+TCGA-Q1-A73O	54	89	Treatment	Chemotherapy		Cisplatin							complete response				No			Yes										
+TCGA-Q1-A73O	48	124	Treatment	Radiation Therapy		Radiation 1							complete response								Primary Tumor Field		25	5040	No	External	cgy			
+TCGA-Q1-A73Q	24	45	Treatment	Chemotherapy		Cisplatin											No			Yes										
+TCGA-Q1-A73Q	26	173	Treatment	Radiation Therapy		Radiation 1															Primary Tumor Field		25	4500	No	External	cgy			
+TCGA-Q1-A73S	42	76	Treatment	Chemotherapy		Cisplatin											No			Yes										
+TCGA-Q1-A73S	29	93	Treatment	Radiation Therapy		Radiation 1															Primary Tumor Field		25	5040	No	External	cgy			
+TCGA-R2-A69V	83	118	Treatment	Chemotherapy		Cisplatin + Xrt											No			No										
+TCGA-R2-A69V	114	852	Treatment	Radiation Therapy		Radiation 1															Primary Tumor Field		3	4500	No	External	cgy			
+TCGA-R2-A69V	114	121	Treatment	Radiation Therapy		Radiation 2															Primary Tumor Field		3	1800	No	Internal	gy			
+TCGA-RA-A741	118	254	Treatment	Chemotherapy		Carboplatin							complete response				No			No										
+TCGA-RA-A741	118	254	Treatment	Chemotherapy		Paclitaxel							complete response				No			No										
+TCGA-RA-A741	9	76	Treatment	Chemotherapy		Cisplatin											No			No										
+TCGA-RA-A741	233	254	Treatment	Chemotherapy		Bevacizumab							complete response				No			No										
+TCGA-RA-A741	37	57	Treatment	Radiation Therapy		Radiation 1															Primary Tumor Field		5	55	No	Internal	gy			
+TCGA-RA-A741	9	76	Treatment	Radiation Therapy		Radiation 2															Primary Tumor Field		25	45	No	External	gy			
+TCGA-UC-A7PD	18	140	Treatment	Radiation Therapy		Radiation 1															Regional Site				No	Internal				
+TCGA-UC-A7PD	18	140	Treatment	Radiation Therapy		Radiation 2																	25		No	External				
+TCGA-UC-A7PG	58	90	Treatment	Chemotherapy		Cisplatin							clinical progressive disease				No			No										
+TCGA-UC-A7PG	58	90	Treatment	Radiation Therapy		Radiation 1							radiographic progressive disease								Primary Tumor Field		6	4400	No	External	cgy			
+TCGA-UC-A7PG	58	90	Treatment	Radiation Therapy		Radiation 2							radiographic progressive disease								Primary Tumor Field		6	900	No	External	cgy			
+TCGA-UC-A7PG	73	110	Treatment	Radiation Therapy		Radiation 3							radiographic progressive disease								Primary Tumor Field		5	4400	No	Internal	cgy			
+TCGA-VS-A8EB	31	72	Treatment	Radiation Therapy		Radiation 1							radiographic progressive disease								Regional Site		25	4500	No	External	cgy			
+TCGA-VS-A8EC	430	617	Treatment	Chemotherapy		Carboplatin							complete response				No			No										
+TCGA-VS-A8EC	430	617	Treatment	Chemotherapy		Paclitaxel							complete response				No			No										
+TCGA-VS-A8EC	38	74	Treatment	Radiation Therapy		Radiation 1							partial response								Regional Site		25	4500	No	External	cgy			
+TCGA-VS-A8EC	77	86	Treatment	Radiation Therapy		Radiation 2							partial response								Regional Site		8	1440	No	External	cgy			
+TCGA-VS-A8EG	133	154	Treatment	Radiation Therapy		Radiation 1							complete response								Primary Tumor Field		7	2800	No	Internal	cgy			
+TCGA-VS-A8EG	104	149	Treatment	Radiation Therapy		Radiation 2							complete response								Regional Site		25	4500	No	External	cgy			
+TCGA-VS-A8EH	67	88	Treatment	Chemotherapy		Cisplatin							complete response				No			No										
+TCGA-VS-A8EH	68	108	Treatment	Radiation Therapy		Radiation 1							complete response								Regional Site		25	4500	No	External	cgy			
+TCGA-VS-A8EH	116	124	Treatment	Radiation Therapy		Radiation 2							complete response								Regional Site		5	900	No	External	cgy			
+TCGA-VS-A8EH	115	138	Treatment	Radiation Therapy		Radiation 3							complete response								Primary Tumor Field		4	2400	No	Internal	cgy			
+TCGA-VS-A8EI	16	47	Treatment	Chemotherapy		Cisplatin							complete response				No			No										
+TCGA-VS-A8EI	8	48	Treatment	Radiation Therapy		Radiation 1							complete response								Regional Site		25	4500	No	External	cgy			
+TCGA-VS-A8EI	64	76	Treatment	Radiation Therapy		Radiation 2							complete response								Primary Tumor Field		4	2800	No	Internal	cgy			
+TCGA-VS-A8EJ	136	155	Treatment	Chemotherapy		Cisplatin							clinical progressive disease				No			No										
+TCGA-VS-A8EJ	169	322	Treatment	Chemotherapy		Cisplatin							clinical progressive disease				No			No										
+TCGA-VS-A8EJ	169	322	Treatment	Chemotherapy		Fluorouracil							clinical progressive disease				No			No										
+TCGA-VS-A8EJ	423	463	Treatment	Radiation Therapy		Radiation 1							radiographic progressive disease								Regional Site		25	4500	No	External	cgy			
+TCGA-VS-A8EL	46	81	Treatment	Chemotherapy		Cisplatin							complete response				No			No										
+TCGA-VS-A8EL	39	80	Treatment	Radiation Therapy		Radiation 1							complete response								Regional Site		25	4500	No	External	cgy			
+TCGA-VS-A8EL	86	109	Treatment	Radiation Therapy		Radiation 2							complete response								Primary Tumor Field		4	2800	No	Internal	cgy			
+TCGA-VS-A8Q8	558	594	Treatment	Radiation Therapy		Radiation 1							radiographic progressive disease								Regional Site		25	4500	No	External	cgy			
+TCGA-VS-A8Q8	605	612	Treatment	Radiation Therapy		Radiation 2							radiographic progressive disease								Regional Site		5	900	No	External	cgy			
+TCGA-VS-A8Q9	107	148	Treatment	Radiation Therapy		Radiation 1							complete response								Regional Site		25	4500	No	External	cgy			
+TCGA-VS-A8Q9	149	170	Treatment	Radiation Therapy		Radiation 2							complete response								Primary Tumor Field		4	2700	No	Internal	cgy			
+TCGA-VS-A8QA	129	165	Treatment	Radiation Therapy		Radiation 1							complete response								Regional Site		25	4500	No	External	cgy			
+TCGA-VS-A8QC	35	175	Treatment	Chemotherapy		Paclitaxel							clinical progressive disease				No			No										
+TCGA-VS-A8QC	137	175	Treatment	Radiation Therapy		Radiation 1							radiographic progressive disease								Regional Site		25	4500	No	External	cgy			
+TCGA-VS-A8QC	176	208	Treatment	Radiation Therapy		Radiation 2							radiographic progressive disease								Regional Site		9	1620	No	External	cgy			
+TCGA-VS-A8QF	92	118	Treatment	Chemotherapy		Cisplatin							complete response				No			No										
+TCGA-VS-A8QF	99	133	Treatment	Radiation Therapy		Radiation 1							complete response								Regional Site		25	4500	No	External	cgy			
+TCGA-VS-A8QF	140	152	Treatment	Radiation Therapy		Radiation 2							complete response								Regional Site		9	900	No	External	cgy			
+TCGA-VS-A8QF	139	154	Treatment	Radiation Therapy		Radiation 3							complete response								Primary Tumor Field		4	2800	No	Internal	cgy			
+TCGA-VS-A8QH	62	98	Treatment	Chemotherapy		Gemcitabine							partial response				No			No										
+TCGA-VS-A8QH	62	98	Treatment	Chemotherapy		Cisplatin											No			No										
+TCGA-VS-A8QH	126	161	Treatment	Radiation Therapy		Radiation 1							partial response								Regional Site		25	4500	No	External	cgy			
+TCGA-VS-A8QH	164	187	Treatment	Radiation Therapy		Radiation 2							partial response								Primary Tumor Field		4	2700	No	Internal	cgy			
+TCGA-VS-A8QM	49	136	Treatment	Chemotherapy		Cisplatin							clinical progressive disease				No			No										
+TCGA-VS-A8QM	49	81	Treatment	Chemotherapy		Fluorouracil							clinical progressive disease				No			No										
+TCGA-VS-A8QM	106	141	Treatment	Radiation Therapy		Radiation 1							radiographic progressive disease								Regional Site		25	4500	No	External	cgy			
+TCGA-VS-A94W	75	104	Treatment	Chemotherapy		Cisplatin							complete response				No			No										
+TCGA-VS-A94W	126	137	Treatment	Radiation Therapy		Radiation 1							complete response								Primary Tumor Field		4	2800	No	Internal	cgy			
+TCGA-VS-A94W	74	140	Treatment	Radiation Therapy		Radiation 2							complete response								Regional Site		30	5400	No	External	cgy			
+TCGA-VS-A94X	64	92	Treatment	Chemotherapy		Cisplatin							partial response				No			No										
+TCGA-VS-A94X	107	129	Treatment	Radiation Therapy		Radiation 1							partial response								Primary Tumor Field		4	2800	No	Internal	cgy			
+TCGA-VS-A94X	59	114	Treatment	Radiation Therapy		Radiation 2							partial response								Regional Site		25	4500	No	External	cgy			
+TCGA-VS-A94X	108	114	Treatment	Radiation Therapy		Radiation 3							partial response								Regional Site		5	900	No	External	cgy			
+TCGA-VS-A94Y	95	104	Treatment	Chemotherapy		Cisplatin							clinical progressive disease				No			No										
+TCGA-VS-A94Y	89	137	Treatment	Radiation Therapy		Radiation 1							radiographic progressive disease								Regional Site		25	4500	No	External	cgy			
+TCGA-VS-A94Z	52	80	Treatment	Chemotherapy		Cisplatin							complete response				No			No										
+TCGA-VS-A94Z	49	87	Treatment	Radiation Therapy		Radiation 1							complete response								Regional Site		25	4500	No	External	cgy			
+TCGA-VS-A94Z	100	123	Treatment	Radiation Therapy		Radiation 2							complete response								Primary Tumor Field		4	2800	No	Internal	cgy			
+TCGA-VS-A94Z	115	122	Treatment	Radiation Therapy		Radiation 3							complete response								Regional Site		5	900	No	External	cgy			
+TCGA-VS-A950	91	119	Treatment	Radiation Therapy		Radiation 1							partial response								Primary Tumor Field		4	2600	No	Internal	cgy			
+TCGA-VS-A950	97	104	Treatment	Radiation Therapy		Radiation 2							partial response								Regional Site		5	900	No	External	cgy			
+TCGA-VS-A950	42	79	Treatment	Radiation Therapy		Radiation 3							partial response								Regional Site		25	4500	No	External	cgy			
+TCGA-VS-A954	94	122	Treatment	Chemotherapy		Cisplatin							complete response				No			No										
+TCGA-VS-A954	97	139	Treatment	Radiation Therapy		Radiation 1							complete response								Regional Site		25	4500	No	External	cgy			
+TCGA-VS-A954	148	155	Treatment	Radiation Therapy		Radiation 2							complete response								Regional Site		5	900	No	External	cgy			
+TCGA-VS-A954	140	160	Treatment	Radiation Therapy		Radiation 3							complete response								Primary Tumor Field		4	2700	No	Internal	cgy			
+TCGA-VS-A957	119	140	Treatment	Chemotherapy		Cisplatin							complete response				No			No										
+TCGA-VS-A957	108	147	Treatment	Radiation Therapy		Radiation 1							complete response								Regional Site		25	4500	No	External	cgy			
+TCGA-VS-A957	154	160	Treatment	Radiation Therapy		Radiation 2							complete response								Regional Site		5	900	No	External	cgy			
+TCGA-VS-A958	69	83	Treatment	Chemotherapy		Cisplatin							complete response				No			No										
+TCGA-VS-A958	118	129	Treatment	Radiation Therapy		Radiation 1							complete response								Primary Tumor Field		4	2800	No	Internal	cgy			
+TCGA-VS-A958	119	128	Treatment	Radiation Therapy		Radiation 2							complete response								Regional Site		5	900	No	External	cgy			
+TCGA-VS-A958	70	106	Treatment	Radiation Therapy		Radiation 3							complete response								Regional Site		25	4500	No	External	cgy			
+TCGA-VS-A959	154	161	Treatment	Radiation Therapy		Radiation 1							complete response								Regional Site		5	900	No	External	cgy			
+TCGA-VS-A959	112	147	Treatment	Radiation Therapy		Radiation 2							complete response								Regional Site		25	4500	No	External	cgy			
+TCGA-VS-A959	152	175	Treatment	Radiation Therapy		Radiation 3							complete response								Primary Tumor Field		4	2700	No	Internal	cgy			
+TCGA-VS-A9U5	36	71	Treatment	Chemotherapy		Cisplatin							complete response				No			No										
+TCGA-VS-A9U5	80	91	Treatment	Radiation Therapy		Radiation 1							complete response								Regional Site		5	900	No	External	cgy			
+TCGA-VS-A9U5	77	87	Treatment	Radiation Therapy		Radiation 2							complete response								Primary Tumor Field		4	2800	No	Internal	cgy			
+TCGA-VS-A9U5	36	71	Treatment	Radiation Therapy		Radiation 3							complete response								Regional Site		25	4500	No	External	cgy			
+TCGA-VS-A9U6	74	105	Treatment	Chemotherapy		Cisplatin							stable disease				No			No										
+TCGA-VS-A9U6	120	129	Treatment	Radiation Therapy		Radiation 1							stable disease								Regional Site		5	900	No	External	cgy			
+TCGA-VS-A9U6	74	115	Treatment	Radiation Therapy		Radiation 2							stable disease								Regional Site		25	4500	No	External	cgy			
+TCGA-VS-A9U6	116	129	Treatment	Radiation Therapy		Radiation 3							stable disease								Primary Tumor Field		4	2600	No	Internal	cgy			
+TCGA-VS-A9U7	192	220	Treatment	Chemotherapy		Cisplatin							complete response				No			No										
+TCGA-VS-A9U7	226	245	Treatment	Radiation Therapy		Radiation 1							complete response								Primary Tumor Field		4	2800	No	Internal	cgy			
+TCGA-VS-A9U7	190	230	Treatment	Radiation Therapy		Radiation 2							complete response								Regional Site		25	4500	No	External	cgy			
+TCGA-VS-A9UA	118	162	Treatment	Chemotherapy		Cisplatin							complete response				No			No										
+TCGA-VS-A9UA	167	178	Treatment	Radiation Therapy		Radiation 1							complete response								Primary Tumor Field		4	2400	No	Internal	cgy			
+TCGA-VS-A9UA	120	163	Treatment	Radiation Therapy		Radiation 2							complete response								Regional Site		25	4500	No	External	cgy			
+TCGA-VS-A9UB	65	100	Treatment	Chemotherapy		Cisplatin							complete response				No			No										
+TCGA-VS-A9UB	106	116	Treatment	Radiation Therapy		Radiation 1							complete response								Primary Tumor Field		4	2800	No	Internal	cgy			
+TCGA-VS-A9UB	64	105	Treatment	Radiation Therapy		Radiation 2							complete response								Regional Site		25	4500	No	External	cgy			
+TCGA-VS-A9UC	146	203	Treatment	Chemotherapy		Cisplatin							stable disease				No			No										
+TCGA-VS-A9UC	146	173	Treatment	Radiation Therapy		Radiation 1							stable disease								Regional Site		18	3240	No	External	cgy			
+TCGA-VS-A9UD	55	89	Treatment	Chemotherapy		Cisplatin							complete response				No			No										
+TCGA-VS-A9UD	54	90	Treatment	Radiation Therapy		Radiation 1							complete response								Regional Site		25	4500	No	External	cgy			
+TCGA-VS-A9UD	104	123	Treatment	Radiation Therapy		Radiation 2							complete response								Primary Tumor Field		4	2400	No	Internal	cgy			
+TCGA-VS-A9UH	90	133	Treatment	Chemotherapy		Cisplatin							complete response				No			No										
+TCGA-VS-A9UH	100	145	Treatment	Radiation Therapy		Radiation 1							complete response								Regional Site		25	4500	No	External	cgy			
+TCGA-VS-A9UH	149	160	Treatment	Radiation Therapy		Radiation 2							complete response								Regional Site		5	900	No	External	cgy			
+TCGA-VS-A9UI	71	111	Treatment	Radiation Therapy		Radiation 1							complete response								Regional Site		25	4500	No	External	cgy			
+TCGA-VS-A9UI	113	120	Treatment	Radiation Therapy		Radiation 2							complete response								Regional Site		5	900	No	External	cgy			
+TCGA-VS-A9UI	100	121	Treatment	Radiation Therapy		Radiation 3							complete response								Primary Tumor Field		4	2800	No	Internal	cgy			
+TCGA-VS-A9UL	79	118	Treatment	Radiation Therapy		Radiation 1							radiographic progressive disease								Regional Site		25	4500	No	External	cgy			
+TCGA-VS-A9UL	124	131	Treatment	Radiation Therapy		Radiation 2							radiographic progressive disease								Regional Site		5	900	No	External	cgy			
+TCGA-VS-A9UL	119	139	Treatment	Radiation Therapy		Radiation 3							radiographic progressive disease								Primary Tumor Field		4	2800	No	Internal	cgy			
+TCGA-VS-A9UM	423	459	Treatment	Chemotherapy		Cisplatin							complete response				No			No										
+TCGA-VS-A9UM	41	210	Treatment	Chemotherapy		Cisplatin							complete response				No			No										
+TCGA-VS-A9UM	41	210	Treatment	Chemotherapy		Paclitaxel							complete response				No			No										
+TCGA-VS-A9UM	430	465	Treatment	Radiation Therapy		Radiation 1							complete response								Regional Site		25	4500	No	External	cgy			
+TCGA-VS-A9UM	481	489	Treatment	Radiation Therapy		Radiation 2							complete response								Regional Site		5	900	No	External	cgy			
+TCGA-VS-A9UM	469	482	Treatment	Radiation Therapy		Radiation 3							complete response								Primary Tumor Field		4	2000	No	Internal	cgy			
+TCGA-VS-A9UO	52	69	Treatment	Chemotherapy		Cisplatin							complete response				No			No										
+TCGA-VS-A9UO	92	108	Treatment	Radiation Therapy		Radiation 1							complete response								Primary Tumor Field		4	2800	No	Internal	cgy			
+TCGA-VS-A9UO	52	97	Treatment	Radiation Therapy		Radiation 2							complete response								Regional Site		25	4500	No	External	cgy			
+TCGA-VS-A9UP	92	119	Treatment	Chemotherapy		Cisplatin							complete response				No			No										
+TCGA-VS-A9UP	90	124	Treatment	Radiation Therapy		Radiation 1							complete response								Regional Site		25	4500	No	External	cgy			
+TCGA-VS-A9UP	125	146	Treatment	Radiation Therapy		Radiation 2							complete response								Primary Tumor Field		4	2800	No	Internal	cgy			
+TCGA-VS-A9UQ	161	184	Treatment	Radiation Therapy		Radiation 1							complete response								Primary Tumor Field		4	2000	No	Internal	cgy			
+TCGA-VS-A9UQ	154	200	Treatment	Radiation Therapy		Radiation 2							complete response								Regional Site		25	4500	No	External	cgy			
+TCGA-VS-A9UR	45	90	Treatment	Chemotherapy		Cisplatin							complete response				No			No										
+TCGA-VS-A9UR	44	85	Treatment	Radiation Therapy		Radiation 1							complete response								Regional Site		25	4500	No	External	cgy			
+TCGA-VS-A9UR	99	108	Treatment	Radiation Therapy		Radiation 2							complete response								Regional Site		5	900	No	External	cgy			
+TCGA-VS-A9UR	92	127	Treatment	Radiation Therapy		Radiation 3							complete response								Primary Tumor Field		4	2800	No	Internal	cgy			
+TCGA-VS-A9UU	43	57	Treatment	Chemotherapy		Cisplatin							complete response				No			No										
+TCGA-VS-A9UU	78	95	Treatment	Radiation Therapy		Radiation 1							complete response								Primary Tumor Field		4	2800	No	Internal	cgy			
+TCGA-VS-A9UU	40	77	Treatment	Radiation Therapy		Radiation 2							complete response								Regional Site		25	4500	No	External	cgy			
+TCGA-VS-A9UY	6	34	Treatment	Chemotherapy		Cisplatin							clinical progressive disease				No			No										
+TCGA-VS-A9UY	56	74	Treatment	Radiation Therapy		Radiation 1							radiographic progressive disease								Primary Tumor Field		4	2800	No	Internal	cgy			
+TCGA-VS-A9UY	61	69	Treatment	Radiation Therapy		Radiation 2							radiographic progressive disease								Regional Site		5	900	No	External	cgy			
+TCGA-VS-A9UY	6	42	Treatment	Radiation Therapy		Radiation 3							radiographic progressive disease								Regional Site		25	4500	No	External	cgy			
+TCGA-VS-A9UZ	241	256	Treatment	Radiation Therapy		Radiation 1							complete response								Primary Tumor Field		4	3600	No	Internal	cgy			
+TCGA-VS-A9V0	144	166	Treatment	Chemotherapy		Cisplatin							complete response				No			No										
+TCGA-VS-A9V0	132	169	Treatment	Radiation Therapy		Radiation 1							complete response								Regional Site		25	4500	No	External	cgy			
+TCGA-VS-A9V0	168	186	Treatment	Radiation Therapy		Radiation 2							complete response								Primary Tumor Field		4	2800	No	Internal	cgy			
+TCGA-VS-A9V1	21	49	Treatment	Chemotherapy		Cisplatin							clinical progressive disease				No			No										
+TCGA-VS-A9V1	20	52	Treatment	Radiation Therapy		Radiation 1							radiographic progressive disease								Regional Site		25	4500	No	External	cgy			
+TCGA-VS-A9V2	104	142	Treatment	Radiation Therapy		Radiation 1							complete response								Regional Site		25	4500	No	External	cgy			
+TCGA-VS-A9V3	68	96	Treatment	Chemotherapy		Cisplatin							complete response				No			No										
+TCGA-VS-A9V3	131	156	Treatment	Radiation Therapy		Radiation 1							complete response								Primary Tumor Field		4	2600	No	Internal	cgy			
+TCGA-VS-A9V3	64	112	Treatment	Radiation Therapy		Radiation 2							complete response								Regional Site		25	4500	No	External	cgy			
+TCGA-VS-A9V3	154	161	Treatment	Radiation Therapy		Radiation 3							complete response								Regional Site		5	900	No	External	cgy			
+TCGA-VS-A9V4	79	107	Treatment	Chemotherapy		Cisplatin											No			No										
+TCGA-VS-A9V4	79	113	Treatment	Radiation Therapy		Radiation 1															Regional Site		25	4500	No	External	cgy			
+TCGA-VS-A9V5	89	124	Treatment	Chemotherapy		Carboplatin							clinical progressive disease				No			No										
+TCGA-VS-A9V5	95	136	Treatment	Radiation Therapy		Radiation 1							radiographic progressive disease								Regional Site		25	4500	No	External	cgy			
+TCGA-VS-AA62	34	64	Treatment	Chemotherapy		Cisplatin							clinical progressive disease				No			No										
+TCGA-VS-AA62	69	90	Treatment	Radiation Therapy		Radiation 1							radiographic progressive disease								Primary Tumor Field		4	2800	No	Internal	cgy			
+TCGA-VS-AA62	82	89	Treatment	Radiation Therapy		Radiation 2							radiographic progressive disease								Regional Site		5	900	No	External	cgy			
+TCGA-VS-AA62	28	68	Treatment	Radiation Therapy		Radiation 3							radiographic progressive disease								Regional Site		25	4500	No	External	cgy			
+TCGA-WL-A834	61		Treatment	Chemotherapy		Paclitaxel											Yes			Yes										
+TCGA-WL-A834	92	92	Treatment	Chemotherapy		Cisplatin											No			No										
+TCGA-WL-A834	61		Treatment	Chemotherapy		Carboplatin											Yes			Yes										
+TCGA-WL-A834	61	92	Treatment	Radiation Therapy		Radiation 1															Regional Site		25	45	No	External	gy			
+TCGA-WL-A834	122	122	Treatment	Radiation Therapy		Radiation 2							complete response								Primary Tumor Field		3		No	Internal				
+TCGA-XS-A8TJ	155	155	Treatment	Chemotherapy		Cisplatin											No			No										
+TCGA-XS-A8TJ	155	155	Treatment	Chemotherapy		Gemcitabine											No			No										
+TCGA-XS-A8TJ	153	155	Treatment	Radiation Therapy		Radiation 1															Primary Tumor Field		2	540	No	External	cgy			
+TCGA-ZJ-A8QQ	54	90	Treatment	Chemotherapy		Cisplatin											No			Yes										
+TCGA-ZJ-A8QQ	79	100	Treatment	Radiation Therapy		Radiation 1							complete response								Primary Tumor Field		5	3000	No	External	cgy			

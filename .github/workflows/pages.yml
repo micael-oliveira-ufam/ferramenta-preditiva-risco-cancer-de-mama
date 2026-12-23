@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - "07_plataforma/**"
+      - "tcga_cesc/07_plataforma/**"
       - ".github/workflows/pages.yml"
   workflow_dispatch:
 

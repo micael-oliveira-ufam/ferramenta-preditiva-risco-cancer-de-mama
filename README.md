@@ -2,6 +2,7 @@
 # **Projeto:** Estratificação de Risco no Câncer de Mama: Aprendizado de Máquina na Inferência de Assinaturas Gênicas de Sobrevida
 
 **Ferramenta Online (GitHub Pages):** [https://micael-oliveira-ufam.github.io/ferramenta-preditiva-risco-cancer-de-mama/](https://micael-oliveira-ufam.github.io/ferramenta-preditiva-risco-cancer-de-mama/)  
+**Painel TCGA-CESC (câncer do colo do útero):** [https://micael-oliveira-ufam.github.io/ferramenta-preditiva-risco-cancer-de-mama/tcga-cesc/](https://micael-oliveira-ufam.github.io/ferramenta-preditiva-risco-cancer-de-mama/tcga-cesc/) (código em `tcga_cesc/`)  
 **Versão original (Google AI Studio):** [https://painel-metabric-cancer-de-mama.ai.studio/](https://painel-metabric-cancer-de-mama.ai.studio/)
 
 **Autores:**

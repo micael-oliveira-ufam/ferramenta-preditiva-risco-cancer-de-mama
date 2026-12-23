@@ -1,0 +1,3 @@
+comparacao,diferenca_media,p_nadeau_bengio,p_wilcoxon_otimista
+C_combinado - C_clinico,-0.0172477527619381,0.705645005438323,0.293617248535156
+C_gene - C_clinico,-0.0842857771570557,0.166382851208924,0.0000538825988769531

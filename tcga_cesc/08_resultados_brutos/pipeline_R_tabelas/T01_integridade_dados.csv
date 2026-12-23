@@ -1,0 +1,6 @@
+arquivo,md5,confere
+data_clinical_patient.txt,21ff9491741b931bde8e225456fdc906,TRUE
+data_clinical_sample.txt,73b72e8bc17c1f306b7c25853451e3d9,TRUE
+data_mrna_seq_v2_rsem.txt,179d45cbbd9fb7c579a3b54f1f2379cc,TRUE
+data_timeline_status.txt,32669fc463701303e1c26c16389afbd7,TRUE
+data_timeline_treatment.txt,907adab93ab1d7e429356f0031937f8e,TRUE
